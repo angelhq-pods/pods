@@ -178,6 +178,141 @@
   "pubDate": "Sat, 28 Nov 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-11-28",
+  "kind": "semanal",
+  "topic": "Historia",
+  "title": "Historia: nace la República, de la primera ocupación a la Enmienda Platt y el 20 de mayo",
+  "summary": "Especial de historia: la primera ocupación norteamericana y el nacimiento de la República de Cuba (1899–1909). La bandera que no subió el 1 de enero de 1899; la carta de Calixto García; Brooke y Leonard Wood; la Enmienda Teller; el licenciamiento del Ejército Libertador y la destitución de Máximo Gómez por la Asamblea del Cerro; escuelas, saneamiento y los maestros en Harvard; Carlos J. Finlay, el mosquito y la comisión de Walter Reed; la Constitución de 1901; la Enmienda Platt y la votación del 12 de junio de 1901; Estrada Palma, Masó y el 20 de mayo de 1902; Guantánamo, el Tratado de Relaciones, la reciprocidad azucarera e Isla de Pinos; la reelección de 1905, la Guerrita de Agosto y la segunda ocupación (1906–1909).",
+  "unconfirmed": [
+   "La votación de la Enmienda Platt en la Convención (16 a favor, 11 en contra) es la cifra más citada; algunas fuentes la cuentan de otra forma.",
+   "El pago por soldado del licenciamiento (unos 75 dólares) es aproximado; el fondo total fue de 3 millones de dólares.",
+   "La frase atribuida a Máximo Gómez al izar la bandera el 20 de mayo de 1902 tiene varias versiones; no se cita textualmente.",
+   "El balance del gobierno de Charles Magoon (1906–1909) es discutido entre historiadores cubanos y norteamericanos."
+  ],
+  "sources": [
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Primera ocupación estadounidense de Cuba",
+    "url": "https://es.wikipedia.org/wiki/Primera_ocupaci%C3%B3n_estadounidense_de_Cuba"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Enmienda Platt",
+    "url": "https://es.wikipedia.org/wiki/Enmienda_Platt"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Platt Amendment",
+    "url": "https://en.wikipedia.org/wiki/Platt_Amendment"
+   },
+   {
+    "outlet": "Yale Law School, Avalon Project",
+    "title": "Treaty between the United States and Cuba (1903) / Platt Amendment text",
+    "url": "https://avalon.law.yale.edu/20th_century/dip_cuba002.asp"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Constitución de Cuba de 1901",
+    "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_de_Cuba_de_1901"
+   },
+   {
+    "outlet": "EcuRed (oficial cubano)",
+    "title": "Enmienda Platt",
+    "url": "https://www.ecured.cu/Enmienda_Platt"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Tomás Estrada Palma",
+    "url": "https://es.wikipedia.org/wiki/Tom%C3%A1s_Estrada_Palma"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Carlos Finlay",
+    "url": "https://en.wikipedia.org/wiki/Carlos_Finlay"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Guantanamo Bay Naval Base",
+    "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Tratado Hay-Quesada",
+    "url": "https://es.wikipedia.org/wiki/Tratado_Hay-Quesada"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Second Occupation of Cuba (Provisional Government of Cuba)",
+    "url": "https://en.wikipedia.org/wiki/Second_Occupation_of_Cuba"
+   }
+  ],
+  "humor_note": "Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:53",
+    "name": "La bandera que no subió"
+   },
+   {
+    "t": "02:15",
+    "name": "El Ejército Libertador se va a casa"
+   },
+   {
+    "t": "03:37",
+    "name": "Wood, las escuelas y el mosquito"
+   },
+   {
+    "t": "05:30",
+    "name": "La Constitución de mil novecientos uno"
+   },
+   {
+    "t": "06:33",
+    "name": "La Enmienda Platt"
+   },
+   {
+    "t": "08:40",
+    "name": "El veinte de mayo"
+   },
+   {
+    "t": "10:19",
+    "name": "Guantánamo, Isla de Pinos y el azúcar"
+   },
+   {
+    "t": "11:47",
+    "name": "Don Tomás y la Guerrita de Agosto"
+   },
+   {
+    "t": "13:22",
+    "name": "La segunda ocupación y lo que quedó"
+   },
+   {
+    "t": "15:10",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-11-28",
+  "file": "ventanita-semanal-2026-11-28.mp3",
+  "length": 18947564,
+  "duration": "00:15:47",
+  "guid": "ventanita-semanal-2026-11-28",
+  "pubDate": "Sat, 28 Nov 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-11-27",
   "kind": "diario",
   "title": "Viernes 27 de noviembre: un naufragio frente a Cabañas, la libreta que se apaga y un oro guantanamero",
