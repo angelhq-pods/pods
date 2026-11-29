@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:27:07 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:27:49 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Weekly X Recap — Nov 29, 2026</title>
+      <description>A Thanksgiving week told as a story: a fallen tech CEO's surprise return and the public scorecard it settled, a tariff leak that became policy, and a stock rebound that Bitcoin sat out. Then the doubts about who pays for online opinions, a crypto token's collapse, a holiday turn toward faith and loneliness, and a running debate about careers, credentials and staying in the game. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A Thanksgiving week told as a story: a fallen tech CEO's surprise return and the public scorecard it settled, a tariff leak that became policy, and a stock rebound that Bitcoin sat out. Then the doubts about who pays for online opinions, a crypto token's collapse, a holiday turn toward faith and loneliness, and a running debate about careers, credentials and staying in the game. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-29.mp3" length="9185324" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-weekly-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 -0700</pubDate>
+      <itunes:duration>00:07:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Nov 29, 2026</title>
       <description>A quiet holiday Saturday with one loud story: a Trump-family-linked crypto token's overnight crash and the "rug pull" accusations that followed, set against an eighth-century saint who refused the emperor's coin. Also: faith as an answer to a dark holiday mood, why staying in the game beats talent in business, whether AI and robots can really collapse real estate values, and the unclaimed kids' investment accounts. Plus the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
