@@ -1,5 +1,160 @@
 [
  {
+  "date": "2026-11-29",
+  "kind": "diario",
+  "title": "Domingo 29 de noviembre: la OMS sale entristecida, La Habana sin agua y la cebolla a precio de oro",
+  "summary": "Titulares: el director de la OMS regresa de Cuba entristecido, pide levantar las sanciones y deja cifras duras sobre esperanza de vida y mortalidad infantil; una avería en la conductora de la Cuenca Sur deja sin agua a buena parte de La Habana; ETECSA reporta diez radiobases vandalizadas en un día; impiden la visita al periodista Henry Constantín y la CIDH da siete días al Gobierno; la presa política Lizandra Góngora denuncia que le niegan beneficios; el Parlamento cumple 50 años y se reúne el 17 de diciembre; el dólar informal ronda los 985 pesos y la cebolla se dispara; en Holguín, 20 años de cárcel a un campesino de Gibara por cultivar marihuana y 71 robos contra ETECSA en el año. Después, el chisme de la cocina (los 80 años de Silvio Rodríguez, el contrato récord de Adrián Morejón con Toronto, oros cubanos en la Olimpiada de Biología y El Floridita junto a un edificio en ruinas), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Frase de Tedros sobre 'problemas internos' y su poca difusión en la prensa oficial: CiberCuba.",
+   "Detalles de la avería de la Cuenca Sur y testimonios de vecinos: 14ymedio, citando a Aguas de La Habana.",
+   "Diez radiobases vandalizadas en La Habana y 71 hechos en Holguín: CiberCuba, citando publicaciones de ETECSA.",
+   "Visita impedida a Henry Constantín y plazo de siete días de la CIDH: Martí Noticias.",
+   "Encuesta con 84% de opinión negativa sobre el Parlamento: 14ymedio.",
+   "Tasas del mercado informal (dólar ~985 CUP, euro ~1.040 CUP): CiberCuba.",
+   "Precio de 750 pesos por un macito de cebollas en Placetas y precios en otras provincias: publicación de Facebook recogida por CiberCuba (testimonios de redes).",
+   "Contrato de Adrián Morejón (5 años, 115 millones) y ofertas de Yankees y Mets: Martí Noticias.",
+   "Medallas en la Olimpiada Centroamericana y del Caribe de Biología: CiberCuba.",
+   "Edificio en ruinas junto a El Floridita y comentarios de usuarios: CiberCuba, citando la página de Facebook La Cuba real."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Director de la OMS dice que quedó «entristecido» tras viaje a Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e208512-s27061-nid346898-director-oms-dice-quedo-entristecido-tras-viaje-cuba"
+   },
+   {
+    "outlet": "Deutsche Welle (internacional)",
+    "title": "Director de la OMS pide a EE.UU. levantar sanciones a Cuba",
+    "url": "https://www.dw.com/es/jefe-de-la-oms-pide-levantamiento-de-sanciones-de-eeuu-sobre-cuba/a-80088775"
+   },
+   {
+    "outlet": "Europa Press (internacional)",
+    "title": "La OMS exige a EEUU que ponga fin a las sanciones contra Cuba por su impacto sobre el sistema de salud",
+    "url": "https://www.europapress.es/internacional/noticia-oms-exige-eeuu-ponga-fin-sanciones-contra-cuba-impacto-sistema-salud-20261129132409.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Una “avería de gran magnitud” en la Cuenca Sur deja sin agua a buena parte de La Habana",
+    "url": "https://www.14ymedio.com/cuba/averia-gran-magnitud-cuenca-sur_1_1133795.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "ETECSA: Al menos 10 radiobases afectadas por vandalismo en La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e208574-s27061-nid346878-etecsa-al-menos-10-radiobases-afectadas-vandalismo"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "Autoridades impiden visita en prisión al periodista independiente Henry Constantín",
+    "url": "https://www.radiotelevisionmarti.com/a/autoridades-impiden-visita-en-prisi%C3%B3n-al-periodista-independiente-henry-constant%C3%ADn/485250.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "Presa política Lizandra Góngora denuncia que autoridades le niegan beneficios penitenciarios",
+    "url": "https://www.radiotelevisionmarti.com/a/presa-pol%C3%ADtica-lisandra-g%C3%B3ngora-denuncia-que-autoridades-le-niegan-beneficios-penitenciarios/485257.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Régimen cubano niega beneficios penitenciarios a presa política Lizandra Góngora",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e208512-s27061-nid346906-regimen-cubano-niega-beneficios-penitenciarios-presa"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Convocan en Cuba a Octavo Período Ordinario de la Asamblea Nacional",
+    "url": "https://www.prensa-latina.cu/2026/11/27/convocan-en-cuba-a-octavo-periodo-ordinario-de-la-asamblea-nacional/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El Parlamento cubano llega a sus 50 años entre vacantes, renuncias y rechazo popular",
+    "url": "https://www.14ymedio.com/cuba/parlamento-cubano-llega-50-anos_1_1133828.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Así cierra el mercado informal en Cuba: el dólar sube y el euro retrocede",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e208512-s27061-nid346901-asi-cierra-mercado-informal-cuba-dolar-sube-euro"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "La crisis llega hasta el sofrito: venden un macito de cebollas a 750 pesos en Placetas, Villa Clara",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e209363-s27061-nid346897-crisis-llega-sofrito-venden-macito-cebollas-750"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Veinte años de cárcel para un campesino holguinero por cultivar marihuana",
+    "url": "https://www.14ymedio.com/cuba/veinte-anos-carcel-campesino-holguinero_1_1133772.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Condenan a 20 años de prisión a un campesino por cultivar más de mil plantas de marihuana en Holguín",
+    "url": "https://www.cibercuba.com/noticias/2026-11-26-u1-e74-s27061-nid346702-condenan-20-anos-prision-campesino-cultivar-mil-plantas"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Tributo a Silvio Rodríguez: un acto de gratitud en sus 80 cumpleaños",
+    "url": "https://www.prensa-latina.cu/2026/11/29/tributo-a-silvio-rodriguez-un-acto-de-gratitud-en-sus-80-cumpleanos/"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "Cubano Adrián Morejón pacta contrato récord con los Azulejos",
+    "url": "https://www.radiotelevisionmarti.com/a/cubano-adrian-morejon-pacta-contrato-record-con-los-azulejos-de-toronto/485258.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Jóvenes cubanos ganan dos oros y dos platas en Olimpiada Centroamericana y del Caribe de Biología",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e208574-s27061-nid346899-jovenes-cubanos-ganan-dos-oros-dos-platas-olimpiada"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "El Floridita, el bar favorito de Hemingway, presume de fama mundial mientras el abandono se exhibe a sus puertas",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e209363-s27061-nid346893-floridita-bar-favorito-hemingway-presume-fama"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita (Cebollino Sofrito y el macito de cebollas) y el chiste del agua y la corriente en Centro Habana son originales, escritos por nosotros en homenaje a La Tremenda Corte y al estilo de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:36",
+    "name": "Titulares: la OMS, el agua, los presos, el Parlamento, el dólar y Holguín"
+   },
+   {
+    "t": "06:11",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:24",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:04",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:13",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-11-29",
+  "file": "ventanita-2026-11-29.mp3",
+  "length": 15650924,
+  "duration": "00:13:03",
+  "guid": "ventanita-2026-11-29",
+  "pubDate": "Sun, 29 Nov 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-11-28",
   "kind": "diario",
   "title": "Sábado 28 de noviembre: el historial del Halima, el agua en Granma y hoteles a dieciséis dólares",
