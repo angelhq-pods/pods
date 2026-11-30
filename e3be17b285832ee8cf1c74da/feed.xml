@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:27:49 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:32:12 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Nov 30, 2026</title>
+      <description>A first-Sunday-of-Advent edition about when to speak up and when to stay quiet: a third-century martyr's lesson, a fierce backlash over a newspaper's photo feature from rural Afghanistan, and advice on hiding your wins from envy. Also: Spain's election and whether the political pendulum swings back, rumors about AI breaking encryption, a crypto token's continued slide, a Broadway parade controversy, and two new calls on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A first-Sunday-of-Advent edition about when to speak up and when to stay quiet: a third-century martyr's lesson, a fierce backlash over a newspaper's photo feature from rural Afghanistan, and advice on hiding your wins from envy. Also: Spain's election and whether the political pendulum swings back, rumors about AI breaking encryption, a crypto token's continued slide, a Broadway parade controversy, and two new calls on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-30.mp3" length="8352044" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Weekly X Recap — Nov 29, 2026</title>
       <description>A Thanksgiving week told as a story: a fallen tech CEO's surprise return and the public scorecard it settled, a tariff leak that became policy, and a stock rebound that Bitcoin sat out. Then the doubts about who pays for online opinions, a crypto token's collapse, a holiday turn toward faith and loneliness, and a running debate about careers, credentials and staying in the game. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
