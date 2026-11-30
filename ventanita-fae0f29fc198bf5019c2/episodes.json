@@ -1,5 +1,172 @@
 [
  {
+  "date": "2026-11-30",
+  "kind": "diario",
+  "title": "Lunes 30 de noviembre: llega el IVA, el barco hundido frente a Artemisa y Granma bajo el agua",
+  "summary": "Titulares: Finanzas propone cuatro tributos nuevos para 2027, entre ellos el IVA y un impuesto a residuos sólidos pagadero en dólares; el portacontenedores Halima se hunde frente a Cabañas, con un muerto y tres desaparecidos, y vecinos del Mariel recogen la mercancía que llega a la costa; las lluvias del frente frío dejan unos 2.000 evacuados en Granma y graves daños en Pilón; la victoria de Feijóo en España y lo que puede pasar con la Ley de Nietos; el dólar informal ronda los 984 pesos; en Holguín, una avería en el transmisor de la Loma de la Cruz afecta la televisión digital HD. Después, el chisme de la cocina (los play off de la Serie Nacional con Holguín y Las Tunas, la Orden José Martí a Silvio Rodríguez, el catarro de Carlos Alzugaray y los gallos de Brickell), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Hipótesis de mal tiempo o ataque con drones en el hundimiento del Halima: comunicado de la naviera Sidra Line, según Diario de Cuba; nada confirmado.",
+   "Un tripulante muerto y tres desaparecidos del Halima: Diario de Cuba.",
+   "Vecinos recogiendo mercancía en Quiebra Hacha y La Herradura y cordón policial y militar: CiberCuba, a partir de videos en redes.",
+   "Testimonios de vecinos de Mota (Pilón) sobre casas arrasadas; versiones de desaparecidos no verificadas por Diario de Cuba ni recogidas por la prensa oficial.",
+   "Tasas del mercado informal (dólar ~984 CUP, euro ~1.028 CUP): CiberCuba.",
+   "Rectificación de Carlos Alzugaray atribuida a cansancio y catarro: Diario de Cuba y CiberCuba, citando su Facebook.",
+   "Retirada de gallos y gallinas de The Underline en Brickell: CiberCuba."
+  ],
+  "sources": [
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "IVA y otros tres tributos para 2027 en Cuba: ¿a quién afectan?",
+    "url": "https://www.diariodecuba.com/economia/1795896183_70066.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Impondrán un IVA y un impuesto en dólares a las importaciones",
+    "url": "https://www.14ymedio.com/cuba/cuba-implementara-iva-impuesto-dolares_1_1133836.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "Sidra Line señala dos hipótesis para el hundimiento de uno de sus buques en aguas cubanas",
+    "url": "https://www.diariodecuba.com/cuba/1795958245_70069.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Costas cubanas llenas de mercancías del barco hundido: vecinos recogen productos entre contenedores",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e74-s27061-nid346990-costas-cubanas-llenas-mercancias-barco-hundido-vecinos"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "Lluvias en Cuba: ¿qué se sabe de los daños en Granma?",
+    "url": "https://www.diariodecuba.com/cuba/1795864185_70061.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "\"Se lo llevó todo\": Vecinos de Pilón relatan los estragos de las inundaciones",
+    "url": "https://www.radiotelevisionmarti.com/a/se-lo-llev%C3%B3-todo-vecinos-de-pil%C3%B3n-relatan-los-estragos-de-las-inundaciones/485254.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "El régimen cubano recibe una mala noticia con el resultado de las elecciones en España",
+    "url": "https://www.diariodecuba.com/cuba/1796031404_70073.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "¿Qué puede cambiar para los cubanos con la victoria de Feijóo?: Ley de Nietos, nacionalidad española y expedientes pendientes",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e209395-s27061-nid346967-puede-cambiar-cubanos-victoria-feijoo-ley-nietos"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "La derecha vence en España; Pedro Sánchez anuncia su dimisión tras el resultado",
+    "url": "https://www.radiotelevisionmarti.com/a/la-derecha-vence-en-espa%C3%B1a-pedro-s%C3%A1nchez-anuncia-su-dimisi%C3%B3n-tras-el-resultado/485308.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "El dólar y el euro arrancan la semana a la baja en Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e129488-s27061-nid347001-dolar-euro-arrancan-semana-baja-cuba-asi-amanece"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Cuba resiste frente al bloqueo de EE.UU., destaca académico italiano",
+    "url": "https://www.prensa-latina.cu/2026/11/30/cuba-resiste-frente-al-bloqueo-eeuu-destaca-academico-italiano/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Labora Radiocuba Holguín para restablecer cobertura televisiva HD",
+    "url": "https://www.ahora.cu/es/holguin/27789-labora-radio-cuba-holguin-para-restablecer-cobertura-televisiva-hd"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Holguín pierde cobertura de televisión HD por averías en transmisores de Radiocuba",
+    "url": "https://www.cibercuba.com/noticias/2026-11-28-u1-e209363-s27061-nid346854-holguin-pierde-cobertura-television-hd-averias"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Pinar y Cienfuegos alistan play-off del béisbol cubano",
+    "url": "https://www.prensa-latina.cu/2026/11/30/pinar-y-cienfuegos-alistan-play-off-del-beisbol-cubano/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Holguín: Siete reveses seguidos",
+    "url": "https://www.ahora.cu/es/deportes/27783-holguin-siete-reveses-seguidos"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "Silvio Rodríguez recibe la máxima distinción del régimen cubano",
+    "url": "https://www.diariodecuba.com/cuba/1795906279_70067.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Díaz-Canel condecora a Silvio Rodríguez y celebra su compromiso",
+    "url": "https://www.14ymedio.com/cuba/diaz-canel-condecora-silvio-rodriguez_1_1133853.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Argentinos tucumanos celebraron los 80 de Silvio Rodríguez",
+    "url": "https://www.prensa-latina.cu/2026/11/30/argentinos-tucumanos-celebraron-los-80-de-silvio-rodriguez/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "Alzugaray recula tras vaticinar la caída de Díaz-Canel: 'Tenía catarro'",
+    "url": "https://www.diariodecuba.com/cuba/1795980138_70071.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Exdiplomático cubano se justifica con un catarro y el cansancio por sus polémicas declaraciones sobre el futuro de Díaz-Canel",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e209363-s27061-nid346927-exdiplomatico-cubano-justifica-catarro-cansancio-sus"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Retiran parte de los gallos y gallinas de Brickell y los trasladan a una granja: ¿por qué?",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e129488-s27061-nid346982-retiran-gallos-gallinas-brickell-trasladan-granja"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita (Neumático Ponchado y la goma sin impuesto) y el chiste del catarro en Bayamo son originales, escritos por nosotros en homenaje a La Tremenda Corte y al estilo de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:38",
+    "name": "Titulares: impuestos, el barco hundido, Granma, España y Holguín"
+   },
+   {
+    "t": "06:24",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:12",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:58",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:12",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-11-30",
+  "file": "ventanita-2026-11-30.mp3",
+  "length": 15719564,
+  "duration": "00:13:06",
+  "guid": "ventanita-2026-11-30",
+  "pubDate": "Mon, 30 Nov 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-11-29",
   "kind": "diario",
   "title": "Domingo 29 de noviembre: la OMS sale entristecida, La Habana sin agua y la cebolla a precio de oro",
