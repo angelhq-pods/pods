@@ -1,5 +1,169 @@
 [
  {
+  "date": "2026-12-01",
+  "kind": "diario",
+  "title": "Martes 1 de diciembre: el Gobierno admite que sus reformas no dan divisas, apagones de 1.750 MW y los Cachorros en play off",
+  "summary": "Titulares: el primer ministro Manuel Marrero reconoce ante el Consejo de Ministros que las 176 transformaciones económicas aún no impactan en los ingresos en divisas ni en el déficit fiscal; el parte eléctrico pronostica unos 1.750 MW afectados en el horario pico, con averías en el Mariel, Santa Cruz y la Felton de Holguín; caen las ventas de combustible de EE UU a Cuba, una investigación de Martí Noticias y ADN Cuba sobre la empresa Magenta y CIMEX, y WestJet borra sus vuelos a Cuba hasta octubre de 2027; siguen llegando miles de personas a la costa del Mariel por la mercancía del barco Halima; la presidenta de Costa Rica dice que el régimen cubano tiene que caer; el dólar informal baja a unos 978 pesos; en Holguín, seis carros fúnebres nuevos y un vecino que vende la corriente de sus paneles solares al sistema eléctrico. Después, el chisme de la cocina (los Cachorros de Holguín contra los Tigres de Ciego de Ávila en cuartos de final, el contrato récord de Adrián Morejón con Toronto, Andy Cruz campeón mundial de la FIB y la pelea en redes entre Alofoke y Otaola), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Ventas de combustible de la empresa privada Magenta Logística a CIMEX y vínculos con familiares de un ministro: investigación de ADN Cuba y Martí Noticias (recogida por CiberCuba); sin acusación oficial.",
+   "WestJet elimina sus vuelos a Cuba hasta octubre de 2027: Martí Noticias, a partir de datos de Cirium publicados por Simple Flying; sin anuncio formal de la aerolínea.",
+   "Filas de vehículos y cordones policiales y militares en la costa de Quiebra Hacha (Mariel): CiberCuba, a partir de videos en redes; el contenido y dueño de la carga no están confirmados oficialmente.",
+   "Declaraciones de la presidenta de Costa Rica, Laura Fernández, sobre el régimen cubano: entrevista publicada por Martí Noticias.",
+   "Tasas del mercado informal (dólar ~978 CUP, euro ~1.031 CUP): CiberCuba.",
+   "Descripción de los carros fúnebres de Holguín como furgonetas chinas adaptadas: CiberCuba.",
+   "Ingresos de un vecino de Holguín por vender energía solar (unos 100.000 CUP en un mes): cálculo de CiberCuba sobre el caso difundido por la Unión Eléctrica.",
+   "Contrato de Adrián Morejón con Toronto (5 años, 115 millones de dólares): CiberCuba citando a Jeff Passan (ESPN).",
+   "Pelea en redes entre Alofoke y Alex Otaola: declaraciones de ambos en redes, según CiberCuba."
+  ],
+  "sources": [
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Avanza la implementación de las transformaciones en Cuba, aún con desafíos pendientes",
+    "url": "https://www.granma.cu/cuba/2026-11-30/avanza-la-implementacion-de-las-transformaciones-en-cuba-aun-con-desafios-pendientes-30-11-2026-13-11-58"
+   },
+   {
+    "outlet": "Agencia Cubana de Noticias (oficial)",
+    "title": "Evaluó Consejo de Ministros implementación de las transformaciones",
+    "url": "https://www.acn.cu/cuba/evaluo-consejo-de-ministros-implementacion-de-las-transformaciones"
+   },
+   {
+    "outlet": "Cubadebate – Agenda Económica (oficial)",
+    "title": "Consejo de Ministros evalúa la marcha de las transformaciones económicas y sociales del país",
+    "url": "http://agendaeconomica.cubadebate.cu/consejo-de-ministros-evalua-la-marcha-de-las-transformaciones-economicas-y-sociales-del-pais/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Las 176 reformas no mejoraron \"los ingresos en divisas\"",
+    "url": "https://www.14ymedio.com/cuba/gobierno-cubano-lamenta-176-reformas_1_1133912.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "El régimen cubano admite que sus reformas económicas no dan resultados",
+    "url": "https://www.diariodecuba.com/economia/1796122104_70085.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Gobierno de Cuba admite que sus 176 reformas no aumentan los ingresos en divisas ni reducen el déficit fiscal",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e199370-s27061-nid347041-gobierno-cuba-admite-sus-176-reformas-aumentan"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Afectaciones al servicio eléctrico para hoy martes",
+    "url": "https://www.granma.cu/cuba/2026-12-01/afectaciones-al-servicio-electrico-para-hoy-martes-01-12-2026-08-12-27"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente, exilio)",
+    "title": "Brusca contracción de las ventas de combustible de Estados Unidos a Cuba",
+    "url": "https://www.diariodecuba.com/economia/1796083706_70084.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "Magenta: de la lista de CIMEX a los hijos de un ministro y al amigo de \"El Cangrejo\"",
+    "url": "https://www.radiotelevisionmarti.com/a/magenta-de-la-lista-de-cimex-a-los-hijos-de-un-ministro-y-al-amigo-del-cangrejo/485331.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Destapan vínculos entre un negocio de combustible de GAESA, los hijos de un ministro cubano y un amigo de «El Cangrejo»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-01-u1-e208933-s27061-nid347067-destapan-vinculos-negocio-combustible-gaesa-hijos"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "WestJet elimina sus vuelos a Cuba hasta octubre de 2027 por la crisis de combustible",
+    "url": "https://www.radiotelevisionmarti.com/a/westjet-elimina-sus-vuelos-a-cuba-hasta-octubre-de-2027-por-la-crisis-de-combustible/485264.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Miles de cubanos siguen llegando a la costa de Artemisa para recoger mercancías del barco hundido",
+    "url": "https://www.cibercuba.com/noticias/2026-12-01-u1-e74-s27061-nid347090-cientos-cubanos-siguen-llegando-costa-artemisa-recoger"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE UU)",
+    "title": "Presidenta de Costa Rica sobre el régimen cubano: \"Tiene que caer\"",
+    "url": "https://www.radiotelevisionmarti.com/a/presidenta-de-costa-rica-sobre-el-r%C3%A9gimen-cubano-tiene-que-caer/485316.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Diciembre arranca con una caída del dólar y una subida del euro en Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-01-u1-e129488-s27061-nid347089-diciembre-arranca-caida-dolar-subida-euro-cuba"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Holguín anuncia carros fúnebres de «alto confort» tras reconocer las dificultades del servicio",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e74-s27061-nid347014-holguin-anuncia-carros-funebres-alto-confort-tras"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Unión Eléctrica pone de ejemplo a holguinero que instaló paneles solares en su casa y vende energía al SEN",
+    "url": "https://www.cibercuba.com/noticias/2026-11-30-u1-e208512-s27061-nid347036-union-electrica-pone-ejemplo-holguinero-instalo"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Cachorros vs Tigres en los play offs",
+    "url": "https://www.ahora.cu/es/deportes/27800-cachorros-vs-tigres-en-los-play-offs"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Cubano Adrián Morejón obtiene contrato más grande para un relevista en la historia de MLB",
+    "url": "https://www.cibercuba.com/noticias/2026-11-29-u1-e208512-s27066-nid346896-cubano-adrian-morejon-obtiene-contrato-grande"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Andy Cruz se corona campeón mundial de la Federación Internacional de Boxeo",
+    "url": "https://www.cibercuba.com/noticias/2026-11-28-u1-e208574-s27066-nid346832-andy-cruz-corona-campeon-mundial-federacion"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "«Yo piso Miami mil veces»: Alofoke estalla contra Otaola tras sus amenazas de acudir al FBI",
+    "url": "https://www.cibercuba.com/noticias/2026-12-01-u1-e65722-s27065-nid347083-piso-miami-mil-veces-alofoke-estalla-contra-otaola"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita (Bombillo Encendido y los paneles solares) y el chiste de la goma de camión del Mariel son originales, escritos por nosotros en homenaje a La Tremenda Corte y al estilo de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:37",
+    "name": "Titulares: las reformas, los apagones, el combustible, el Mariel y Holguín"
+   },
+   {
+    "t": "06:23",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:20",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:10",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:28",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-01",
+  "file": "ventanita-2026-12-01.mp3",
+  "length": 15966764,
+  "duration": "00:13:18",
+  "guid": "ventanita-2026-12-01",
+  "pubDate": "Tue, 01 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-11-30",
   "kind": "diario",
   "title": "Lunes 30 de noviembre: llega el IVA, el barco hundido frente a Artemisa y Granma bajo el agua",
