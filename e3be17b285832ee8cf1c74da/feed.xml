@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:18:29 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:18:36 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 3, 2026</title>
+      <description>An episode about one scare and three different reactions. A government warning about future-proofing encryption, backed by the biggest names in tech, sent crypto markets to a two-year low overnight, while commentators blamed the messengers, called it a non-event, or made jokes. Also: a contested welfare-cost report and the fight over amnesty, a day of faith, family and a long-running feud, and a debate about where a billionaire's money goes. Four new forecasts and one resolved call go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>An episode about one scare and three different reactions. A government warning about future-proofing encryption, backed by the biggest names in tech, sent crypto markets to a two-year low overnight, while commentators blamed the messengers, called it a non-event, or made jokes. Also: a contested welfare-cost report and the fight over amnesty, a day of faith, family and a long-running feud, and a debate about where a billionaire's money goes. Four new forecasts and one resolved call go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-03.mp3" length="8019884" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 2, 2026</title>
       <description>A Giving Tuesday episode about legacy: one man asks his followers how they'll remember him, and by evening the question has a much bigger frame when one of the most famous investors in history dies at 96. Also: a fight over foster-care savings accounts and which governors have signed up, a heated argument over attacks on churches in the West Bank, a one-day prediction that came true within minutes, and a debate over betting on death. One new forecast is logged and resolved. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
