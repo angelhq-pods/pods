@@ -1,5 +1,177 @@
 [
  {
+  "date": "2026-12-03",
+  "kind": "diario",
+  "title": "Jueves 3 de diciembre: el quinto avión de ayuda, 59 horas de apagón en Matanzas y el juego decisivo de los Cachorros",
+  "summary": "Titulares: aterriza en La Habana el quinto vuelo de ayuda humanitaria de Estados Unidos que distribuye Cáritas; en Matanzas, el primer secretario del Partido sospecha que el Gobierno central no respeta la cuota de déficit eléctrico de la provincia, con circuitos de hasta 59 horas de apagón; la unidad 1 de la termoeléctrica de Felton, en Holguín, entra en proceso de arranque mientras sale la unidad 3 de Cienfuegos; Miami-Dade investiga a empresas que envían combustible a Cuba y sus vínculos con CIMEX; bajan las ventas de combustible de EE. UU. a los privados y República Dominicana pierde casi todo su mercado de huevos en Cuba; la línea oficial en el Día de las FAR y el simposio de transición energética; el caso de un instructor de arte preso en Holguín. Después, el chisme de la cocina (Holguín y Ciego de Ávila se juegan hoy el tercer partido; Industriales a la final occidental; el contrato de Adrián Morejón; el árbitro que cobra cien pesos; Bad Bunny y Shakira; el rumor de Putin en Doral), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Circuitos de Matanzas con hasta 59 horas de apagón y la sospecha del primer secretario del Partido, Mario Sabines, de que el Gobierno central no respeta la cuota de déficit de la provincia: CiberCuba, citando a un periodista oficialista.",
+   "Situación del instructor de arte Andy Michel Osorio Velázquez, detenido en abril en Sagua de Tánamo y preso en la Prisión Provincial de Holguín: Martí Noticias.",
+   "Caída del 39 % en las ventas de combustible de EE. UU. a Cuba en septiembre (343.000 barriles): 14ymedio, a partir de datos de la EIA.",
+   "Contrato de Adrián Morejón con Toronto por cinco años y 115 millones de dólares: 14ymedio, citando a periodistas deportivos.",
+   "Salario de 100 pesos por partido del árbitro Leonel García: 14ymedio, a partir de sus declaraciones en TeleRebelde.",
+   "Tasa informal del dólar (975 CUP) el 3 de diciembre: CiberCuba.",
+   "Posible asistencia de Vladímir Putin a la cumbre del G20 en Doral (14 y 15 de diciembre) y la protesta anunciada si asiste: rumor; el Kremlin no la ha confirmado (CiberCuba)."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Cáritas recibe en La Habana el quinto cargamento de ayuda humanitaria de EE UU",
+    "url": "https://www.14ymedio.com/cuba/caritas-recibe-habana-quinto-cargamento_1_1134027.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Quinto vuelo de ayuda humanitaria de EE.UU. llega a La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e208574-s27061-nid347251-quinto-vuelo-ayuda-humanitaria-eeuu-llega-habana"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por EE. UU.)",
+    "title": "Llega a Cuba el quinto vuelo de ayuda humanitaria enviado por EEUU",
+    "url": "https://www.radiotelevisionmarti.com/a/llega-a-cuba-el-quinto-vuelo-de-ayuda-humanitaria-enviado-por-estados-unidos/485538.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Matanzas acumula hasta 59 horas de apagón: El PCC sospecha que el Gobierno incumple lo pactado",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e208574-s27061-nid347247-matanzas-acumula-59-horas-apagon-pcc-sospecha"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "En proceso de arranque unidad uno de Felton",
+    "url": "https://www.ahora.cu/es/holguin/27814-en-proceso-de-arranque-unidad-uno-de-felton"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Entra Felton, sale Cienfuegos y los apagones cubanos no se enteran",
+    "url": "https://diariodecuba.com/cuba/1796156728_70093.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Hasta dónde puede llegar la investigación abierta en Miami sobre los envíos de combustible a Cuba?",
+    "url": "https://diariodecuba.com/cuba/1796295563_70108.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "EE UU reduce sus exportaciones de combustible a Cuba en septiembre",
+    "url": "https://www.14ymedio.com/cuba/ee-uu-reduce-exportaciones-combustible_1_1133914.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Las exportaciones de huevos de Dominicana a Cuba caen un 90% en favor de EE UU",
+    "url": "https://www.14ymedio.com/cuba/exportaciones-huevos-dominicana-cuba-caen_1_1134003.html"
+   },
+   {
+    "outlet": "EFE vía Infobae (internacional)",
+    "title": "Cuba reitera que se defenderá frente a todo tipo de amenazas y agresiones de EE.UU.",
+    "url": "https://www.infobae.com/america/agencias/2026/12/02/cuba-reitera-que-se-defendera-frente-a-todo-tipo-de-amenazas-y-agresiones-de-eeuu/"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a la Presidencia (oficial)",
+    "title": "Díaz-Canel promete desarrollo, empleo y justicia social con la transición energética en Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-02-u1-e74-s27061-nid347225-diaz-canel-promete-desarrollo-empleo-justicia-social-transicion-energetica"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Cuba amplía incentivos fiscales a sectores económicos",
+    "url": "https://www.prensa-latina.cu/2026/12/03/cuba-amplia-incentivos-fiscales-a-sectores-economicos/"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por EE. UU.)",
+    "title": "Familiares de maestro de Arte de Holguín, impotentes ante su encarcelamiento en prisión de máximo rigor",
+    "url": "https://www.radiotelevisionmarti.com/a/familiares-de-maestro-de-arte-de-holgu%C3%ADn-impotentes-ante-su-encarcelamiento-en-prisi%C3%B3n-de-m%C3%A1ximo-rigor/485478.html"
+   },
+   {
+    "outlet": "Baseball de Cuba",
+    "title": "Ciego de Ávila vence 4-3 a Holguín y fuerza un tercer partido decisivo en la Liga Oriental",
+    "url": "https://www.baseballdecuba.com/postemporada-liga-oriental-ciego-de-avila-vence-4-3-a-holguin-y-fuerza-un-tercer-partido-decisivo-en-la-liga-oriental/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Cachorros vs Tigres en los play offs",
+    "url": "https://www.ahora.cu/es/deportes/27800-cachorros-vs-tigres-en-los-play-offs"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Industriales avanza a la final occidental del béisbol cubano",
+    "url": "https://www.prensa-latina.cu/2026/12/03/industriales-avanza-a-la-final-occidental-del-beisbol-cubano/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Adrián Morejón acuerda con Toronto Blue Jays por cinco años a cambio de 115 millones de dólares",
+    "url": "https://www.14ymedio.com/deportes/pelotero-cubano-adrian-morejon-acuerda_1_1133857.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El árbitro de béisbol Leonel García denuncia que gana 100 pesos por partido",
+    "url": "https://www.14ymedio.com/deportes/arbitro-beisbol-leonel-garcia-denuncia_1_1133958.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Bad Bunny vuelve a coronarse como el artista más escuchado del mundo en Spotify",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u65722-e65722-s27065-nid347272-imparable-bad-bunny-hace-historia-vuelve"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Qué hacía Shakira en una oficina de impuestos de Miami?",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u65722-e65722-s27065-nid347271-hacia-shakira-oficina-impuestos-miami-cubano"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Convocan a protesta del exilio cubano si Putin asiste a cumbre del G20 en Doral",
+    "url": "https://www.cibercuba.com/noticias/2026-12-02-u1-e129488-s27061-nid347196-convocan-protesta-exilio-cubano-putin-asiste-cumbre"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Tasa de cambio en Cuba: ¿a cuánto se venden el dólar y el euro hoy?",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e129488-s27061-nid347273-tasa-cambio-cuba-cuanto-venden-dolar-euro-hoy"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son textos originales de La Ventanita, escritos al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes. No reproducen grabaciones ni guiones de esos artistas. Personajes y anécdotas son inventados. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:40",
+    "name": "Titulares: la ayuda, los apagones, la Felton y el combustible"
+   },
+   {
+    "t": "05:50",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:40",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:29",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:09",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-03",
+  "file": "ventanita-2026-12-03.mp3",
+  "length": 15577964,
+  "duration": "00:12:59",
+  "guid": "ventanita-2026-12-03",
+  "pubDate": "Thu, 03 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-02",
   "kind": "diario",
   "title": "Miércoles 2 de diciembre: Díaz-Canel admite el fracaso de los mercados de barrio, apagones de 1.695 MW y el jonrón de Cedeño",
