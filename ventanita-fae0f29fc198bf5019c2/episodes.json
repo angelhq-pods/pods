@@ -1,5 +1,145 @@
 [
  {
+  "date": "2026-12-04",
+  "kind": "diario",
+  "title": "Viernes 4 de diciembre: lo que dijo el Gobierno del Halima, el fracaso de los mercados de barrio y la paliza de los Cachorros",
+  "summary": "Titulares: la versión oficial sobre el naufragio del buque Halima frente a Artemisa y lo que no explicó; Díaz-Canel admite el fracaso inicial de los mercados de barrio; cuatro proyectos de ley a consulta, con la reforma tributaria y el IVA en camino; el dólar a 977 pesos; la Embajada de EE. UU. alerta por dengue, chikungunya y Oropouche; el informe de noviembre de Cubalex sobre desapariciones forzadas; el cobalto de Moa, en Holguín, según el Servicio Geológico de EE. UU. Después, el chisme de la cocina (Holguín elimina 11-3 a Ciego de Ávila y va contra Granma; muere Alcides Sagarra; Otero Alcántara vestido de Maceo en Art Basel; cierre patronal en las Grandes Ligas; las latas vacías del Halima), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Historial técnico del Halima (82 deficiencias y tres detenciones en inspecciones portuarias): Diario de Cuba, citando una plataforma de inteligencia marítima.",
+   "Paciente de hemodiálisis de Calixto García atendido gracias a particulares, y comparación de precios de mercados de barrio y mipymes en Holguín: 14ymedio.",
+   "Facultades de la ONAT para pedir restricciones migratorias a contribuyentes: CiberCuba, resumiendo el proyecto publicado por Granma.",
+   "Informe de noviembre de Cubalex (14 casos, 16 víctimas): CiberCuba, resumiendo el informe.",
+   "Performance de Otero Alcántara en Art Basel, cierre patronal de la MLB y latas vacías de cerveza Cristal entre la carga del Halima: CiberCuba."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El régimen cubano explica qué ha ocurrido con las mercancías recuperadas y ofrece nuevos detalles del naufragio en Artemisa",
+    "url": "https://www.cibercuba.com/noticias/2026-12-04-u1-e129488-s27061-nid347348-regimen-cubano-explica-ha-ocurrido-mercancias"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Qué dice el régimen cubano sobre el naufragio en sus aguas del buque Halima?",
+    "url": "https://diariodecuba.com/cuba/1796382286_70122.html"
+   },
+   {
+    "outlet": "Associated Press (internacional)",
+    "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken cargo ship",
+    "url": "https://apnews.com/article/cuba-shipwreck-b0155787b9cf602e4959b4b1ba168275"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Díaz-Canel reconoce el fracaso de los mercados de barrio, pero culpa a comerciantes y funcionarios locales",
+    "url": "https://www.14ymedio.com/cuba/diaz-canel-reconoce-fracaso-mercados_1_1134006.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a Granma (oficial)",
+    "title": "Cuba abre a consulta cuatro proyectos de ley que debatirá la Asamblea Nacional en diciembre",
+    "url": "https://www.cibercuba.com/noticias/2026-12-02-u1-e199370-s27061-nid347194-cuba-abre-consulta-cuatro-proyectos-ley-debatira"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El IVA se acerca a Cuba: inflación, inseguridad jurídica y crisis",
+    "url": "https://diariodecuba.com/economia/1796299127_70110.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Novedades en el mercado negro de divisas: sube el dólar y retroceden el euro y la MLC",
+    "url": "https://www.cibercuba.com/noticias/2026-12-04-u1-e129488-s27061-nid347373-novedades-mercado-negro-divisas-sube-dolar"
+   },
+   {
+    "outlet": "Martí Noticias (Gobierno de EE. UU.)",
+    "title": "Embajada de EEUU alerta sobre aumento de dengue, chikungunya y Oropouche en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/embajada-de-eeuu-alerta-sobre-aumento-de-dengue-chikungunya-y-oropouche-en-cuba/485571.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "La dictadura duplica las desapariciones forzadas en noviembre: Cubalex documenta 14 casos y al menos 16 víctimas",
+    "url": "https://www.cibercuba.com/noticias/2026-12-04-u1-e43231-s27061-nid347351-dictadura-duplica-desapariciones-forzadas-noviembre"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Informe de EE.UU. revela el tesoro mineral de 500,000 toneladas que Cuba tiene bajo tierra",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e129488-s27061-nid347279-informe-eeuu-revela-tesoro-mineral-500000-toneladas"
+   },
+   {
+    "outlet": "Baseball de Cuba (independiente)",
+    "title": "Holguín desata su poder ofensivo, elimina a Ciego de Ávila y avanza a la semifinal de la Liga Oriental",
+    "url": "https://www.baseballdecuba.com/postemporada-liga-oriental-holguin-desata-su-poder-ofensivo-elimina-a-ciego-de-avila-y-avanza-a-la-semifinal-de-la-liga-oriental/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Béisbol cubano: Holguín avanza a las semifinales orientales",
+    "url": "https://www.prensa-latina.cu/2026/12/03/beisbol-cubano-holguin-avanza-a-las-semifinales-orientales/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Luto en el deporte cubano: Fallece Alcides Sagarra, legendario entrenador de boxeo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e135253-s27061-nid347283-luto-deporte-cubano-fallece-alcides-sagarra"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Otero Alcántara se pasea por Art Basel Miami Beach vestido de Antonio Maceo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-04-u1-e208574-s27061-nid347346-otero-alcantara-pasea-art-basel-miami-beach-vestido"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Prensa internacional recoge testimonios de cubanos que buscan mercancías del barco hundido cerca de Artemisa",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e208933-s27061-nid347307-prensa-internacional-recoge-testimonios-cubanos"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "La MLB declara cierre patronal: ¿qué implica y cómo afecta a los peloteros cubanos de Grandes Ligas?",
+    "url": "https://www.cibercuba.com/noticias/2026-12-02-u1-e129488-s27066-nid347216-mlb-declara-cierre-patronal-implica-afecta-peloteros"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son textos originales de La Ventanita, escritos al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes. No reproducen grabaciones ni guiones de esos artistas. Personajes y anécdotas son inventados. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:40",
+    "name": "Titulares: el Halima, los mercados de barrio, las leyes nuevas y los mosquitos"
+   },
+   {
+    "t": "06:10",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:58",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:48",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:41",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-04",
+  "file": "ventanita-2026-12-04.mp3",
+  "length": 16165484,
+  "duration": "00:13:28",
+  "guid": "ventanita-2026-12-04",
+  "pubDate": "Fri, 04 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-03",
   "kind": "diario",
   "title": "Jueves 3 de diciembre: el quinto avión de ayuda, 59 horas de apagón en Matanzas y el juego decisivo de los Cachorros",
