@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Angel's private industry and market briefings from the Market Analyst bot. Unlisted feed for personal use.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:08:33 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:56:03 -0700</lastBuildDate>
     <itunes:author>Market Analyst</itunes:author>
     <itunes:owner><itunes:name>Market Analyst</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>OpenAI Stalls, Nvidia Files Late, and the Power Build Gets a Green Light</title>
+      <description>Week of Nov 30–Dec 4, 2026: stocks rose four days running, then gave it all back Friday: the Wall Street Journal reported OpenAI's revenue has stalled about 20% below its own target, and Nvidia filed late, disclosing material weaknesses in its controls, a day after Jensen Huang's Senate hearing. Underneath, the physical… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Week of Nov 30–Dec 4, 2026: stocks rose four days running, then gave it all back Friday: the Wall Street Journal reported OpenAI's revenue has stalled about 20% below its own target, and Nvidia filed late, disclosing material weaknesses in its controls, a day after Jensen Huang's Senate hearing. Underneath, the physical… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-05.mp3" length="13237484" type="audio/mpeg"/>
+      <guid isPermaLink="false">market-analyst-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:11:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monday Addendum: AI rebound extends as Nvidia lags before Huang's hearings</title>
       <description>Monday Addendum (Nov 30, 2026): AI stocks extend their rebound premarket (Nasdaq-100 futures ~+1%, Micron ~+4%, SK hynix +11% in Seoul) but Nvidia lags ~2% ahead of Jensen Huang's testimony in Washington this week; WSJ reports SpaceX and Tesla near an all-stock merger (Tesla up, SpaceX down premarket); Houthi strikes on… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
