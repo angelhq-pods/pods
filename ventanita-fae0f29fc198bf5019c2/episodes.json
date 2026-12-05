@@ -181,6 +181,180 @@
   "pubDate": "Sat, 05 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-05",
+  "kind": "semanal",
+  "topic": "Historia",
+  "title": "Historia: del Tiburón a la caída de Machado, la República entre el azúcar y la pólvora (1909–1933)",
+  "summary": "Especial de historia: la República de 1909 a 1933. José Miguel Gómez, El Tiburón, la lotería y las botellas; el Partido Independiente de Color, la Enmienda Morúa y la masacre de 1912 en el Oriente; Menocal, La Chambelona y los infantes de marina; Cuba en la Primera Guerra Mundial; la Danza de los Millones y el crac bancario de 1920; Zayas, Crowder, el tratado Hay-Quesada y la Protesta de los Trece; Mella y la generación del 23; Machado, la Carretera Central, el Capitolio y la prórroga de poderes; la Habana de la Ley Seca, el son y la visita de Coolidge; la Gran Depresión, Rafael Trejo, el ABC y la Porra; la mediación de Sumner Welles, la huelga general y la salida de Machado el 12 de agosto de 1933; el 4 de septiembre y el sargento Batista.",
+  "unconfirmed": [
+   "El número de muertos de 1912 es discutido: las cifras más citadas van de unos 2.000 a varios miles.",
+   "Los precios del azúcar de 1920 (más de 20 centavos la libra en mayo, unos 4 en diciembre) son las cifras más citadas; la caída porcentual es una cuenta nuestra.",
+   "La autoría del asesinato de Julio Antonio Mella (1929) nunca se aclaró del todo.",
+   "La longitud de la Carretera Central (más de 1.100 km) varía según la fuente."
+  ],
+  "sources": [
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "José Miguel Gómez",
+    "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Miguel_G%C3%B3mez"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Partido Independiente de Color",
+    "url": "https://es.wikipedia.org/wiki/Partido_Independiente_de_Color"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Negro Rebellion (1912)",
+    "url": "https://en.wikipedia.org/wiki/Negro_Rebellion"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Mario García Menocal",
+    "url": "https://es.wikipedia.org/wiki/Mario_Garc%C3%ADa_Menocal"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "La Chambelona (revuelta)",
+    "url": "https://es.wikipedia.org/wiki/Guerrita_de_la_Chambelona"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "History of Cuba (Republic, 1902–1959; sugar boom and crash of 1920)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Cuba"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Alfredo Zayas",
+    "url": "https://es.wikipedia.org/wiki/Alfredo_Zayas"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Tratado Hay-Quesada",
+    "url": "https://es.wikipedia.org/wiki/Tratado_Hay-Quesada"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Protesta de los Trece",
+    "url": "https://es.wikipedia.org/wiki/Protesta_de_los_Trece"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Julio Antonio Mella",
+    "url": "https://es.wikipedia.org/wiki/Julio_Antonio_Mella"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Gerardo Machado",
+    "url": "https://es.wikipedia.org/wiki/Gerardo_Machado"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Carretera Central de Cuba",
+    "url": "https://es.wikipedia.org/wiki/Carretera_Central_(Cuba)"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Sixth Pan-American Conference (1928)",
+    "url": "https://en.wikipedia.org/wiki/Pan-American_Conference"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Rafael Trejo",
+    "url": "https://es.wikipedia.org/wiki/Rafael_Trejo_Gonz%C3%A1lez"
+   },
+   {
+    "outlet": "Wikipedia (en)",
+    "title": "Cuban Revolution of 1933",
+    "url": "https://en.wikipedia.org/wiki/Cuban_Revolution_of_1933"
+   },
+   {
+    "outlet": "EcuRed (oficial cubano)",
+    "title": "Gerardo Machado y Morales",
+    "url": "https://www.ecured.cu/Gerardo_Machado"
+   },
+   {
+    "outlet": "EcuRed (oficial cubano)",
+    "title": "Partido Independiente de Color",
+    "url": "https://www.ecured.cu/Partido_Independiente_de_Color"
+   },
+   {
+    "outlet": "Office of the Historian, U.S. Department of State",
+    "title": "Foreign Relations of the United States, 1933 — Cuba",
+    "url": "https://history.state.gov/historicaldocuments/frus1933v05/ch10"
+   }
+  ],
+  "humor_note": "Episodio de historia sin segmentos de humor. Resumen propio a partir de las fuentes citadas; cifras discutidas señaladas como tales. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:55",
+    "name": "El Tiburón: José Miguel Gómez"
+   },
+   {
+    "t": "01:55",
+    "name": "Mil novecientos doce: la guerra que se quiso olvidar"
+   },
+   {
+    "t": "03:34",
+    "name": "El Mayoral y La Chambelona"
+   },
+   {
+    "t": "04:54",
+    "name": "La Danza de los Millones"
+   },
+   {
+    "t": "06:19",
+    "name": "Zayas, Crowder y los jóvenes del veintitrés"
+   },
+   {
+    "t": "08:07",
+    "name": "Machado: agua, caminos y escuelas"
+   },
+   {
+    "t": "09:37",
+    "name": "La Habana de los años veinte: son, turistas y un presidente de visita"
+   },
+   {
+    "t": "11:20",
+    "name": "La crisis, los estudiantes y el ABC"
+   },
+   {
+    "t": "12:33",
+    "name": "Agosto de mil novecientos treinta y tres"
+   },
+   {
+    "t": "14:02",
+    "name": "Lo que nos dejaron esos veinticuatro años"
+   },
+   {
+    "t": "15:13",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-05",
+  "file": "ventanita-semanal-2026-12-05.mp3",
+  "length": 19056524,
+  "duration": "00:15:53",
+  "guid": "ventanita-semanal-2026-12-05",
+  "pubDate": "Sat, 05 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-04",
   "kind": "diario",
   "title": "Viernes 4 de diciembre: lo que dijo el Gobierno del Halima, el fracaso de los mercados de barrio y la paliza de los Cachorros",
