@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:28:38 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:35:14 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 5, 2026</title>
+      <description>Day three of a cryptography scare: an unsourced claim about a code-breaking breakthrough spreads, gets denied, and lands on a market that was already sliding toward its lowest level in nearly three years. Also: going all in versus buying on a schedule, a fight over what to do with Bitcoin's oldest coins, a deadly subway attack in Brooklyn, a cancer-vaccine stock rally, and warnings about surveillance and political persecution. Four new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Day three of a cryptography scare: an unsourced claim about a code-breaking breakthrough spreads, gets denied, and lands on a market that was already sliding toward its lowest level in nearly three years. Also: going all in versus buying on a schedule, a fight over what to do with Bitcoin's oldest coins, a deadly subway attack in Brooklyn, a cancer-vaccine stock rally, and warnings about surveillance and political persecution. Four new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-05.mp3" length="8372204" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 4, 2026</title>
       <description>The morning after a cryptography scare: a tech executive's deleted post becomes the villain of the day, calls for a securities investigation, and a dip-buying spree with a pizza tradition. Also: whether banks or Bitcoin are the real target of code-breaking, a year-end tax tip, a day of faith and redemption, a strong-dollar explainer, and a bruising Senate hearing for a chip CEO. Four new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
