@@ -1,5 +1,186 @@
 [
  {
+  "date": "2026-12-05",
+  "kind": "diario",
+  "title": "Sábado 5 de diciembre: la avioneta del Capitolio, el piloto canadiense y Holguín contra Granma",
+  "summary": "Titulares: una avioneta lanza octavillas y carne seca sobre el centro de La Habana; quién es el piloto según el sheriff de Monroe y la AP; la nota del Minfar y la reacción de Díaz-Canel, y lo que no explica; Trump dice que La Habana 'llama todo el tiempo' buscando un acuerdo; reunión del Departamento de Estado con periodistas independientes; Human Rights Watch denuncia una ola represiva contra la prensa; el dólar a 975 pesos; roban la Victoria alada del monumento a Vicente García en Las Tunas; denuncia sobre la sala de hemodiálisis de Bayamo. Después, el chisme de la cocina (los videos de la carrera por los paquetes, los rumores de lo recogido, las burlas, la semifinal Holguín-Granma, Milenita y el Gallinero Fest), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Liberación del piloto sin cargos el mismo viernes: CiberCuba, citando a un periodista de Telemundo 51.",
+   "Perfil de Facebook que transmitió el vuelo y el nombre 'Operation Meat Stick': Diario de Cuba.",
+   "Negación del Departamento de Estado de cualquier participación de EE. UU.: CiberCuba.",
+   "Lo que algunos habaneros dicen haber recogido (medicamentos, leche, celulares, dólares): testimonios recogidos por CiberCuba; tratado como rumor.",
+   "Robo de la estatuilla del monumento a Vicente García en Las Tunas: CiberCuba, citando denuncias en redes.",
+   "Paralización de la sala de hemodiálisis de Bayamo: denuncia en Facebook de un paciente, publicada por CiberCuba; sin confirmación oficial."
+  ],
+  "sources": [
+   {
+    "outlet": "Associated Press (internacional)",
+    "title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
+    "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Minfar: Provocadora e irresponsable violación del espacio aéreo cubano",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/04/minfar-provocadora-e-irresponsable-violacion-del-espacio-aereo-cubano/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel denuncia \"flagrante violación\" del espacio aéreo cubano: una \"provocación contrarrevolucionaria\"",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/04/diaz-canel-denuncia-flagrante-violacion-del-espacio-aereo-cubano-y-califica-el-hecho-de-provocacion-contrarrevolucionaria/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Avioneta sobrevuela el corazón de La Habana y lanza octavillas junto al Capitolio",
+    "url": "https://www.cibercuba.com/noticias/2026-12-04-u1-e74-s27061-nid347380-avioneta-sobrevuela-corazon-habana-lanza-octavillas"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Minfar califica de \"acto provocador e irresponsable\" sobrevuelo de avioneta sobre La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347429-minfar-califica-acto-provocador-irresponsable"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Liberan sin cargos al canadiense señalado como piloto de la avioneta que sobrevoló La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347428-liberan-cargos-al-canadiense-senalado-piloto"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Un enigmático piloto canadiense, tras el lanzamiento de octavillas en La Habana",
+    "url": "https://diariodecuba.com/cuba/1796417268_70136.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU.)",
+    "title": "Una avioneta sobrevuela La Habana y lanza volantes con mensajes de cambio",
+    "url": "https://www.radiotelevisionmarti.com/a/una-avioneta-sobrevuela-la-habana-y-lanza-volantes/485627.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Trump sobre el régimen cubano: 'Están llamando todo el tiempo. Quieren un acuerdo'",
+    "url": "https://diariodecuba.com/cuba/1796475472_70140.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU.)",
+    "title": "Trump afirma que Cuba está \"al límite\" y que \"les queda muy poco\"",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-afirma-que-cuba-est%C3%A1-al-l%C3%ADmite-y-que-les-queda-muy-poco/485712.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU.)",
+    "title": "Representantes de EEUU se reúnen con activistas y periodistas independientes en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/representantes-de-eeuu-se-re%C3%BAnen-con-activistas-y-periodistas-independiente-en-cuba/485713.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU.)",
+    "title": "Human Rights Watch denuncia ola represiva contra periodistas en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/human-rights-watch-denuncia-ola-represiva-contra-periodistas-en-cuba/485637.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Human Rights Watch expone la represión de La Habana contra periodistas y exige respuestas",
+    "url": "https://diariodecuba.com/derechos-humanos/1796400240_70125.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Euro cae más de 25 pesos en una semana y el dólar retrocede hasta los 975 CUP",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347427-euro-cae-25-pesos-semana-dolar-retrocede-975-cup"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Roban estatuilla de bronce del monumento al mayor general Vicente García en Las Tunas",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347425-roban-estatuilla-bronce-monumento-al-mayor-general"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Denuncia sobre Hemodiálisis en Granma",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209395-s27061-nid347431-denuncia-hemodialisis-granma-pacientes-siguen-rumbo"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Un paquete cae de la avioneta y desata una carrera para recogerlo junto al Capitolio habanero",
+    "url": "https://www.cibercuba.com/noticias/2026-12-04-u1-e208574-s27061-nid347417-paquete-cae-avioneta-desata-carrera-recogerlo-junto"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Medicamentos, leche, celulares y dólares entre lo que habaneros aseguran haber recogido tras sobrevuelo de avioneta",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347436-medicamentos-leche-celulares-dolares-habaneros"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Perro Salchicha sobrevuela el Capitolio: Fábula de la defensa antiaérea cubana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e207888-s27061-nid347439-perro-salchicha-sobrevuela-capitolio-fabula-defensa"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen se gana burlas tras el lanzamiento de octavillas sobre La Habana y Díaz-Canel se queja: 'provocación'",
+    "url": "https://diariodecuba.com/cuba/1796403751_70132.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Comienzan las semifinales zonales en el béisbol cubano",
+    "url": "https://www.prensa-latina.cu/2026/12/05/comienzan-las-semifinales-zonales-en-el-beisbol-cubano/"
+   },
+   {
+    "outlet": "Baseball de Cuba (independiente)",
+    "title": "Semifinal Oriental: Granma y Holguín, una rivalidad que no muestra claro favorito",
+    "url": "https://www.baseballdecuba.com/postemporada-semifinal-oriental-granma-y-holguin-una-rivalidad-que-no-muestra-claro-favorito-por-el-oriente/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Milenita recuerda cuando recibió la mejor noticia de su vida",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u208487-e208487-s27061-nid347430-milenita-recuerda-cuando-recibio-mejor-noticia"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "En El Gallinero Fest, más de 25 artistas abordan desde el humor las desgracias de la vida en Cuba",
+    "url": "https://www.14ymedio.com/cultura/gallinero-fest-25-artistas-abordan_1_1133617.html"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son textos originales de La Ventanita, escritos al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes. No reproducen grabaciones ni guiones de esos artistas. Personajes y anécdotas son inventados. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:45",
+    "name": "Titulares: la avioneta del Capitolio, Trump, los periodistas y el Oriente"
+   },
+   {
+    "t": "06:06",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:02",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:04",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:43",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-05",
+  "file": "ventanita-2026-12-05.mp3",
+  "length": 16254284,
+  "duration": "00:13:33",
+  "guid": "ventanita-2026-12-05",
+  "pubDate": "Sat, 05 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-04",
   "kind": "diario",
   "title": "Viernes 4 de diciembre: lo que dijo el Gobierno del Halima, el fracaso de los mercados de barrio y la paliza de los Cachorros",
