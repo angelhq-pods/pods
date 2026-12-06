@@ -165,6 +165,178 @@
   "pubDate": "Sun, 06 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-06",
+  "kind": "semanal",
+  "topic": "Economía",
+  "title": "Economía: el dólar a las puertas de mil, el IVA que viene y quién paga la basura",
+  "summary": "Especial de economía: el dólar informal pasó de 750 a casi 1.000 pesos en dos meses y por qué; un almuerzo para seis en Manzanillo frente al salario mínimo y la pensión mínima; más de 48.000 personas vulnerables en Camagüey; los cuatro impuestos que el Gobierno lleva a la Asamblea (IVA en dólares a las importaciones, residuos, turismo y tasa geológica) y lo que dicen los críticos; el Decreto 180 que cobra los servicios comunales y el plan del PNUD para la basura de La Habana; el Estado alquila instalaciones a privados y admite el tropiezo de los mercados de barrio; el turismo vacío según la CEPAL y la salida de las cadenas españolas; en Holguín, el parque de baterías de Cueto y la financiación de Sherritt que deja abierta la vuelta a Moa; la versión oficial; y qué mirar: 14 y 17 de diciembre y 1 de enero.",
+  "unconfirmed": [
+   "Costo de 5.375 pesos de un almuerzo para seis en Manzanillo: una publicación en Facebook recogida por CiberCuba.",
+   "Proyección de que el dólar llegue más caro a Fin de Año: pronóstico de Diario de Cuba, no un dato.",
+   "Retirada de Meliá, Iberostar y Barceló de Cuba: según CiberCuba.",
+   "Reservas de cobalto de unas 500.000 toneladas: informe del USGS citado por CiberCuba.",
+   "Cifras de la CEPAL (caída del PIB y del turismo): estimaciones del organismo citadas por Cubanet.",
+   "Porcentaje de vulnerables en Camagüey (más del 7 %): cálculo de CiberCuba con datos de la ONEI."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Así cierra el mercado informal en Cuba: el dólar finaliza el día sin cambios",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347497-asi-cierra-mercado-informal-cuba-dolar-finaliza-dia"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "250 pesos en dos meses: la carrera del dólar en Cuba por llegar aún más caro al Fin de Año",
+    "url": "https://diariodecuba.com/economia/1796409220_70134.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Cómo puede comer una familia cubana? Calculan en más de 5 mil pesos el costo de un almuerzo para seis personas en Manzanillo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209363-s27061-nid347489-puede-comer-familia-cubana-calculan-5-mil-pesos"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Camagüey tiene más de 48 mil personas en situación de vulnerabilidad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209363-s27061-nid347491-camaguey-tiene-48-mil-personas-situacion"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "ONAT: Cuatro nuevas propuestas tributarias llegarán a la Asamblea Nacional en diciembre",
+    "url": "http://www.cubadebate.cu/noticias/2026/11/28/onat-cuatro-nuevas-propuestas-tributarias-llegaran-a-la-asamblea-nacional-en-diciembre/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El IVA se acerca a Cuba: inflación, inseguridad jurídica y crisis",
+    "url": "https://diariodecuba.com/economia/1796299127_70110.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Editorial: Disparates fiscales para hundir más a Cuba",
+    "url": "https://diariodecuba.com/foro-ddc/1796381346_70114.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Que los pague la gente: el régimen ya tiene solución para el caos en los servicios comunales",
+    "url": "https://diariodecuba.com/cuba/1796254139_70105.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El PNUD lanza un programa para paliar, otra vez, las ineficiencias del régimen cubano",
+    "url": "https://diariodecuba.com/cuba/1796483849_70141.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Entregar espacios estatales a gestores privados: La Habana descarga sus incapacidades",
+    "url": "https://diariodecuba.com/economia/1796563023_70149.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Apenas dos meses tarda el régimen cubano en reconocer el fracaso de los mercados de barrio",
+    "url": "https://diariodecuba.com/cuba/1796313778_70111.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cubano admite que sus reformas económicas no dan resultados",
+    "url": "https://diariodecuba.com/economia/1796122104_70085.html"
+   },
+   {
+    "outlet": "Cubanet (independiente)",
+    "title": "Esteban Lazo convoca a la Asamblea Nacional para el 17 de diciembre sin adelantar la agenda",
+    "url": "https://www.cubanet.org/esteban-lazo-convoca-a-la-asamblea-nacional-para-el-17-de-diciembre-sin-adelantar-la-agenda/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Volverán las hoteleras españolas a una Cuba sin GAESA?",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u207888-e207888-s27061-nid347503-volveran-hoteleras-espanolas-cuba-gaesa"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a Radio Angulo (oficial)",
+    "title": "Díaz-Canel inaugura en Holguín tercer sistema de baterías de 50 MW",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347448-diaz-canel-inaugura-holguin-tercer-sistema-baterias"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Sherritt consigue una inyección millonaria y reaviva la opción de reactivar sus negocios en Cuba",
+    "url": "https://diariodecuba.com/economia/1796430428_70138.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando al USGS (EE. UU.)",
+    "title": "Informe de EE.UU. revela el tesoro mineral de 500,000 toneladas que Cuba tiene bajo tierra",
+    "url": "https://www.cibercuba.com/noticias/2026-12-03-u1-e129488-s27061-nid347279-informe-eeuu-revela-tesoro-mineral-500000-toneladas"
+   },
+   {
+    "outlet": "Parlamento cubano (oficial)",
+    "title": "Dictamen al proyecto de Ley del Presupuesto del Estado para el año 2026",
+    "url": "https://www.parlamentocubano.gob.cu/sites/default/files/documento/2025-12/dictamen-al-proyecto-de-presupuesto-del-estado-para-el-ano-2026.pdf"
+   }
+  ],
+  "humor_note": "Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:55",
+    "name": "El dólar a las puertas de mil"
+   },
+   {
+    "t": "03:14",
+    "name": "La mesa y el salario"
+   },
+   {
+    "t": "05:04",
+    "name": "Los impuestos que vienen en enero"
+   },
+   {
+    "t": "07:09",
+    "name": "Que paguen los vecinos: la basura y los servicios"
+   },
+   {
+    "t": "08:36",
+    "name": "El Estado alquila lo que no puede mantener"
+   },
+   {
+    "t": "09:55",
+    "name": "El turismo se quedó vacío"
+   },
+   {
+    "t": "11:12",
+    "name": "Holguín: las baterías de Cueto y el níquel de Moa"
+   },
+   {
+    "t": "13:13",
+    "name": "La versión oficial"
+   },
+   {
+    "t": "14:20",
+    "name": "Qué mirar en las próximas semanas"
+   },
+   {
+    "t": "15:34",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-06",
+  "file": "ventanita-semanal-2026-12-06.mp3",
+  "length": 19490444,
+  "duration": "00:16:14",
+  "guid": "ventanita-semanal-2026-12-06",
+  "pubDate": "Sun, 06 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-05",
   "kind": "diario",
   "title": "Sábado 5 de diciembre: la avioneta del Capitolio, el piloto canadiense y Holguín contra Granma",
