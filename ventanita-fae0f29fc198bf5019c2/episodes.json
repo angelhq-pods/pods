@@ -1,5 +1,170 @@
 [
  {
+  "date": "2026-12-06",
+  "kind": "diario",
+  "title": "Domingo 6 de diciembre: el recado de la CIA, el almuerzo de cinco mil pesos y las mil impulsadas de Despaigne",
+  "summary": "Titulares: el director de la CIA, John Ratcliffe, cuenta que en mayo advirtió a La Habana 'no dejen que les pase lo que a Maduro' y dice que la campaña para captar colaboradores 'está funcionando'; el piloto de la avioneta queda libre y anuncia una flotilla; Díaz-Canel recibe a congresistas colombianos; el dólar se queda en 975 pesos; un almuerzo para seis en Manzanillo cuesta más que el salario mínimo; Camagüey reconoce más de 48.000 personas vulnerables; tercer parque de baterías en Cueto, Holguín; Sherritt consigue financiación y deja abierta la vuelta a Moa; saquean la ermita del Potosí en Guanabacoa. Después, el chisme de la cocina (Granma 16, Holguín 7 en la semifinal oriental y las mil impulsadas de Despaigne, el alias del piloto, los rumores de los paquetes y una boda en Miami), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Planes del piloto Steven Mylrea de organizar una flotilla de ayuda y la fecha del 10 de diciembre: su propio manifiesto en Facebook, según CiberCuba.",
+   "Costo de 5.375 pesos de un almuerzo para seis personas en Manzanillo: una publicación en Facebook recogida por CiberCuba.",
+   "Saqueo de la ermita del Santo Cristo de Potosí y falta de respuesta policial: testimonio del párroco a Martí Noticias, repetido por CiberCuba; sin versión oficial.",
+   "Que habaneros recogieran dólares y celulares de los paquetes de la avioneta: rumor en redes, no probado.",
+   "Alias en redes del piloto: CiberCuba."
+  ],
+  "sources": [
+   {
+    "outlet": "Fox News (EE. UU.)",
+    "title": "CIA Director Ratcliffe warns Cuba over Maduro's fate during Havana visit",
+    "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana"
+   },
+   {
+    "outlet": "Bloomberg vía Hindustan Times (internacional)",
+    "title": "CIA chief warns Cuba of 'Maduro-style' operation",
+    "url": "https://www.hindustantimes.com/world-news/cia-chief-warns-cuba-of-maduro-style-operation-accuses-it-of-allowing-iran-china-to-operate-with-impunity-101796524238330.html"
+   },
+   {
+    "outlet": "Quartz, citando a AP (internacional)",
+    "title": "CIA director Ratcliffe says he warned Cuba of U.S. military action",
+    "url": "https://qz.com/cia-director-ratcliffe-warned-cuba-military-action-120626"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Director de la CIA revela cuál fue su mensaje durante visita a Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347500-director-cia-revela-cual-fue-mensaje-durante-visita"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Director de la CIA confirma que su campaña para captar colaboradores en Cuba está dando resultados",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e207888-s27061-nid347504-director-cia-confirma-campana-captar-colaboradores"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'No dejen que les pase lo que a Maduro': el mensaje de la CIA que La Habana ignora",
+    "url": "https://diariodecuba.com/cuba/1796554441_70148.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Piloto que voló sobre La Habana rompe el silencio sobre sus próximos pasos",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e208574-s27061-nid347463-piloto-volo-habana-rompe-silencio-sus-proximos-pasos"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a la Presidencia de Cuba (oficial)",
+    "title": "Congresistas colombianos se reúnen con Díaz-Canel y emiten declaración sobre avioneta",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347498-congresistas-colombianos-reunen-diaz-canel-emiten"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Reacciones vagas: el incidente de la avioneta en La Habana expone la soledad del régimen",
+    "url": "https://diariodecuba.com/cuba/1796499311_70145.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Así cierra el mercado informal en Cuba: el dólar finaliza el día sin cambios",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347497-asi-cierra-mercado-informal-cuba-dolar-finaliza-dia"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "250 pesos en dos meses: la carrera del dólar en Cuba por llegar aún más caro al Fin de Año",
+    "url": "https://diariodecuba.com/economia/1796409220_70134.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Cómo puede comer una familia cubana? Calculan en más de 5 mil pesos el costo de un almuerzo para seis personas en Manzanillo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209363-s27061-nid347489-puede-comer-familia-cubana-calculan-5-mil-pesos"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Camagüey tiene más de 48 mil personas en situación de vulnerabilidad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209363-s27061-nid347491-camaguey-tiene-48-mil-personas-situacion"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a Radio Angulo (oficial)",
+    "title": "Díaz-Canel inaugura en Holguín tercer sistema de baterías de 50 MW",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u1-e209363-s27061-nid347448-diaz-canel-inaugura-holguin-tercer-sistema-baterias"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Sherritt consigue una inyección millonaria y reaviva la opción de reactivar sus negocios en Cuba",
+    "url": "https://diariodecuba.com/economia/1796430428_70138.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a Martí Noticias (EE. UU.)",
+    "title": "Saquean histórica ermita del siglo XVII en Guanabacoa y la policía no aparece",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347495-saquean-historica-ermita-siglo-xvii-guanabacoa"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Alazanes derrotan a los Cachorros en Serie Nacional de béisbol",
+    "url": "https://www.radioangulo.cu/2026/12/06/alazanes-derrotan-a-los-cachorros-en-serie-nacional-de-beisbol/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Granma golpea primero en la semifinal oriental del béisbol cubano",
+    "url": "https://www.prensa-latina.cu/2026/12/05/granma-golpea-primero-en-la-semifinal-oriental-del-beisbol-cubano/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "65 Serie Nacional de Béisbol: Pinar del Río y Granma quedan a un triunfo de las finales zonales",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/05/65-serie-nacional-de-beisbol-pinar-del-rio-y-granma-quedan-a-un-triunfo-de-las-finales-zonales/"
+   },
+   {
+    "outlet": "Tele Rebelde (oficial)",
+    "title": "Vegueros y Alazanes acarician las semifinales",
+    "url": "https://www.telerebelde.icrt.cu/beisbol/vegueros-y-alazanes-acarician-las-semifinales/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Bis La Médium y Nilo Benítez se dan el «sí, acepto» en una boda íntima en Miami",
+    "url": "https://www.cibercuba.com/noticias/2026-12-05-u208487-e208487-s27065-nid347471-bis-medium-reconocida-guia-espiritual-cubana"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son textos originales de La Ventanita, escritos al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes. No reproducen grabaciones ni guiones de esos artistas. Personajes y anécdotas son inventados. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:43",
+    "name": "Titulares: la CIA, la avioneta, el bolsillo y el Oriente"
+   },
+   {
+    "t": "06:05",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:06",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:20",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "13:04",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-06",
+  "file": "ventanita-2026-12-06.mp3",
+  "length": 16664684,
+  "duration": "00:13:53",
+  "guid": "ventanita-2026-12-06",
+  "pubDate": "Sun, 06 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-05",
   "kind": "diario",
   "title": "Sábado 5 de diciembre: la avioneta del Capitolio, el piloto canadiense y Holguín contra Granma",
