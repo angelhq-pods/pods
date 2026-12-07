@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Angel's private industry and market briefings from the Market Analyst bot. Unlisted feed for personal use.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:56:03 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:08:13 -0700</lastBuildDate>
     <itunes:author>Market Analyst</itunes:author>
     <itunes:owner><itunes:name>Market Analyst</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Monday Addendum: Tesla-SpaceX Talks End, Chips Slide Into the Open</title>
+      <description>Monday Addendum (Dec 7, 2026): Tesla and SpaceX end merger talks over valuation (Tesla ~-8.5% premarket, SpaceX ~flat); Nvidia slides ~5% premarket to ~$131 after a reported DOJ probe of ex-Megaspeed exec Alice Huang, while Taiwan's Taiex falls ~5% and chip names (Micron, Broadcom, Oracle) slip; Anthropic dips after… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Monday Addendum (Dec 7, 2026): Tesla and SpaceX end merger talks over valuation (Tesla ~-8.5% premarket, SpaceX ~flat); Nvidia slides ~5% premarket to ~$131 after a reported DOJ probe of ex-Megaspeed exec Alice Huang, while Taiwan's Taiex falls ~5% and chip names (Micron, Broadcom, Oracle) slip; Anthropic dips after… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-07.mp3" length="5773964" type="audio/mpeg"/>
+      <guid isPermaLink="false">market-analyst-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>OpenAI Stalls, Nvidia Files Late, and the Power Build Gets a Green Light</title>
       <description>Week of Nov 30–Dec 4, 2026: stocks rose four days running, then gave it all back Friday: the Wall Street Journal reported OpenAI's revenue has stalled about 20% below its own target, and Nvidia filed late, disclosing material weaknesses in its controls, a day after Jensen Huang's Senate hearing. Underneath, the physical… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
