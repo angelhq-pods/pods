@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:26:56 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:28:32 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 7, 2026</title>
+      <description>A quiet Sunday after a week of crypto panic: a saint's lesson about courage, a fight over whether New York's subway is safe for families, and why a famous acquitted Marine keeps coming up in politics talk. Also: U.S. stocks start trading nearly around the clock, a forecast that the Trump-style outsider era is over, and an unexpected argument about health and sleep. Plus the latest on tracked predictions. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A quiet Sunday after a week of crypto panic: a saint's lesson about courage, a fight over whether New York's subway is safe for families, and why a famous acquitted Marine keeps coming up in politics talk. Also: U.S. stocks start trading nearly around the clock, a forecast that the Trump-style outsider era is over, and an unexpected argument about health and sleep. Plus the latest on tracked predictions. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-07.mp3" length="8367884" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Weekly X Recap — Dec 6, 2026</title>
       <description>A week told as a story: a government warning about encryption that turned into a four-day crypto crash, the hunt for someone to blame, and two very different ways of buying the panic. Then a famous investor's death and a week of thinking about legacy and giving, plus a darker political mood answered with faith. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
