@@ -1,5 +1,181 @@
 [
  {
+  "date": "2026-12-07",
+  "kind": "diario",
+  "title": "Lunes 7 de diciembre: el piloto perdido en los Everglades, los aduaneros sin celular y el juego decisivo de Holguín",
+  "summary": "Titulares: el piloto canadiense Steven Mylrea, el de la avioneta sobre La Habana, cae en los Everglades y queda desaparecido, mientras su Facebook dice que está 'vivo y bien'; China respalda a La Habana; el coordinador de Asuntos Cubanos de EE. UU. se reúne con sociedad civil en La Habana; un decreto prohíbe a los aduaneros regalos, celular personal y dinero en las áreas de control; los dueños de la carga del Halima piden respuestas; el ministro de Salud de Brasil visita Cuba; el dólar sigue en 975 pesos; reabre el Jardín Botánico; un jubilado de Holguín denuncia un descuento en su pensión y un barrio de Placetas lleva quince días sin luz. Después, el chisme de la cocina (Holguín iguala la semifinal con Granma y hoy se juega el decisivo, Yoán Moncada firma con los Cachorros de Chicago, la perrita Mexicali en décimas y los rumores sobre la cuenta del piloto), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Mensajes de Facebook en los que Steven Mylrea dice estar 'vivo y bien': ningún medio ni autoridad ha confirmado que los escribiera él ni dónde está.",
+   "Plan del piloto de una línea de 78 barcos frente a Cuba y de instalarse en un lugar apartado de la isla: solo sus publicaciones.",
+   "Descuento de 400 pesos mensuales en la pensión de un jubilado de Holguín: su denuncia en Facebook, recogida por CiberCuba; sin respuesta oficial.",
+   "Quince días sin electricidad en Báez, Placetas, y el puesto 14 del transformador en la lista de espera: denuncia en Facebook recogida por CiberCuba; no confirmado oficialmente.",
+   "Que los mensajes del perfil del piloto los escriba otra persona: rumor en redes, no probado.",
+   "Reapertura del Jardín Botánico Nacional el 22 de diciembre: anuncio de la institución recogido por CiberCuba."
+  ],
+  "sources": [
+   {
+    "outlet": "Miami Herald (EE. UU.)",
+    "title": "Pilot who flew to Cuba crashes in Everglades, sheriff says",
+    "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318423896.html"
+   },
+   {
+    "outlet": "CBS News Miami (EE. UU.)",
+    "title": "Pilot who dropped leaflets over Cuba says he's alive as authorities search after Everglades landing",
+    "url": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-plane-crash-florida-everglades-120626/"
+   },
+   {
+    "outlet": "CBC News (internacional, Canadá)",
+    "title": "Canadian who flew over Cuba is missing after 2nd flight ends in emergency landing in Florida",
+    "url": "https://www.cbc.ca/news/world/canadian-pilot-cuba-florida-missing-9.7450596"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Dónde está Steven Mylrea, el piloto que sobrevoló la capital cubana?",
+    "url": "https://diariodecuba.com/cuba/1796627313_70157.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Piloto que sobrevoló Cuba en avioneta se encuentra desaparecido tras estrellarse en los Everglades",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e208512-s27061-nid347568-piloto-sobrevolo-cuba-avioneta-encuentra"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«Estamos vivos y bien»: mensaje desde el perfil de Facebook del piloto canadiense que sobrevoló La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347571-estamos-vivos-bien-mensaje-perfil-facebook-piloto"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Piloto que sobrevoló La Habana desaparece en Everglades",
+    "url": "https://www.radioangulo.cu/2026/12/07/piloto-que-sobrevolo-la-habana-desaparece-en-everglades/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "China condena violación de soberanía y respalda a Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/07/china-condena-violacion-de-soberania-y-respalda-a-cuba/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Estados Unidos se reúne con la sociedad civil cubana",
+    "url": "https://www.14ymedio.com/cuba/departamento-estado-reunion-periodistas-independientes_1_1134147.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU., financiado por el Gobierno)",
+    "title": "Representantes de EEUU se reúnen con activistas y periodistas independientes en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/representantes-de-eeuu-se-re%C3%BAnen-con-activistas-y-periodistas-independiente-en-cuba/485713.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Aduana de Cuba prohíbe celulares y regalos a sus agentes",
+    "url": "https://diariodecuba.com/cuba/1796652235_70160.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cuba regula el trabajo de sus aduaneros: Ni regalos, ni celulares personales, ni dinero durante los controles",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208933-s27061-nid347540-cuba-regula-trabajo-sus-aduaneros-ni-regalos-ni"
+   },
+   {
+    "outlet": "14ymedio (independiente), citando a la Administración Marítima de Cuba (oficial)",
+    "title": "En el naufragio del 'Halima' llegaron a las costas 41 contenedores",
+    "url": "https://www.14ymedio.com/cuba/naufragio-halima-salvaron-13-16_1_1134078.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'Nadie nos dice nada': los afectados por el naufragio del Halima buscan respuestas",
+    "url": "https://diariodecuba.com/cuba/1796572610_70150.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«Oficialmente nadie nos dice si nos van a pagar»: Aparecen los dueños de las mercancías del Halima",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e208933-s27061-nid347557-nadie-nos-dice-nos-van-pagar-aparecen-duenos"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Granma (oficial)",
+    "title": "¿Qué busca en Cuba el ministro brasileño de Salud que negoció Más Médicos?",
+    "url": "https://diariodecuba.com/cuba/1796646623_70159.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Jornada de contrastes en el mercado informal cubano: el dólar resiste y el euro cae",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347567-jornada-contrastes-mercado-informal-cubano-dolar"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Tras ocho meses cerrado, reabrirá Jardín Botánico Nacional de Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347558-tras-ocho-meses-cerrado-reabrira-jardin-botanico"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Jubilado en Holguín tramitó un aumento de pensión por viudez y el INASS terminó descontándole 400 pesos al mes",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209363-s27061-nid347541-jubilado-holguin-tramito-aumento-pension-viudez"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Denuncian 15 días sin electricidad en poblado de Placetas",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347565-denuncian-15-dias-electricidad-poblado-placetas"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Cachorros derrotan a Alazanes en semifinal oriental de Serie Nacional de béisbol",
+    "url": "https://www.radioangulo.cu/2026/12/06/serie-nacional-cachorros-fuerza-el-desenlace-en-la-semifinal-oriental/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Yoán Moncada vuelve a Chicago, ahora con los Cachorros",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27066-nid347521-yoan-moncada-vuelve-chicago-ahora-cachorros-firma"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Entrevista exclusiva con Mexicali, la perrita que sobrevoló La Habana junto al piloto canadiense",
+    "url": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209395-s27065-nid347549-entrevista-exclusiva-mexicali-perrito-sobrevolo"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son textos originales de La Ventanita, escritos al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes. No reproducen grabaciones ni guiones de esos artistas. Personajes y anécdotas son inventados. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:46",
+    "name": "Titulares: el piloto perdido, la Aduana, el Halima y el Oriente"
+   },
+   {
+    "t": "05:52",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:03",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:14",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:59",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-07",
+  "file": "ventanita-2026-12-07.mp3",
+  "length": 16477484,
+  "duration": "00:13:44",
+  "guid": "ventanita-2026-12-07",
+  "pubDate": "Mon, 07 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-06",
   "kind": "diario",
   "title": "Domingo 6 de diciembre: el recado de la CIA, el almuerzo de cinco mil pesos y las mil impulsadas de Despaigne",
