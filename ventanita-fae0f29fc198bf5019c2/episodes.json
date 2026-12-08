@@ -1,5 +1,170 @@
 [
  {
+  "date": "2026-12-08",
+  "kind": "diario",
+  "title": "Martes 8 de diciembre: el piloto acampado en los Everglades, la CIA mira a Cuba y Holguín se queda a las puertas de la final",
+  "summary": "Titulares: el piloto canadiense Steven Mylrea aparece en una transmisión desde los Everglades y llama a los cubanos a salir en silencio el 10 de diciembre; el director de la CIA dice que el equipo de la captura de Maduro está enfocado en Cuba y Trump habla de cambios en dos años o antes; el canciller cubano responde sobre derechos humanos; noviembre cierra con 426 acciones represivas según el OCDH; EE. UU. pide la libertad de Henry Constantín; el mensaje de Lula que trajo el ministro de Salud de Brasil; el dengue multiplicado por once; muere una mujer en una mina ilegal de oro en Camagüey; un avión de vigilancia de EE. UU. bordea la isla; el dólar en 970; homenaje a Alcides Sagarra; y la Universidad de Ciencias Médicas de Holguín, sede de la Academia de Ciencias. Después, el chisme de la cocina (Granma elimina a Holguín 11 a 9, Andy García y el Kennedy Center, el Festival de Cine a un centavo, el Bitcoin en la basura de Miami y los rumores del piloto), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Mensajes y transmisiones en el perfil de Facebook atribuido a Steven Mylrea: ni Diario de Cuba ni Reuters han podido confirmar que los escriba él.",
+   "Cifras de 289 personas armadas y 34 embarcaciones listas para respaldar una acción el 10 de diciembre: solo lo dicen esas publicaciones, sin pruebas; ninguna autoridad lo confirma.",
+   "Vuelo de más de 15 horas de una aeronave de la Marina de EE. UU. alrededor de Cuba: solo CiberCuba, a partir de datos de Flightradar24 difundidos en redes; sin comentario oficial.",
+   "Muerte de una mujer de 67 años en una excavación ilegal de oro en Guáimaro: difundida en Facebook y recogida por 14ymedio; sin parte oficial.",
+   "Que otra persona maneje la cuenta del piloto, o que todo esté planeado: rumores en redes, no probados."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Piloto que sobrevoló La Habana transmite desde los Everglades y recibe ayuda de pescadores",
+    "url": "https://www.cibercuba.com/noticias/2026-12-07-u1-e74-s27061-nid347600-piloto-sobrevolo-habana-transmite-everglades-recibe"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Reuters",
+    "title": "El piloto que voló sobre La Habana tiene un pedido para los cubanos",
+    "url": "https://diariodecuba.com/cuba/1796725215_70168.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El piloto canadiense sigue con su proyecto de \"liberar Cuba\"",
+    "url": "https://www.14ymedio.com/cuba/piloto-canadiense-pide-no-busquen_1_1134196.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU., financiado por el Gobierno)",
+    "title": "Equipo que preparó captura de Maduro está enfocado ahora en Cuba, dice el director de la CIA",
+    "url": "https://www.radiotelevisionmarti.com/a/equipo-que-prepar%C3%B3-captura-de-maduro-est%C3%A1-enfocado-ahora-en-cuba-dice-el-director-de-la-cia/485819.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "\"No dejen que les pase lo que le pasó a Maduro\"",
+    "url": "https://www.14ymedio.com/cuba/jefe-cia-advirtio-regimen-cubano_1_1134163.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU., financiado por el Gobierno)",
+    "title": "Trump afirma que Cuba podría ver cambios en dos años o antes",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-afirma-que-cuba-podr%C3%ADa-ver-cambios-en-dos-a%C3%B1os-o-antes/485878.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Cuba califica de inmorales las políticas humanitarias de EEUU",
+    "url": "https://www.prensa-latina.cu/2026/12/08/cuba-califica-de-inmorales-las-politicas-humanitarias-de-eeuu/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Noviembre cierra con 426 acciones represivas en Cuba",
+    "url": "https://www.14ymedio.com/cuba/noviembre-cierra-426-acciones-represivas-cuba_1_1134220.html"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU., financiado por el Gobierno)",
+    "title": "EEUU exige la liberación inmediata del periodista cubano Henry Constantín",
+    "url": "https://www.radiotelevisionmarti.com/a/eeuu-exige-la-liberaci%C3%B3n-inmediata-del-periodista-cubano-henry-constant%C3%ADn/485826.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a medios oficiales",
+    "title": "'Todo va a pasar': el mensaje de Lula al Gobierno cubano que entrega el ministro de Salud de Brasil",
+    "url": "https://diariodecuba.com/cuba/1796715837_70167.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a EFE",
+    "title": "Brasil promete acompañar a Cuba ante las dificultades de su sistema de salud",
+    "url": "https://www.cibercuba.com/noticias/2026-12-08-u1-e74-s27061-nid347656-brasil-promete-acompanar-cuba-dificultades-sistema-salud"
+   },
+   {
+    "outlet": "14ymedio (independiente), citando al Observatorio Global del Dengue",
+    "title": "Cuba multiplica por 11 el promedio de casos de dengue",
+    "url": "https://www.14ymedio.com/cuba/cuba-multiplica-11-promedio-casos_1_1134218.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Muere una mujer al derrumbarse una excavación de oro",
+    "url": "https://www.14ymedio.com/cuba/muere-sepultada-mujer-mineria-ilegal-camaguey_1_1134214.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Una aeronave militar de EE.UU. bordea Cuba en un vuelo de más de 15 horas",
+    "url": "https://www.cibercuba.com/noticias/2026-12-08-u1-e74-s27061-nid347652-bojeo-cuba-rastrean-aeronave-militar-eeuu-vuelo-15-horas"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El dólar y el euro arrancan la jornada a la baja en el mercado de divisas en Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-08-u1-e129488-s27061-nid347657-dolar-euro-arrancan-jornada-baja-mercado-divisas"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "El Coliseo se inclina ante la leyenda de Alcides Sagarra",
+    "url": "https://www.prensa-latina.cu/2026/12/08/el-coliseo-se-inclina-ante-la-leyenda-de-alcides-sagarra/"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "UCMHo aprobada como sede alternativa de la Academia de Ciencias de Cuba",
+    "url": "https://www.radioangulo.cu/2026/12/07/ucmho-aprobada-como-sede-alternativa-de-la-academia-de-ciencias-de-cuba/"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Alazanes cabalgan rumbo a la final oriental de béisbol",
+    "url": "https://www.radioangulo.cu/2026/12/08/alazanes-cabalgan-rumbo-a-la-final-oriental-de-beisbol/"
+   },
+   {
+    "outlet": "Martí Noticias (EE. UU., financiado por el Gobierno)",
+    "title": "Andy García denuncia la falta de libertades en Cuba al recibir el Kennedy Center Honors de manos de Trump",
+    "url": "https://www.radiotelevisionmarti.com/a/andy-garc%C3%ADa-denuncia-la-falta-de-libertades-en-cuba-al-recibir-el-kennedy-center-honors-de-manos-de-trump/485829.html"
+   },
+   {
+    "outlet": "14ymedio (independiente), citando a EFE",
+    "title": "Donaciones y privados sostienen un precario Festival de Cine",
+    "url": "https://www.14ymedio.com/cultura/festival-cine-habana-sobrevive-con-donaciones_1_1134092.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Buscan 10.000 dólares en Bitcoin entre la basura durante la Semana del Arte de Miami",
+    "url": "https://www.cibercuba.com/noticias/2026-12-08-u1-e74-s27061-nid347655-buscan-10000-dolares-bitcoin-basura-durante-semana-arte"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son textos originales de La Ventanita, escritos al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes. No reproducen grabaciones ni guiones de esos artistas. Personajes y anécdotas son inventados. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:44",
+    "name": "Titulares: el piloto, Washington, Brasil, el dengue y el Oriente"
+   },
+   {
+    "t": "06:18",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:31",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:29",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:50",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-08",
+  "file": "ventanita-2026-12-08.mp3",
+  "length": 16324844,
+  "duration": "00:13:36",
+  "guid": "ventanita-2026-12-08",
+  "pubDate": "Tue, 08 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-07",
   "kind": "diario",
   "title": "Lunes 7 de diciembre: el piloto perdido en los Everglades, los aduaneros sin celular y el juego decisivo de Holguín",
