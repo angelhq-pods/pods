@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:31:38 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:34:12 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 9, 2026</title>
+      <description>New York's mayor rallies for an $8 billion tax-the-rich plan, and the debate turns to who really pays and whether wealth leaves the city. A Cloudflare outage rumor spreads a day after its CEO questioned Bitcoin's security, while Apple suffers a real outage. Also: a $730 million health-insurance fraud case, faith and parenting reflections, a graded metals-and-Bitcoin bottom call, and the Fed decision due today. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>New York's mayor rallies for an $8 billion tax-the-rich plan, and the debate turns to who really pays and whether wealth leaves the city. A Cloudflare outage rumor spreads a day after its CEO questioned Bitcoin's security, while Apple suffers a real outage. Also: a $730 million health-insurance fraud case, faith and parenting reflections, a graded metals-and-Bitcoin bottom call, and the Fed decision due today. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-09.mp3" length="8213804" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 8, 2026</title>
       <description>A collapsed megamerger between two rocket and car companies, and a debate over how much money is "enough" by forty and what wealth does to kids. Also: a court pausing the release of government aid files, outrage over a teen suspect's sentence limit in a subway killing, the first prediction-market insider trading trial, a hacked government payment system, and a planned pilgrimage to Mount Athos. Plus the latest on tracked predictions. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
