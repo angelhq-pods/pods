@@ -68,7 +68,7 @@
   $('#copy-feed').onclick = async () => { try { await navigator.clipboard.writeText(FEED); $('#copy-feed').textContent = '¡Copiado!'; } catch { prompt('Copie el enlace:', FEED); } };
 
   fetch('episodes.json', { cache: 'no-store' }).then(r => r.json()).then(list => {
-    eps = list.map(e => ({ ...e, url: `episodes/${e.file}`, minutes: Math.max(1, Math.round(toSec(e.duration) / 60)) }));
+    eps = list.map(e => ({ ...e, url: e.audio_url || `episodes/${e.file}`, minutes: Math.max(1, Math.round(toSec(e.duration) / 60)) }));
     renderList();
     if (eps.length) select(eps[0], false); else $('#now-kicker').textContent = 'Todavía no hay episodios.';
   }).catch(() => { $('#now-kicker').textContent = 'No se pudo cargar. Revise su conexión e intente de nuevo.'; });
