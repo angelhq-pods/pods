@@ -1,5 +1,5 @@
 {
- "as_of": "Dec 10, 2026, ~5:00 PM MST",
+ "as_of": "Dec 10, 2026, 4:36 PM MST",
  "note": "Research only; nobody contacted. * = unverified. Zillow/Apartments.com/HotPads/Zumper/Redfin read via a normal browser session or search-engine page text (not by script).",
  "rows": [
   {
@@ -20,7 +20,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$749",
    "primary_link": "https://www.rent.com/apartment/georgia-villa-apartments-phoenix-az-lc6275067",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$749+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 1 MONTH FREE; 6 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Georgia-Villa-Apartments/apartment/27477624",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 2,
@@ -40,7 +49,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$750",
    "primary_link": "https://www.rent.com/apartment/rise-camelback-glendale-az-lc5912109",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$750+/mo \u00b7 [new 40-min area: west Glendale] NEW 32 HRS AGO; 1 MONTH FREE; 11 units match \u2022 Pets welcome \u2022 No deposit",
+     "link": "https://www.redfin.com/AZ/Glendale/Rise-Camelback/apartment/28230188",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 3,
@@ -113,6 +131,30 @@
      "how": "search-engine page text (WebSearch), Dec 10",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "Apartments.com",
+     "price_shown": "$809+ \u00b7 8 WEEKS FREE",
+     "link": "https://www.apartments.com/ardella-on-28th-phoenix-az/h2j74e1/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$776+/mo \u00b7 Studio - 3 beds \u00b7 15 units available ; Special Offer",
+     "link": "https://hotpads.com/ardella-on-28th-phoenix-az-85029-ske396/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (Studio - 3 beds); its low price is not the 1-bd price"
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$840\u2013$1,983 \u00b7 In-unit laundry | Air conditioning | Garage parking; Income restricted; Rent special; 5d+ ago",
+     "link": null,
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "no URL captured \u2014 note only, not a source link"
     }
    ]
   },
@@ -163,7 +205,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$875",
    "primary_link": "https://www.rent.com/apartment/the-valencia-phoenix-az-lc6159091",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$875+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] NEW 30 HRS AGO; 1 MONTH FREE; 9 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/The-Valencia/apartment/28003095",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 7,
@@ -199,6 +250,14 @@
      "how": "browser session (hand-typed from page text)",
      "status": "info",
      "note": "card covers several unit sizes (1 - 2 beds); its low price is not the 1-bd price"
+    },
+    {
+     "source": "Apartments.com",
+     "price_shown": "(not shown on card)",
+     "link": "https://www.apartments.com/nightingale-on-25th-phoenix-az/zwdr7jx/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": ""
     }
    ]
   },
@@ -220,7 +279,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$899",
    "primary_link": "https://www.rent.com/apartment/solano-phoenix-az-lc5930059",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$899/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 1 MONTH FREE; 1 unit match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Solano/apartment/27207004",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 9,
@@ -240,7 +308,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$825",
    "primary_link": "https://www.rent.com/apartment/cove-on-44th-apartments-phoenix-az-lc6923472",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Apartments.com",
+     "price_shown": "$825+ \u00b7 [new 40-min area] Laundry Facilities; Pets Allowed, Pool",
+     "link": "https://www.apartments.com/cove-on-44th-apartments-phoenix-az/1fws8p6/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 10,
@@ -288,6 +365,14 @@
      "how": "browser session (search results)",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$729+/mo \u00b7 [new 40-min area: central/west Phoenix] Studio - 2 beds \u00b7 22 units available ; New Today",
+     "link": "https://hotpads.com/lumina-on-19th-apartments-phoenix-az-85021-ske3ft/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (Studio - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
@@ -349,7 +434,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$849",
    "primary_link": "https://www.rent.com/apartment/park-terrace-apartments-phoenix-az-lc6083579",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$849+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Park-Terrace-Apartments/apartment/27726102",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 15,
@@ -393,6 +487,22 @@
      "how": "search-engine page text (WebSearch), Dec 10",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "Apartments.com",
+     "price_shown": "$813+ \u00b7 [new 40-min area] Pets Allowed, Fitness Center, Pool, Dishwasher",
+     "link": "https://www.apartments.com/desert-lakes-apartments-phoenix-az/kyhfsg9/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$813+/mo \u00b7 [new 40-min area: central/west Phoenix] 1 - 2 beds \u00b7 8 units available",
+     "link": "https://hotpads.com/desert-lakes-apartments-phoenix-az-85051-ske3jh/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (1 - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
@@ -454,6 +564,22 @@
      "how": "browser session (hand-typed from page text)",
      "status": "from",
      "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$832+/mo \u00b7 1 - 3 beds \u00b7 59 units available ; New Today",
+     "link": "https://hotpads.com/latitude-phoenix-az-85023-ske38w/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (1 - 3 beds); its low price is not the 1-bd price"
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$872\u2013$1,615 \u00b7 In-unit laundry | Air conditioning | Garage parking; 4d ago",
+     "link": "https://www.zumper.com/apartment-buildings/p25631/latitude-phoenix-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "differs",
+     "note": ""
     }
    ]
   },
@@ -499,6 +625,14 @@
      "how": "search-engine page text (WebSearch), Dec 10",
      "status": "differs",
      "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$868+/mo \u00b7 [new 40-min area: central/west Phoenix] 1 - 2 beds \u00b7 29 units available ; New Today",
+     "link": "https://hotpads.com/park-alta-phoenix-az-85051-ske3pf/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (1 - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
@@ -573,6 +707,14 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$735+/mo \u00b7 [new 40-min area: central/west Phoenix] Total price ; Studio - 2 beds \u00b7 30 units available ; New Today",
+     "link": "https://hotpads.com/sierra-pines-phoenix-az-85051-sm1vch/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (Studio - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
@@ -594,7 +736,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$875",
    "primary_link": "https://www.rent.com/apartment/rise-north-mountain-phoenix-az-lc5911966",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "HotPads",
+     "price_shown": "$825+/mo \u00b7 [new 40-min area: central/west Phoenix] Studio - 2 beds \u00b7 8 units available ; New Today",
+     "link": "https://hotpads.com/rise-north-mountain-phoenix-az-85021-ske3du/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (Studio - 2 beds); its low price is not the 1-bd price"
+    }
+   ]
   },
   {
    "rank": 21,
@@ -642,6 +793,14 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$861+/mo \u00b7 [new 40-min area: west Glendale] NEW 7 HRS AGO; 1 MONTH FREE; 9 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Solas-Glendale/apartment/27956274",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
@@ -663,7 +822,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$999",
    "primary_link": "https://www.rent.com/apartment/palm-desert-apartments-phoenix-az-lc6038571",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "HotPads",
+     "price_shown": "$899+/mo \u00b7 [new 40-min area: central/west Phoenix] 1 - 2 beds \u00b7 7 units available ; New Today",
+     "link": "https://hotpads.com/palm-desert-apartments-phoenix-az-85051-2472ctv/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (1 - 2 beds); its low price is not the 1-bd price"
+    }
+   ]
   },
   {
    "rank": 24,
@@ -757,7 +925,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$893",
    "primary_link": "https://www.rent.com/apartment/ardella-on-67th-glendale-az-lc5928370",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$893+/mo \u00b7 [new 40-min area: west Glendale] NEW 32 HRS AGO; $500 OFF; 9 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Ardella-on-67th/apartment/28218250",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 27,
@@ -797,7 +974,24 @@
    "primary_source": "Rent.com",
    "primary_price": "$895",
    "primary_link": "https://www.rent.com/r/5040-n-18th-ave-phoenix-az-lv2159623899",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$995/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] Pets welcome \u2022 Laundry in unit \u2022 A/C",
+     "link": "https://www.redfin.com/AZ/Phoenix/5040-N-18th-Ave-85015/unit-1/home/190080933",
+     "how": "browser session (hand-typed from page text)",
+     "status": "differs",
+     "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$895/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] Pets welcome \u2022 Laundry in unit \u2022 A/C",
+     "link": "https://www.redfin.com/AZ/Phoenix/5040-N-18th-Ave-85015/unit-2/home/195239749",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 29,
@@ -837,7 +1031,16 @@
    "primary_source": "Rent.com",
    "primary_price": "$971",
    "primary_link": "https://www.rent.com/apartment/butler-ridge-glendale-az-lc6056235",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$971+/mo \u00b7 [new 40-min area: west Glendale] 4 WEEKS FREE; 2 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Butler-Ridge/apartment/27245323",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
    "rank": 31,
@@ -861,6 +1064,35 @@
   },
   {
    "rank": 32,
+   "name": "Sunset Landing",
+   "type_label": "Apartment",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 899,
+   "effective_rent": 899,
+   "monthly_fees": null,
+   "total_per_month": 899,
+   "drive_min": 35.2,
+   "move_in": "Now*",
+   "washer_dryer": "Redfin card says \"Laundry in unit\" (Rent.com page lists only \"Washer\", no dryer)",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "8450 N 67th Ave, Glendale, AZ 85302",
+   "primary_source": "Rent.com",
+   "primary_price": "$899",
+   "primary_link": "https://www.rent.com/apartment/sunset-landing-glendale-az-lc5929063",
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$899+/mo \u00b7 [new 40-min area: west Glendale] NEW 32 HRS AGO; $250 OFF; 2 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Sunset-Landing/apartment/27589428",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "rank": 33,
    "name": "Acacia Pointe",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -877,10 +1109,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$899",
    "primary_link": "https://www.rent.com/apartment/acacia-pointe-glendale-az-lc5918467",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$899+/mo \u00b7 [new 40-min area: west Glendale] $250 OFF; 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Acacia-Pointe/apartment/28161576",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 33,
+   "rank": 34,
    "name": "1515 W Desert Cove Ave",
    "type_label": "House / casita",
    "tier": "\u2264$1,100 listed",
@@ -909,7 +1150,27 @@
    ]
   },
   {
-   "rank": 34,
+   "rank": 35,
+   "name": "3302 W Pierson St",
+   "type_label": "House / casita",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 900,
+   "effective_rent": 900,
+   "monthly_fees": null,
+   "total_per_month": 900,
+   "drive_min": 31.3,
+   "move_in": "Unconfirmed*",
+   "washer_dryer": "Redfin card says in-unit laundry / washer & dryer",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "3302 W Pierson St, Phoenix, AZ 85017",
+   "primary_source": "Redfin",
+   "primary_price": "$900/mo",
+   "primary_link": "https://www.redfin.com/AZ/Phoenix/3302-W-Pierson-St-85017/home/27040868",
+   "cross_checks": []
+  },
+  {
+   "rank": 36,
    "name": "Rise at the Palms",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -934,11 +1195,19 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$845/mo \u00b7 [new 40-min area: west Glendale] NEW 9 HRS AGO; 1 MONTH FREE; Pets welcome \u2022 No deposit",
+     "link": "https://www.redfin.com/AZ/Glendale/Rise-at-the-Palms/apartment/28152786",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 35,
+   "rank": 37,
    "name": "Casitas Robles",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -958,7 +1227,7 @@
    "cross_checks": []
   },
   {
-   "rank": 36,
+   "rank": 38,
    "name": "Solmere Phoenix",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -975,10 +1244,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$902",
    "primary_link": "https://www.rent.com/apartment/solmere-phoenix-glendale-az-lc5927779",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$902+/mo \u00b7 [new 40-min area: west Glendale] $300 OFF; 5 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Solmere-Phoenix/apartment/27548249",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 37,
+   "rank": 39,
    "name": "Rise Thunderbird",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1023,7 +1301,7 @@
    ]
   },
   {
-   "rank": 38,
+   "rank": 40,
    "name": "Montelano",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1048,11 +1326,19 @@
      "how": "browser session (search results)",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$979+/mo \u00b7 [new 40-min area: central/west Phoenix] 1 - 2 beds \u00b7 23 units available ; New Today",
+     "link": "https://hotpads.com/montelano-phoenix-az-85021-ske3rx/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (1 - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
   {
-   "rank": 39,
+   "rank": 41,
    "name": "Kinley at Biltmore",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1072,7 +1358,7 @@
    "cross_checks": []
   },
   {
-   "rank": 40,
+   "rank": 42,
    "name": "Rise North Ridge",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1089,10 +1375,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$995",
    "primary_link": "https://www.rent.com/apartment/rise-north-ridge-glendale-az-lc5918740",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$875+/mo \u00b7 [new 40-min area: west Glendale] 1 MONTH FREE; 2 units match \u2022 Pets welcome \u2022 No deposit",
+     "link": "https://www.redfin.com/AZ/Glendale/Rise-North-Ridge/apartment/28143372",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 41,
+   "rank": 43,
    "name": "La Cima Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1112,7 +1407,7 @@
    "cross_checks": []
   },
   {
-   "rank": 42,
+   "rank": 44,
    "name": "2122 W Augusta Ave",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1132,7 +1427,7 @@
    "cross_checks": []
   },
   {
-   "rank": 43,
+   "rank": 45,
    "name": "Meadow Glen",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1185,7 +1480,7 @@
    ]
   },
   {
-   "rank": 44,
+   "rank": 46,
    "name": "Reveal",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1226,11 +1521,19 @@
      "how": "browser session (hand-typed from page text)",
      "status": "differs",
      "note": ""
+    },
+    {
+     "source": "Apartments.com",
+     "price_shown": "$1,100+ \u00b7 4 WEEKS FREE",
+     "link": "https://www.apartments.com/reveal-phoenix-az/x4fmshp/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "differs",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 45,
+   "rank": 47,
    "name": "4337 N 53rd Ln",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1247,10 +1550,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$925",
    "primary_link": "https://www.rent.com/r/4337-n-53rd-ln-phoenix-az-lv2817030705",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Apartments.com",
+     "price_shown": "$900+ \u00b7 [new 40-min area] In Unit Washer & Dryer; 6 WEEKS FREE; Pets Allowed, Pool, Dishwasher",
+     "link": "https://www.apartments.com/glenrosa-park-phoenix-az/4vk5xnk/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 46,
+   "rank": 48,
    "name": "Union Hills Estates",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1323,11 +1635,19 @@
      "how": "browser session (hand-typed from page text)",
      "status": "info",
      "note": "card covers several unit sizes (1 - 2 beds); its low price is not the 1-bd price"
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$1,049\u2013$1,059 \u00b7 In-unit laundry | Air conditioning | Balcony",
+     "link": "https://www.zumper.com/apartment-buildings/p8036/union-hills-estates-glendale-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 47,
+   "rank": 49,
    "name": "Bell Cove",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1360,11 +1680,19 @@
      "how": "browser session (hand-typed from page text)",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$934\u2013$1,226 \u00b7 In-unit laundry | Air conditioning | Garage parking",
+     "link": "https://www.zumper.com/apartment-buildings/p48564/bell-cove-phoenix-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 48,
+   "rank": 50,
    "name": "Elara at Paradise Valley",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1409,7 +1737,7 @@
    ]
   },
   {
-   "rank": 49,
+   "rank": 51,
    "name": "Motif",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1446,7 +1774,7 @@
    ]
   },
   {
-   "rank": 50,
+   "rank": 52,
    "name": "Tides on East Cactus",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1499,7 +1827,7 @@
    ]
   },
   {
-   "rank": 51,
+   "rank": 53,
    "name": "Midtown On Devonshire",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1519,7 +1847,7 @@
    "cross_checks": []
   },
   {
-   "rank": 52,
+   "rank": 54,
    "name": "Silver Creek",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1544,11 +1872,39 @@
      "how": "browser session (hand-typed from page text)",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$950+/mo \u00b7 Total price ; 1 bed \u00b7 4 units available",
+     "link": "https://hotpads.com/silver-creek-phoenix-az-85029-skgwu6/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 53,
+   "rank": 55,
+   "name": "6818 N 35th Ave Unit I",
+   "type_label": "House / casita",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 950,
+   "effective_rent": 950,
+   "monthly_fees": null,
+   "total_per_month": 950,
+   "drive_min": 30.1,
+   "move_in": "Unconfirmed*",
+   "washer_dryer": "Redfin card says in-unit laundry / washer & dryer",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "6818 N 35th Ave Unit I, Phoenix, AZ 85017",
+   "primary_source": "Redfin",
+   "primary_price": "$950/mo",
+   "primary_link": "https://www.redfin.com/AZ/Phoenix/6818-N-35th-Ave-85017/unit-I/home/27297037",
+   "cross_checks": []
+  },
+  {
+   "rank": 56,
    "name": "Aspire Preserve Mountain Views & Convenient Phoenix Living",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1568,7 +1924,7 @@
    "cross_checks": []
   },
   {
-   "rank": 54,
+   "rank": 57,
    "name": "715 W PIERCE Street #",
    "type_label": "House / casita",
    "tier": "\u2264$1,100 listed",
@@ -1588,7 +1944,7 @@
    "cross_checks": []
   },
   {
-   "rank": 55,
+   "rank": 58,
    "name": "The Deme on Filmore",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1608,7 +1964,7 @@
    "cross_checks": []
   },
   {
-   "rank": 56,
+   "rank": 59,
    "name": "Crystal Creek",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1669,7 +2025,7 @@
    ]
   },
   {
-   "rank": 57,
+   "rank": 60,
    "name": "Urbana Union Hills",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1722,7 +2078,7 @@
    ]
   },
   {
-   "rank": 58,
+   "rank": 61,
    "name": "Tresa at Arrowhead",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1755,11 +2111,19 @@
      "how": "browser session (hand-typed from page text)",
      "status": "info",
      "note": "card covers several unit sizes (1 - 3 beds); its low price is not the 1-bd price"
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$1,092/mo \u00b7 NEW 30 HRS AGO; 6 WEEKS FREE; 1 unit match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/17722-N-79th-Ave-85308/home/179446854",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 59,
+   "rank": 62,
    "name": "SunPointe Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1779,7 +2143,7 @@
    "cross_checks": []
   },
   {
-   "rank": 60,
+   "rank": 63,
    "name": "VB on 12th",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1799,7 +2163,7 @@
    "cross_checks": []
   },
   {
-   "rank": 61,
+   "rank": 64,
    "name": "Avalon Hills",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1856,11 +2220,39 @@
      "how": "browser session (hand-typed from page text)",
      "status": "from",
      "note": ""
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$899",
+     "link": null,
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "no URL captured \u2014 note only, not a source link"
     }
    ]
   },
   {
-   "rank": 62,
+   "rank": 65,
+   "name": "Sierra Walk",
+   "type_label": "Apartment",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 981,
+   "effective_rent": 981,
+   "monthly_fees": null,
+   "total_per_month": 981,
+   "drive_min": 32.5,
+   "move_in": "Unconfirmed*",
+   "washer_dryer": "Apartments.com card says in-unit laundry / washer & dryer",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "4748 W Sierra Vista Dr, Glendale, AZ 85301",
+   "primary_source": "Apartments.com",
+   "primary_price": "$981+",
+   "primary_link": "https://www.apartments.com/sierra-walk-glendale-az/xv9vdhn/",
+   "cross_checks": []
+  },
+  {
+   "rank": 66,
    "name": "Granite Bay",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1885,11 +2277,19 @@
      "how": "browser session (hand-typed from page text)",
      "status": "info",
      "note": "card covers several unit sizes (1 - 3 beds); its low price is not the 1-bd price"
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$855\u2013$1,450 \u00b7 In-unit laundry | Air conditioning | Garage parking; Rent special; 8h ago",
+     "link": "https://www.zumper.com/apartment-buildings/p29984/granite-bay-phoenix-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 63,
+   "rank": 67,
    "name": "Paseo Park",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1914,11 +2314,19 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$1,027+/mo \u00b7 [new 40-min area: west Glendale] 6 WEEKS FREE; 4 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Paseo-Park/apartment/28271406",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 64,
+   "rank": 68,
    "name": "Portola West McDowell",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1935,10 +2343,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$989",
    "primary_link": "https://www.rent.com/apartment/portola-west-mcdowell-phoenix-az-lc5898963",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Apartments.com",
+     "price_shown": "$989+ \u00b7 [new 40-min area] In Unit Washer & Dryer; 6 WEEKS FREE",
+     "link": "https://www.apartments.com/portola-west-mcdowell-phoenix-az/yqx703v/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 65,
+   "rank": 69,
    "name": "Park Villas",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -1955,10 +2372,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$991",
    "primary_link": "https://www.rent.com/apartment/park-villas-glendale-az-lc5891752",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$991+/mo \u00b7 [new 40-min area: west Glendale] NEW 17 HRS AGO; 8 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Park-Villas/apartment/27756844",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 66,
+   "rank": 70,
    "name": "16801 N 26TH Street #20",
    "type_label": "House / casita",
    "tier": "\u2264$1,100 listed",
@@ -1983,11 +2409,19 @@
      "how": "browser session (hand-typed from page text)",
      "status": "same",
      "note": ""
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$995",
+     "link": "https://www.zumper.com/apartment-buildings/p1058788/16801-n-26th-street-villas-at-26th-phoenix-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 67,
+   "rank": 71,
    "name": "Sol",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2004,10 +2438,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$995",
    "primary_link": "https://www.rent.com/apartment/sol-phoenix-az-lc5901274",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$995/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 1 unit match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Sol/apartment/27114683",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 68,
+   "rank": 72,
    "name": "5040 N 18th Ave",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2027,7 +2470,7 @@
    "cross_checks": []
   },
   {
-   "rank": 69,
+   "rank": 73,
    "name": "32 North",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2047,7 +2490,7 @@
    "cross_checks": []
   },
   {
-   "rank": 70,
+   "rank": 74,
    "name": "Arcadia Lofts",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2067,7 +2510,7 @@
    "cross_checks": []
   },
   {
-   "rank": 71,
+   "rank": 75,
    "name": "Rise at the Northern",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2104,7 +2547,7 @@
    ]
   },
   {
-   "rank": 72,
+   "rank": 76,
    "name": "Fairways on Thunderbird",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2129,11 +2572,19 @@
      "how": "script fetch (saved JSON)",
      "status": "same",
      "note": "Rent.com page does not list a washer/dryer; the in-unit laundry comes from the Redfin card only"
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$899+/mo \u00b7 Studio - 2 beds \u00b7 1 - 2 baths \u00b7 460 - 960 sq ft",
+     "link": "https://hotpads.com/fairways-on-thunderbird-phoenix-az-85023-ske3ka/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (Studio - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
   {
-   "rank": 73,
+   "rank": 77,
    "name": "Northern Edge Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2153,7 +2604,7 @@
    "cross_checks": []
   },
   {
-   "rank": 74,
+   "rank": 78,
    "name": "Club Valencia Luxury Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2170,10 +2621,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$999",
    "primary_link": "https://www.rent.com/apartment/club-valencia-luxury-apartments-glendale-az-lc5913601",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$999/mo \u00b7 [new 40-min area: west Glendale] NEW 8 HRS AGO; 5 units match \u2022 Pets welcome \u2022 No deposit",
+     "link": "https://www.redfin.com/AZ/Glendale/Club-Valencia-Luxury-Apartments/apartment/27925859",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 75,
+   "rank": 79,
    "name": "Pine Terrace",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2193,7 +2653,7 @@
    "cross_checks": []
   },
   {
-   "rank": 76,
+   "rank": 80,
    "name": "Goldcrest Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2210,10 +2670,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$1,005",
    "primary_link": "https://www.rent.com/apartment/goldcrest-apartments-phoenix-az-lc6351474",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$1,005/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 2 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Goldcrest-Apartments/apartment/28264726",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 77,
+   "rank": 81,
    "name": "Paradise Foothills",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2250,7 +2719,7 @@
    ]
   },
   {
-   "rank": 78,
+   "rank": 82,
    "name": "Celia",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2267,10 +2736,19 @@
    "primary_source": "Apartments.com",
    "primary_price": "$1,013+",
    "primary_link": "https://www.apartments.com/celia-phoenix-az/smjft24/",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Zumper",
+     "price_shown": "$1,013\u2013$1,238 \u00b7 Swimming pool | Fitness center | Outdoor space; 3d ago",
+     "link": "https://www.zumper.com/apartment-buildings/p28112/4722-e-bell-road-phoenix-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 79,
+   "rank": 83,
    "name": "Diamonte on Bell",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2303,11 +2781,19 @@
      "how": "script fetch (saved JSON)",
      "status": "same",
      "note": "Rent.com page does not list a washer/dryer; the in-unit laundry comes from the Redfin card only"
+    },
+    {
+     "source": "Zumper",
+     "price_shown": "$1,014\u2013$1,305 \u00b7 In-unit laundry | Air conditioning | Garage parking; 2d ago",
+     "link": "https://www.zumper.com/apartment-buildings/p48567/diamonte-on-bell-phoenix-az",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 80,
+   "rank": 84,
    "name": "Midtown Flats",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2327,7 +2813,7 @@
    "cross_checks": []
   },
   {
-   "rank": 81,
+   "rank": 85,
    "name": "5656 N 17th Ave",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2347,7 +2833,7 @@
    "cross_checks": []
   },
   {
-   "rank": 82,
+   "rank": 86,
    "name": "Presidio North Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2384,7 +2870,27 @@
    ]
   },
   {
-   "rank": 83,
+   "rank": 87,
+   "name": "9350 N 67th Ave Unit A1",
+   "type_label": "House / casita",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 1022,
+   "effective_rent": 1022,
+   "monthly_fees": null,
+   "total_per_month": 1022,
+   "drive_min": 33.6,
+   "move_in": "Unconfirmed*",
+   "washer_dryer": "Redfin card says in-unit laundry / washer & dryer",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "9350 N 67th Ave Unit A1, Glendale, AZ 85302",
+   "primary_source": "Redfin",
+   "primary_price": "$1,022/mo",
+   "primary_link": "https://www.redfin.com/AZ/Glendale/9350-N-67th-Ave-85302/unit-A1/home/194825829",
+   "cross_checks": []
+  },
+  {
+   "rank": 88,
    "name": "Arches Apartment Homes",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2401,10 +2907,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$1,022",
    "primary_link": "https://www.rent.com/apartment/arches-apartment-homes-glendale-az-lc6064302",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$912+/mo \u00b7 [new 40-min area: west Glendale] NEW 1 DAY AGO; $800 OFF; 7 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Arches-Apartment-Homes/apartment/172981816",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 84,
+   "rank": 89,
    "name": "Glenridge",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2421,10 +2936,27 @@
    "primary_source": "Rent.com",
    "primary_price": "$1,025",
    "primary_link": "https://www.rent.com/apartment/glenridge-glendale-az-lc5890116",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Apartments.com",
+     "price_shown": "$1,025+",
+     "link": "https://www.apartments.com/glenridge-glendale-az/1vv3805/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$1,025+/mo \u00b7 [new 40-min area: west Glendale] NEW 17 HRS AGO; 1 MONTH FREE; 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Glenridge/apartment/27586223",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 85,
+   "rank": 90,
    "name": "The Vue",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2441,10 +2973,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$1,025",
    "primary_link": "https://www.rent.com/apartment/the-vue-phoenix-az-lc5898843",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$1,025/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 1 unit match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/The-Vue/apartment/28396055",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 86,
+   "rank": 91,
    "name": "4620 W McDowell Rd",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2464,7 +3005,7 @@
    "cross_checks": []
   },
   {
-   "rank": 87,
+   "rank": 92,
    "name": "Oakridge Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2509,7 +3050,36 @@
    ]
   },
   {
-   "rank": 88,
+   "rank": 93,
+   "name": "Park at 55th",
+   "type_label": "Apartment",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 1030,
+   "effective_rent": 1030,
+   "monthly_fees": null,
+   "total_per_month": 1030,
+   "drive_min": 36.4,
+   "move_in": "Now*",
+   "washer_dryer": "Redfin card says \"Laundry in unit\" (Rent.com page lists only \"Washer\", no dryer)",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "5190 N 55th Ave, Glendale, AZ 85301",
+   "primary_source": "Rent.com",
+   "primary_price": "$1,030",
+   "primary_link": "https://www.rent.com/apartment/park-at-55th-glendale-az-lc5892570",
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$958+/mo \u00b7 [new 40-min area: west Glendale] 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Park-at-55th/apartment/28287432",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "rank": 94,
    "name": "Element Deer Valley",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2578,7 +3148,7 @@
    ]
   },
   {
-   "rank": 89,
+   "rank": 95,
    "name": "Modern Quarters Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2603,11 +3173,19 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$767+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Modern-Quarters-Apartments/apartment/27958887",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 90,
+   "rank": 96,
    "name": "6812 N 23rd Avenue ## B",
    "type_label": "House / casita",
    "tier": "\u2264$1,100 listed",
@@ -2627,7 +3205,36 @@
    "cross_checks": []
   },
   {
-   "rank": 91,
+   "rank": 97,
+   "name": "23 Palms Apartments",
+   "type_label": "Apartment",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 1045,
+   "effective_rent": 1045,
+   "monthly_fees": null,
+   "total_per_month": 1045,
+   "drive_min": 29.5,
+   "move_in": "Now*",
+   "washer_dryer": "Redfin card says \"Laundry in unit\" (Rent.com page lists only \"Washer\", no dryer)",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "6027 N 23rd Ave, Phoenix, AZ 85015",
+   "primary_source": "Rent.com",
+   "primary_price": "$1,045",
+   "primary_link": "https://www.rent.com/apartment/23-palms-apartments-phoenix-az-lc5903838",
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$1,045/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 4 WEEKS FREE; 2 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/23-Palms-Apartments/apartment/195163849",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "rank": 98,
    "name": "5775 W Roosevelt St",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2647,7 +3254,7 @@
    "cross_checks": []
   },
   {
-   "rank": 92,
+   "rank": 99,
    "name": "Harbor View Apts",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2667,7 +3274,7 @@
    "cross_checks": []
   },
   {
-   "rank": 93,
+   "rank": 100,
    "name": "Renaissance",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2696,7 +3303,36 @@
    ]
   },
   {
-   "rank": 94,
+   "rank": 101,
+   "name": "Sun Creek Apartments",
+   "type_label": "Apartment",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 1050,
+   "effective_rent": 1050,
+   "monthly_fees": null,
+   "total_per_month": 1050,
+   "drive_min": 28.8,
+   "move_in": "Now*",
+   "washer_dryer": "Redfin card says \"Laundry in unit\" (Rent.com page lists only \"Washer\", no dryer)",
+   "wd_confirmed": "unclear*",
+   "scam_risk": "no",
+   "address": "15050 N 59th Ave, Glendale, AZ 85306",
+   "primary_source": "Rent.com",
+   "primary_price": "$1,050",
+   "primary_link": "https://www.rent.com/apartment/sun-creek-apartments-glendale-az-lc5898608",
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$1,050+/mo \u00b7 [new 40-min area: west Glendale] 4 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Glendale/Sun-Creek-Apartments/apartment/28336680",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "rank": 102,
    "name": "25 E Eva St",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2716,7 +3352,7 @@
    "cross_checks": []
   },
   {
-   "rank": 95,
+   "rank": 103,
    "name": "Visions",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2736,7 +3372,7 @@
    "cross_checks": []
   },
   {
-   "rank": 96,
+   "rank": 104,
    "name": "Sonoran Flats",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2789,7 +3425,7 @@
    ]
   },
   {
-   "rank": 97,
+   "rank": 105,
    "name": "Matthew Henson Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2809,7 +3445,7 @@
    "cross_checks": []
   },
   {
-   "rank": 98,
+   "rank": 106,
    "name": "ReNue Downtown Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2829,7 +3465,7 @@
    "cross_checks": []
   },
   {
-   "rank": 99,
+   "rank": 107,
    "name": "Golden Key Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2858,7 +3494,7 @@
    ]
   },
   {
-   "rank": 100,
+   "rank": 108,
    "name": "Sunrise in Biltmore",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2887,7 +3523,7 @@
    ]
   },
   {
-   "rank": 101,
+   "rank": 109,
    "name": "Ava Park",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2912,11 +3548,19 @@
      "how": "browser session (search results)",
      "status": "from",
      "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$725+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 11 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Ava-Park/apartment/27925399",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 102,
+   "rank": 110,
    "name": "Aurora 22",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2933,10 +3577,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$1,090",
    "primary_link": "https://www.rent.com/apartment/aurora-22-phoenix-az-lc5904535",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$990+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 2 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Aurora-22/apartment/28030989",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 103,
+   "rank": 111,
    "name": "Saratoga Ridge",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -2989,7 +3642,7 @@
    ]
   },
   {
-   "rank": 104,
+   "rank": 112,
    "name": "2330 W Belmont Ave",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3009,7 +3662,7 @@
    "cross_checks": []
   },
   {
-   "rank": 105,
+   "rank": 113,
    "name": "The Maxwell",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3029,7 +3682,7 @@
    "cross_checks": []
   },
   {
-   "rank": 106,
+   "rank": 114,
    "name": "21626 N 23rd Ave #A305 (condo)",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3090,7 +3743,36 @@
    ]
   },
   {
-   "rank": 107,
+   "rank": 115,
+   "name": "1820 W Mulberry Dr",
+   "type_label": "Apartment",
+   "tier": "\u2264$1,100 listed",
+   "listed_rent": 1099,
+   "effective_rent": 1099,
+   "monthly_fees": null,
+   "total_per_month": 1099,
+   "drive_min": 33.1,
+   "move_in": "Now*",
+   "washer_dryer": "Rent.com amenities list \"Washer & Dryer In Unit\"; Redfin card says \"Laundry in unit\"",
+   "wd_confirmed": "yes",
+   "scam_risk": "no",
+   "address": "1820 W Mulberry Dr unit 203, Phoenix, AZ 85015",
+   "primary_source": "Rent.com",
+   "primary_price": "$1,099",
+   "primary_link": "https://www.rent.com/r/1820-w-mulberry-dr-phoenix-az-lv1369205625",
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$1,099/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] Laundry in unit \u2022 Parking \u2022 Patio/Balcony",
+     "link": "https://www.redfin.com/AZ/Phoenix/1820-W-Mulberry-Dr-85015/unit-203/home/191205195",
+     "how": "browser session (hand-typed from page text)",
+     "status": "same",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "rank": 116,
    "name": "Imperial",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3110,7 +3792,7 @@
    "cross_checks": []
   },
   {
-   "rank": 108,
+   "rank": 117,
    "name": "Willetta",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3130,7 +3812,7 @@
    "cross_checks": []
   },
   {
-   "rank": 109,
+   "rank": 118,
    "name": "7200 N 43rd Ave #45",
    "type_label": "House / casita",
    "tier": "\u2264$1,100 listed",
@@ -3150,7 +3832,7 @@
    "cross_checks": []
   },
   {
-   "rank": 110,
+   "rank": 119,
    "name": "7200 N 43rd Ave #55",
    "type_label": "House / casita",
    "tier": "\u2264$1,100 listed",
@@ -3170,7 +3852,7 @@
    "cross_checks": []
   },
   {
-   "rank": 111,
+   "rank": 120,
    "name": "Caya",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3190,7 +3872,7 @@
    "cross_checks": []
   },
   {
-   "rank": 112,
+   "rank": 121,
    "name": "27th on Oak Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3210,7 +3892,7 @@
    "cross_checks": []
   },
   {
-   "rank": 113,
+   "rank": 122,
    "name": "Acclaim",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3235,11 +3917,27 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "Apartments.com",
+     "price_shown": "$1,006+ \u00b7 [new 40-min area] $500 OFF",
+     "link": "https://www.apartments.com/acclaim-phoenix-az/n3y5k0m/",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    },
+    {
+     "source": "HotPads",
+     "price_shown": "$945+/mo \u00b7 [new 40-min area: central/west Phoenix] Total price ; Studio - 2 beds \u00b7 14 units available",
+     "link": "https://hotpads.com/acclaim-phoenix-az-85021-ske3b2/pad",
+     "how": "browser session (hand-typed from page text)",
+     "status": "info",
+     "note": "card covers several unit sizes (Studio - 2 beds); its low price is not the 1-bd price"
     }
    ]
   },
   {
-   "rank": 114,
+   "rank": 123,
    "name": "Canyon 35 Apartments",
    "type_label": "Apartment",
    "tier": "\u2264$1,100 listed",
@@ -3264,11 +3962,19 @@
      "how": "script fetch (fees list)",
      "status": "info",
      "note": ""
+    },
+    {
+     "source": "Redfin",
+     "price_shown": "$1,049+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Canyon-35-Apartments/apartment/95453384",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
     }
    ]
   },
   {
-   "rank": 115,
+   "rank": 124,
    "name": "Estates on Maryland Apartments",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3285,10 +3991,19 @@
    "primary_source": "Rent.com",
    "primary_price": "$1,104",
    "primary_link": "https://www.rent.com/apartment/estates-on-maryland-apartments-phoenix-az-lc6351412",
-   "cross_checks": []
+   "cross_checks": [
+    {
+     "source": "Redfin",
+     "price_shown": "$1,008+/mo \u00b7 [new 40-min area: central/west Phoenix N of Thomas] NEW 17 HRS AGO; 6 WEEKS FREE; 3 units match \u2022 Pets welcome \u2022 Laundry in unit",
+     "link": "https://www.redfin.com/AZ/Phoenix/Estates-on-Maryland-Apartments/apartment/28222821",
+     "how": "browser session (hand-typed from page text)",
+     "status": "from",
+     "note": ""
+    }
+   ]
   },
   {
-   "rank": 116,
+   "rank": 125,
    "name": "The Barton",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3308,7 +4023,7 @@
    "cross_checks": []
   },
   {
-   "rank": 117,
+   "rank": 126,
    "name": "Jade Ridge Apartments",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3328,7 +4043,7 @@
    "cross_checks": []
   },
   {
-   "rank": 118,
+   "rank": 127,
    "name": "Sun Wood Apartments",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3348,7 +4063,7 @@
    "cross_checks": []
   },
   {
-   "rank": 119,
+   "rank": 128,
    "name": "Heritage at Deer Valley",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3385,7 +4100,7 @@
    ]
   },
   {
-   "rank": 120,
+   "rank": 129,
    "name": "Pavilions at Arrowhead",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3405,7 +4120,7 @@
    "cross_checks": []
   },
   {
-   "rank": 121,
+   "rank": 130,
    "name": "Aspire Desert West",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3425,7 +4140,7 @@
    "cross_checks": []
   },
   {
-   "rank": 122,
+   "rank": 131,
    "name": "The Station on Central",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3445,7 +4160,7 @@
    "cross_checks": []
   },
   {
-   "rank": 123,
+   "rank": 132,
    "name": "Solara",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3465,7 +4180,7 @@
    "cross_checks": []
   },
   {
-   "rank": 124,
+   "rank": 133,
    "name": "Moxi",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3485,7 +4200,7 @@
    "cross_checks": []
   },
   {
-   "rank": 125,
+   "rank": 134,
    "name": "Cyprus",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3505,7 +4220,7 @@
    "cross_checks": []
   },
   {
-   "rank": 126,
+   "rank": 135,
    "name": "Glen 91",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3525,7 +4240,7 @@
    "cross_checks": []
   },
   {
-   "rank": 127,
+   "rank": 136,
    "name": "Cantala Apartments",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3545,7 +4260,7 @@
    "cross_checks": []
   },
   {
-   "rank": 128,
+   "rank": 137,
    "name": "Marlowe Peoria Place",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3565,7 +4280,7 @@
    "cross_checks": []
   },
   {
-   "rank": 129,
+   "rank": 138,
    "name": "Nova North Valley",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3585,7 +4300,7 @@
    "cross_checks": []
   },
   {
-   "rank": 130,
+   "rank": 139,
    "name": "Cabana Aldea",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3605,7 +4320,7 @@
    "cross_checks": []
   },
   {
-   "rank": 131,
+   "rank": 140,
    "name": "Mulberry Townhomes",
    "type_label": "Apartment",
    "tier": "needs concession",
@@ -3625,7 +4340,7 @@
    "cross_checks": []
   },
   {
-   "rank": 132,
+   "rank": 141,
    "name": "Vistoria On Mountain View",
    "type_label": "Build-to-rent",
    "tier": "needs concession",
@@ -3645,7 +4360,7 @@
    "cross_checks": []
   },
   {
-   "rank": 133,
+   "rank": 142,
    "name": "Bela Rosa",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3665,7 +4380,7 @@
    "cross_checks": []
   },
   {
-   "rank": 134,
+   "rank": 143,
    "name": "Village at Bronco Trail",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3685,7 +4400,7 @@
    "cross_checks": []
   },
   {
-   "rank": 135,
+   "rank": 144,
    "name": "Avilla Vista Norte",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3714,7 +4429,7 @@
    ]
   },
   {
-   "rank": 136,
+   "rank": 145,
    "name": "Avilla Canyon",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3734,7 +4449,7 @@
    "cross_checks": []
   },
   {
-   "rank": 137,
+   "rank": 146,
    "name": "Bungalows at Norterra",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3754,7 +4469,7 @@
    "cross_checks": []
   },
   {
-   "rank": 138,
+   "rank": 147,
    "name": "Avilla Deer Valley",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3783,7 +4498,7 @@
    ]
   },
   {
-   "rank": 139,
+   "rank": 148,
    "name": "Bloom at Deer Valley",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3803,7 +4518,7 @@
    "cross_checks": []
   },
   {
-   "rank": 140,
+   "rank": 149,
    "name": "2038 W Julie Cir (guest suite)",
    "type_label": "House / casita",
    "tier": "over budget",
@@ -3823,7 +4538,7 @@
    "cross_checks": []
   },
   {
-   "rank": 141,
+   "rank": 150,
    "name": "Vistoria On Happy Valley",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3843,7 +4558,7 @@
    "cross_checks": []
   },
   {
-   "rank": 142,
+   "rank": 151,
    "name": "Village at Pleasant River",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3872,7 +4587,7 @@
    ]
   },
   {
-   "rank": 143,
+   "rank": 152,
    "name": "Avilla Mystic",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3901,7 +4616,7 @@
    ]
   },
   {
-   "rank": 144,
+   "rank": 153,
    "name": "Casita near Greenway & Cave Creek Rd",
    "type_label": "House / casita",
    "tier": "over budget",
@@ -3921,7 +4636,7 @@
    "cross_checks": []
   },
   {
-   "rank": 145,
+   "rank": 154,
    "name": "Avilla Palomino",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3941,7 +4656,7 @@
    "cross_checks": []
   },
   {
-   "rank": 146,
+   "rank": 155,
    "name": "Haven Townhomes at P83",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -3961,7 +4676,7 @@
    "cross_checks": []
   },
   {
-   "rank": 147,
+   "rank": 156,
    "name": "5123 N 17th Avenue #4",
    "type_label": "House / casita",
    "tier": "over budget",
@@ -3981,7 +4696,7 @@
    "cross_checks": []
   },
   {
-   "rank": 148,
+   "rank": 157,
    "name": "Village at Olive Marketplace",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4001,7 +4716,7 @@
    "cross_checks": []
   },
   {
-   "rank": 149,
+   "rank": 158,
    "name": "Bungalows at Asante",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4021,7 +4736,7 @@
    "cross_checks": []
   },
   {
-   "rank": 150,
+   "rank": 159,
    "name": "Village at Pioneer Park",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4041,7 +4756,7 @@
    "cross_checks": []
   },
   {
-   "rank": 151,
+   "rank": 160,
    "name": "Bungalows on Sarival",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4061,7 +4776,7 @@
    "cross_checks": []
   },
   {
-   "rank": 152,
+   "rank": 161,
    "name": "Palmetto Cottages",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4081,7 +4796,7 @@
    "cross_checks": []
   },
   {
-   "rank": 153,
+   "rank": 162,
    "name": "Villas at Mountain Vista Ranch",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4101,7 +4816,7 @@
    "cross_checks": []
   },
   {
-   "rank": 154,
+   "rank": 163,
    "name": "Vistoria At Stadium",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4121,7 +4836,7 @@
    "cross_checks": []
   },
   {
-   "rank": 155,
+   "rank": 164,
    "name": "Avilla Grand",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4141,7 +4856,7 @@
    "cross_checks": []
   },
   {
-   "rank": 156,
+   "rank": 165,
    "name": "Avilla Foothills",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4161,7 +4876,7 @@
    "cross_checks": []
   },
   {
-   "rank": 157,
+   "rank": 166,
    "name": "Avilla Meadows",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4181,7 +4896,7 @@
    "cross_checks": []
   },
   {
-   "rank": 158,
+   "rank": 167,
    "name": "Yardly Algodon",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4201,7 +4916,7 @@
    "cross_checks": []
   },
   {
-   "rank": 159,
+   "rank": 168,
    "name": "Avilla Camelback Ranch",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4221,7 +4936,7 @@
    "cross_checks": []
   },
   {
-   "rank": 160,
+   "rank": 169,
    "name": "Avilla Western Garden",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4241,7 +4956,7 @@
    "cross_checks": []
   },
   {
-   "rank": 161,
+   "rank": 170,
    "name": "Avilla Western Garden",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4261,7 +4976,7 @@
    "cross_checks": []
   },
   {
-   "rank": 162,
+   "rank": 171,
    "name": "Harmony at Surprise",
    "type_label": "Build-to-rent",
    "tier": "over budget",
@@ -4281,7 +4996,7 @@
    "cross_checks": []
   },
   {
-   "rank": 163,
+   "rank": 172,
    "name": "Vistoria On Greenway",
    "type_label": "Build-to-rent",
    "tier": "over budget",
