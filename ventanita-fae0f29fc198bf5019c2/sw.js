@@ -1,7 +1,7 @@
 // La Ventanita service worker: app shell cached; episode list network-first; audio never cached.
-const VERSION = 'ventanita-v3';
+const VERSION = 'ventanita-v4';
 const SHELL = `${VERSION}-shell`, DATA = `${VERSION}-data`;
-const SHELL_FILES = ['./', 'index.html', 'app.css?v=1', 'app.js?v=3', 'manifest.webmanifest',
+const SHELL_FILES = ['./', 'index.html', 'app.css?v=1', 'app.js?v=4', 'manifest.webmanifest',
   'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-32.png', 'icons/cover-600.jpg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
