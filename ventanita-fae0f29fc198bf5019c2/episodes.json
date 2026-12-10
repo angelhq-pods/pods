@@ -3315,11 +3315,11 @@
   ],
   "key": "2026-11-24",
   "file": "ventanita-2026-11-24.mp3",
-  "length": 15702764,
+  "length": 4711004,
   "duration": "00:13:05",
   "guid": "ventanita-2026-11-24",
   "pubDate": "Tue, 24 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-24.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-23",
@@ -3478,11 +3478,11 @@
   ],
   "key": "2026-11-23",
   "file": "ventanita-2026-11-23.mp3",
-  "length": 14948204,
+  "length": 4484636,
   "duration": "00:12:27",
   "guid": "ventanita-2026-11-23",
   "pubDate": "Mon, 23 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-23.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-22",
@@ -3640,11 +3640,11 @@
   ],
   "key": "2026-11-22",
   "file": "ventanita-2026-11-22.mp3",
-  "length": 14944364,
+  "length": 4483556,
   "duration": "00:12:27",
   "guid": "ventanita-2026-11-22",
   "pubDate": "Sun, 22 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-22.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-22",
@@ -3803,11 +3803,11 @@
   "humor_note": "Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
   "key": "semanal-2026-11-22",
   "file": "ventanita-semanal-2026-11-22.mp3",
-  "length": 17541644,
+  "length": 5262668,
   "duration": "00:14:37",
   "guid": "ventanita-semanal-2026-11-22",
   "pubDate": "Sun, 22 Nov 2026 08:00:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-semanal-2026-11-22.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-21",
@@ -3958,11 +3958,11 @@
   ],
   "key": "2026-11-21",
   "file": "ventanita-2026-11-21.mp3",
-  "length": 16586924,
+  "length": 4976252,
   "duration": "00:13:49",
   "guid": "ventanita-2026-11-21",
   "pubDate": "Sat, 21 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-21.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-21",
@@ -4093,11 +4093,11 @@
   ],
   "key": "semanal-2026-11-21",
   "file": "ventanita-semanal-2026-11-21.mp3",
-  "length": 18548204,
+  "length": 5564636,
   "duration": "00:15:27",
   "guid": "ventanita-semanal-2026-11-21",
   "pubDate": "Sat, 21 Nov 2026 08:00:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-semanal-2026-11-21.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-20",
@@ -4240,11 +4240,11 @@
   ],
   "key": "2026-11-20",
   "file": "ventanita-2026-11-20.mp3",
-  "length": 16638284,
+  "length": 4991804,
   "duration": "00:13:52",
   "guid": "ventanita-2026-11-20",
   "pubDate": "Fri, 20 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-20.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-19",
@@ -4427,11 +4427,11 @@
   ],
   "key": "2026-11-19",
   "file": "ventanita-2026-11-19.mp3",
-  "length": 20188844,
+  "length": 6056900,
   "duration": "00:16:49",
   "guid": "ventanita-2026-11-19",
   "pubDate": "Thu, 19 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-19.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-18",
@@ -4581,11 +4581,11 @@
   ],
   "key": "2026-11-18",
   "file": "ventanita-2026-11-18.mp3",
-  "length": 17999084,
+  "length": 5400044,
   "duration": "00:15:00",
   "guid": "ventanita-2026-11-18",
   "pubDate": "Wed, 18 Nov 2026 08:45:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-18.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-17",
@@ -4755,11 +4755,11 @@
   ],
   "key": "2026-11-17",
   "file": "ventanita-2026-11-17.mp3",
-  "length": 17186444,
+  "length": 5156180,
   "duration": "00:14:19",
   "guid": "ventanita-2026-11-17",
   "pubDate": "Tue, 17 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-17.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-16",
@@ -4951,11 +4951,11 @@
   ],
   "key": "2026-11-16",
   "file": "ventanita-2026-11-16.mp3",
-  "length": 17601644,
+  "length": 5280812,
   "duration": "00:14:40",
   "guid": "ventanita-2026-11-16",
   "pubDate": "Mon, 16 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-16.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-15",
@@ -5114,11 +5114,11 @@
   ],
   "key": "semanal-2026-11-15",
   "file": "ventanita-semanal-2026-11-15.mp3",
-  "length": 19589324,
+  "length": 5876972,
   "duration": "00:16:19",
   "guid": "ventanita-semanal-2026-11-15",
   "pubDate": "Sun, 15 Nov 2026 08:00:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-semanal-2026-11-15.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-15",
@@ -5346,11 +5346,11 @@
   ],
   "key": "2026-11-15",
   "file": "ventanita-2026-11-15.mp3",
-  "length": 20759084,
+  "length": 6227972,
   "duration": "00:17:18",
   "guid": "ventanita-2026-11-15",
   "pubDate": "Sun, 15 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-15.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-14",
@@ -5484,11 +5484,11 @@
   ],
   "key": "semanal-2026-11-14",
   "file": "ventanita-semanal-2026-11-14.mp3",
-  "length": 20019404,
+  "length": 6006140,
   "duration": "00:16:41",
   "guid": "ventanita-semanal-2026-11-14",
   "pubDate": "Sat, 14 Nov 2026 08:00:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-semanal-2026-11-14.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-14",
@@ -5662,11 +5662,11 @@
   ],
   "key": "2026-11-14",
   "file": "ventanita-2026-11-14.mp3",
-  "length": 19525964,
+  "length": 5857964,
   "duration": "00:16:16",
   "guid": "ventanita-2026-11-14",
   "pubDate": "Sat, 14 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-14.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-13",
@@ -5850,11 +5850,11 @@
   ],
   "key": "2026-11-13",
   "file": "ventanita-2026-11-13.mp3",
-  "length": 18866924,
+  "length": 5660324,
   "duration": "00:15:43",
   "guid": "ventanita-2026-11-13",
   "pubDate": "Fri, 13 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-13.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-12",
@@ -6037,11 +6037,11 @@
   ],
   "key": "2026-11-12",
   "file": "ventanita-2026-11-12.mp3",
-  "length": 18409004,
+  "length": 5522948,
   "duration": "00:15:20",
   "guid": "ventanita-2026-11-12",
   "pubDate": "Thu, 12 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-12.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-11",
@@ -6226,11 +6226,11 @@
   ],
   "key": "2026-11-11",
   "file": "ventanita-2026-11-11.mp3",
-  "length": 19488524,
+  "length": 5846732,
   "duration": "00:16:14",
   "guid": "ventanita-2026-11-11",
   "pubDate": "Wed, 11 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-11.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-10",
@@ -6426,11 +6426,11 @@
   ],
   "key": "2026-11-10",
   "file": "ventanita-2026-11-10.mp3",
-  "length": 18689804,
+  "length": 5607188,
   "duration": "00:15:34",
   "guid": "ventanita-2026-11-10",
   "pubDate": "Tue, 10 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-10.mp3"
+  "compact": true
  },
  {
   "date": "2026-11-09",
@@ -6646,10 +6646,10 @@
   ],
   "key": "2026-11-09",
   "file": "ventanita-2026-11-09.mp3",
-  "length": 21128684,
+  "length": 6338780,
   "duration": "00:17:36",
   "guid": "ventanita-2026-11-09",
   "pubDate": "Mon, 09 Nov 2026 05:30:00 -0700",
-  "audio_url": "https://github.com/angelhq-pods/pods/releases/download/archive-ventanita/ventanita-2026-11-09.mp3"
+  "compact": true
  }
 ]

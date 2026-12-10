@@ -49,10 +49,11 @@
   "file": "market-analyst-2026-11-23.mp3",
   "title": "Monday Addendum: Relief Bounce, Same Questions",
   "description": "Monday Addendum: Futures rebound sharply after last week's AI rout (S&P +2.4%, Nasdaq-100 +3% premarket per CNBC), Nvidia up ~6% after Trump urged its board to rehire Jensen Huang (the board has said no), the 10-year back near 4.95%, and half-point Fed hike bets gone ahead of this week's PCE inflation. Calls unchanged.\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 4952684,
+  "length": 1485908,
   "duration": "00:04:08",
   "guid": "market-analyst-2026-11-23",
-  "pubDate": "Mon, 23 Nov 2026 06:00:00 -0700"
+  "pubDate": "Mon, 23 Nov 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-21",
@@ -60,10 +61,11 @@
   "file": "market-analyst-2026-11-21.mp3",
   "title": "The AI Rout: Nvidia Beats and Sinks, Anthropic Pops and Fades (Week of Nov 16\u201320)",
   "description": "Week of Nov 16\u201320, 2026: Nvidia beat and raised, then sank 23% on a report the SEC is examining its accounting. Anthropic's record $81B IPO popped 17% and faded, and the S&P 500 fell into a correction while bonds bet on a slowdown. Plus AI credit, Texas and Arizona permits, factory surveys, and our calls: one graded\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 12896684,
+  "length": 3869252,
   "duration": "00:10:45",
   "guid": "market-analyst-2026-11-21",
-  "pubDate": "Sat, 21 Nov 2026 06:00:00 -0700"
+  "pubDate": "Sat, 21 Nov 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-16",
@@ -71,10 +73,11 @@
   "file": "market-analyst-2026-11-16.mp3",
   "title": "Nvidia Loses Its CEO, the Buildout Keeps Going",
   "description": "Nvidia lost its CEO this week, and the rest of the A.I. buildout rallied anyway. Jensen Huang resigned, and Nvidia fell 13% while CoreWeave's blowout quarter lifted chips, memory and power gear. Hot inflation pushed the 10-year Treasury above 5% and put a December rate hike fully in the price. Starship's upper stage was caught by the launch tower for the first time, Rocket Lab raised its Neutron\u2026",
-  "length": 3925820,
+  "length": 3926060,
   "duration": "00:10:54",
   "guid": "market-analyst-2026-11-16",
-  "pubDate": "Mon, 16 Nov 2026 06:00:00 -0700"
+  "pubDate": "Mon, 16 Nov 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-09",
@@ -82,29 +85,32 @@
   "file": "market-analyst-2026-11-09.mp3",
   "title": "Permission to Build: The Vote That Split the A.I. Trade",
   "description": "The A I buildout's biggest risk is no longer money. It's permission. Two weeks in one: earnings proved the demand, then a midterm sweep put data-center permits in doubt, and the market dumped the suppliers while it bought the spenders. Factories kept hiring, the Fed may hike rates, Firefly landed a big engine deal, Starship tries a double catch Friday, and Nvidia's board is investigating its CEO.\u2026",
-  "length": 3614780,
+  "length": 3615020,
   "duration": "00:10:02",
   "guid": "market-analyst-2026-11-09",
-  "pubDate": "Mon, 09 Nov 2026 06:00:00 -0700"
+  "pubDate": "Mon, 09 Nov 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-10-26",
   "file": "market-analyst-2026-10-26.mp3",
   "title": "Anthropic Opens Its Books as A.I. Borrowers Crack",
   "description": "Is anyone actually making money on A I? Anthropic's newly public S-1 gives the first audited answer, and it's yes. But in the same week the neoclouds that borrow to build A I got hammered, a hot economy boxed in the Fed, and NASA turned the Moon race into a race to be ready. Who can pay for growth, who can't, and what it means for your portfolio and your job search.",
-  "length": 3768140,
+  "length": 3768380,
   "duration": "00:10:28",
   "guid": "market-analyst-2026-10-26",
-  "pubDate": "Mon, 26 Oct 2026 06:00:00 -0700"
+  "pubDate": "Mon, 26 Oct 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-10-23",
   "file": "market-analyst-2026-10-23.mp3",
   "title": "Can You Pay for Your Own Growth? SpaceX, Meta and the Cost of A.I.",
   "description": "The A I boom doesn't have a demand problem. It has a paying-for-it problem. SpaceX reveals that A I is now its biggest business, Meta's cash flow turns negative, and power-equipment stocks tumble as rates sit near five percent. Plus: why electricity is the new A I bottleneck, what Anthropic's coming I P O could reset, and where the factory jobs are.",
-  "length": 3887804,
+  "length": 3888044,
   "duration": "00:10:48",
   "guid": "market-analyst-2026-10-23",
-  "pubDate": "Fri, 23 Oct 2026 06:00:00 -0700"
+  "pubDate": "Fri, 23 Oct 2026 06:00:00 -0700",
+  "compact": true
  }
 ]
