@@ -1,5 +1,195 @@
 [
  {
+  "date": "2026-12-11",
+  "kind": "diario",
+  "title": "Viernes 11 de diciembre: el exilio en Turquía que revela el NYT, el fin del parole familiar y el relevo en Holguín",
+  "summary": "Titulares: según The New York Times, EE. UU. habría ofrecido el exilio en Turquía a entre tres y seis dirigentes cubanos bajo amenaza militar (sin confirmación oficial); Washington pone fin al parole de reunificación familiar para cubanos y otros seis países; comienza el XII Pleno del Comité Central; la UNE pronostica 1.710 MW de afectación; balance de los operativos del Día de los Derechos Humanos; en Holguín, cesan a la vicegobernadora y Mayarí recibe paneles solares para escuelas. Después, el chisme de la cocina (el piloto de la avioneta y el paracaídas, la final Industriales-Las Tunas, los Todos Estrellas holguineros, Béisbol5, la señora del café, el dólar y la cultura), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Oferta de exilio en Turquía a dirigentes cubanos bajo amenaza militar: exclusiva de The New York Times basada en fuentes anónimas; la Casa Blanca no comentó y La Habana no ha respondido.",
+   "Que los dirigentes cubanos no crean creíble una intervención militar, y que al menos un funcionario estaría dispuesto a irse: según el mismo reportaje del NYT.",
+   "56 personas afectadas y 34 detenciones arbitrarias en torno al 10 de diciembre: cifras preliminares del Observatorio Cubano de Libertad de Expresión, citadas por Infobae.",
+   "Unas 2.000 personas en Santiago de Cuba sin la comida de los comedores de Salvar a Cuba: según el testimonio recogido por Martí Noticias.",
+   "Que el piloto Steven Mylrea planee lanzarse en paracaídas sobre La Habana: dicho por él mismo en una transmisión, recogido por Prensa Latina."
+  ],
+  "sources": [
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "EEUU ofrece exilio en Turquía a Díaz-Canel y Raúl Castro",
+    "url": "https://diariodecuba.com/cuba/1796999396_70215.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. exige a dirigentes del régimen cubano que se exilien o se arriesgan a una invasión, según The New York Times",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e43231-s27061-nid347869-eeuu-exige-dirigentes-regimen-cubano-exilien"
+   },
+   {
+    "outlet": "El País US (internacional)",
+    "title": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+    "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El dilema de Marco Rubio: enterrar al régimen o postularse a presidente de EE UU",
+    "url": "https://www.14ymedio.com/cuba/dilema-marco-rubio-enterrar-regimen_1_1134388.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Trump vuelve a cancelar la reunificación familiar para cubanos y otras nacionalidades",
+    "url": "https://www.14ymedio.com/migracion/trump-vuelve-cancelar-programa-reunificacion_1_1134380.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Washington elimina uno de los programas que beneficiaba a los residentes en Cuba con familiares en EEUU",
+    "url": "https://diariodecuba.com/cuba/1796949535_70209.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Fin del parole de reunificación familiar: qué deben hacer los cubanos que entraron con el CFRP",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e43231-s27061-nid347864-fin-parole-reunificacion-familiar-deben-hacer-cubanos"
+   },
+   {
+    "outlet": "el Nuevo Herald (Miami)",
+    "title": "EEUU anuncia fin de reunificación familiar para siete países latinoamericanos; Cuba y Colombia en la lista",
+    "url": "https://www.elnuevoherald.com/noticias/america-latina/cuba-es/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Sesionará XII Pleno del Comité Central del Partido Comunista de Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/11/sesionara-xii-pleno-del-comite-central-del-partido-comunista-de-cuba/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Portada: Este viernes y sábado sesiona el XII Pleno del Comité Central del Partido; «Le sobran las mentiras porque le faltan argumentos»",
+    "url": "https://www.granma.cu/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "La UNE pronostica una afectación de 1.710 MW en el horario pico de este viernes; Las Tunas conquista el Oriente y avanza a la final",
+    "url": "http://www.cubadebate.cu/"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "Régimen cubano reprimió a 56 personas y ejecutó 34 detenciones arbitrarias en el marco del Día de los Derechos Humanos",
+    "url": "https://www.infobae.com/cuba/2026/12/11/regimen-cubano-reprimio-a-56-personas-y-ejecuto-34-detenciones-arbitrarias-en-el-marco-del-dia-de-los-derechos-humanos/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Escala la represión en Cuba: detenciones, cercos y cortes de internet",
+    "url": "https://diariodecuba.com/derechos-humanos/1796974212_70210.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Unas 2,000 personas quedan sin alimentos tras detención de activistas de \"Salvar a Cuba\"",
+    "url": "https://www.radiotelevisionmarti.com/a/unas-2-000-personas-quedan-sin-alimentos-tras-detenci%C3%B3n-de-activistas-de-salvar-a-cuba/486501.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Ola represiva en Cuba el Día Internacional de los Derechos Humanos",
+    "url": "https://www.radiotelevisionmarti.com/a/ola-represiva-en-cuba-el-d%C3%ADa-internacional-de-los-derechos-humanos/486398.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Liberada de su cargo vicegobernadora de Holguín",
+    "url": "https://ahora.cu/es/holguin/27854-liberada-de-su-cargo-vicegobernadora-de-holguin"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cesa a la vicegobernadora de Holguín: otro relevo sin explicaciones",
+    "url": "https://diariodecuba.com/cuba/1796991746_70213.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Otro relevo en la dirigencia cubana: Cesan a la vicegobernadora de Holguín sin explicar los motivos de su salida",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e208933-s27061-nid347846-otro-relevo-dirigencia-cubana-cesan-vicegobernadora"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Recibirán escuelas de Mayarí módulos fotovoltaicos donados por China",
+    "url": "https://www.radioangulo.cu/2026/12/11/recibiran-escuelas-de-mayari-modulos-fotovoltaicos-donados-por-china/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Autoridades incautan la avioneta del piloto que sobrevoló La Habana",
+    "url": "https://diariodecuba.com/cuba/1796981885_70211.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Síntesis de Cuba: El hombre de la avioneta y ¿del paracaídas?; Noche de Corales; Lizt Alfonso Dance Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/11/sintesis-de-cuba-623/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Béisbol cubano: Industriales y Las Tunas van por la corona nacional",
+    "url": "https://www.prensa-latina.cu/2026/12/10/beisbol-cubano-industriales-y-las-tunas-van-por-la-corona-nacional/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Holguín con dos representantes en el Todos Estrellas de la Serie Nacional",
+    "url": "https://ahora.cu/es/deportes/27869-holguin-con-dos-representantes-en-el-todos-estrellas-de-la-serie-nacional"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El equipo cubano de Baseball5 supera a EE UU y Túnez en el Mundial",
+    "url": "https://www.14ymedio.com/deportes/equipo-bicampeon-cubano-baseball5-supera_1_1134374.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Fue a comprarle café a una cubana y terminó haciéndola llorar: «Yo lo necesitaba también»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u65722-e65722-s27065-nid347870-fue-comprarle-cafe-cubana-termino-haciendola"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El mercado informal de divisas en Cuba cierra con un inesperado repunte",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e135253-s27061-nid347858-mercado-informal-divisas-cuba-cierra-inesperado"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:48",
+    "name": "Titulares: el exilio en Turquía, el parole y el pleno del Partido"
+   },
+   {
+    "t": "05:30",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:58",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:10",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:31",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-11",
+  "file": "ventanita-2026-12-11.mp3",
+  "length": 15910124,
+  "duration": "00:13:15",
+  "guid": "ventanita-2026-12-11",
+  "pubDate": "Fri, 11 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-10",
   "kind": "diario",
   "title": "Jueves 10 de diciembre: Rubio quiere una Cuba libre sin fecha, sancionan a CUPET y el terremoto que nunca existió",
@@ -3169,10 +3359,11 @@
   ],
   "key": "2026-11-26",
   "file": "ventanita-2026-11-26.mp3",
-  "length": 16248044,
+  "length": 4874732,
   "duration": "00:13:32",
   "guid": "ventanita-2026-11-26",
-  "pubDate": "Thu, 26 Nov 2026 08:45:00 -0700"
+  "pubDate": "Thu, 26 Nov 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-25",
