@@ -160,6 +160,174 @@
   "pubDate": "Sat, 12 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-12",
+  "kind": "semanal",
+  "topic": "Historia",
+  "title": "Historia: de la Revolución del Treinta al diez de marzo, la República de la Constitución del cuarenta (1933–1952)",
+  "summary": "Especial de historia: Cuba de 1933 a 1952. La Sargentada del 4 de septiembre, la Pentarquía y el gobierno de los cien días de Grau y Guiteras; Batista, el hombre fuerte detrás de los presidentes; el fin de la Enmienda Platt, la huelga de 1935 y la muerte de Guiteras en El Morrillo; el voto de la mujer y la Ley de Coordinación Azucarera; la Constitución de 1940 firmada en Guáimaro; Batista presidente y Cuba en la Segunda Guerra Mundial; los Auténticos Grau y Prío, el inciso K y el diamante del Capitolio; el gangsterismo, Orfila y el asesinato de Jesús Menéndez; la Habana del radio, El derecho de nacer, La Tremenda Corte, el mambo, el chachachá, la pelota del Cerro y la llegada de la televisión; Chibás y su último aldabonazo; y el golpe del 10 de marzo de 1952.",
+  "unconfirmed": [
+   "El papel del inciso K y el monto de lo desviado en el gobierno de Grau son denuncias de la época; las cifras varían según la fuente.",
+   "Que las calles se vaciaran y las fábricas pararan durante El derecho de nacer es parte de la memoria popular, no un dato medido.",
+   "El hundimiento de un submarino alemán por el CS-13 (1943) es el relato aceptado por la mayoría de las fuentes; algunos detalles se discuten.",
+   "La fecha exacta de la creación del chachachá se discute; lo situamos a principios de los años cincuenta."
+  ],
+  "sources": [
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Revolución de 1933",
+    "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_1933"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Gobierno de los Cien Días",
+    "url": "https://es.wikipedia.org/wiki/Gobierno_de_los_Cien_D%C3%ADas"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Antonio Guiteras",
+    "url": "https://es.wikipedia.org/wiki/Antonio_Guiteras"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Ramón Grau San Martín",
+    "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Grau_San_Mart%C3%ADn"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Fulgencio Batista",
+    "url": "https://es.wikipedia.org/wiki/Fulgencio_Batista"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Miguel Mariano Gómez",
+    "url": "https://es.wikipedia.org/wiki/Miguel_Mariano_G%C3%B3mez"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Constitución de Cuba de 1940",
+    "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_de_Cuba_de_1940"
+   },
+   {
+    "outlet": "Encyclopaedia Britannica",
+    "title": "Cuba: The Batista era",
+    "url": "https://www.britannica.com/place/Cuba/The-Batista-era"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Carlos Prío Socarrás",
+    "url": "https://es.wikipedia.org/wiki/Carlos_Pr%C3%ADo_Socarr%C3%A1s"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Jesús Menéndez Larrondo",
+    "url": "https://es.wikipedia.org/wiki/Jes%C3%BAs_Men%C3%A9ndez_Larrondo"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Eduardo Chibás",
+    "url": "https://es.wikipedia.org/wiki/Eduardo_Chib%C3%A1s"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "El derecho de nacer",
+    "url": "https://es.wikipedia.org/wiki/El_derecho_de_nacer"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "La tremenda corte",
+    "url": "https://es.wikipedia.org/wiki/La_tremenda_corte"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Dámaso Pérez Prado",
+    "url": "https://es.wikipedia.org/wiki/D%C3%A1maso_P%C3%A9rez_Prado"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Estadio Latinoamericano",
+    "url": "https://es.wikipedia.org/wiki/Estadio_Latinoamericano"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Golpe de Estado en Cuba de 1952",
+    "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Cuba_de_1952"
+   }
+  ],
+  "humor_note": "Episodio de historia sin segmentos de humor. Resumen propio a partir de las fuentes citadas; cifras y detalles discutidos señalados como tales. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:55",
+    "name": "El gobierno de los cien días"
+   },
+   {
+    "t": "02:27",
+    "name": "El hombre fuerte detrás de los presidentes"
+   },
+   {
+    "t": "03:49",
+    "name": "Las mujeres y el azúcar: dos cambios de fondo"
+   },
+   {
+    "t": "05:25",
+    "name": "La Constitución del cuarenta"
+   },
+   {
+    "t": "06:34",
+    "name": "Batista presidente y la guerra mundial"
+   },
+   {
+    "t": "07:38",
+    "name": "Los Auténticos: Grau y Prío"
+   },
+   {
+    "t": "08:59",
+    "name": "Los grupos de acción y el gangsterismo"
+   },
+   {
+    "t": "09:57",
+    "name": "La Habana de los cuarenta: radio, mambo y pelota"
+   },
+   {
+    "t": "12:14",
+    "name": "Chibás: vergüenza contra dinero"
+   },
+   {
+    "t": "13:35",
+    "name": "El diez de marzo"
+   },
+   {
+    "t": "14:31",
+    "name": "Lo que nos dejaron esos diecinueve años"
+   },
+   {
+    "t": "15:10",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-12",
+  "file": "ventanita-semanal-2026-12-12.mp3",
+  "length": 19000844,
+  "duration": "00:15:50",
+  "guid": "ventanita-semanal-2026-12-12",
+  "pubDate": "Sat, 12 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-11",
   "kind": "diario",
   "title": "Viernes 11 de diciembre: el exilio en Turquía que revela el NYT, el fin del parole familiar y el relevo en Holguín",
@@ -3344,7 +3512,8 @@
   "duration": "00:12:21",
   "guid": "ventanita-2026-11-27",
   "pubDate": "Fri, 27 Nov 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-11-27.mp3"
  },
  {
   "date": "2026-11-26",
