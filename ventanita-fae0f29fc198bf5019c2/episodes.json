@@ -1,5 +1,176 @@
 [
  {
+  "date": "2026-12-13",
+  "kind": "diario",
+  "title": "Domingo 13 de diciembre: el «todavía no» de Trump, el combustible que ya no reparte el Estado y la final que empieza hoy",
+  "summary": "Titulares: Trump dice que «todavía» no piensa en una acción militar en Cuba, pero que «algo probablemente pasará» (AFP, EFE, Martí Noticias, CiberCuba); confusión sobre si ya identificó a un posible líder de transición; cierre del XII Pleno: Díaz-Canel promete «pagar el máximo precio», eleva la preparación militar y pide a empresas y municipios buscar divisas para comprar su propio combustible; el plan de 2027 sin cifras; inflación de noviembre al 38 % interanual (ONEI); más consulados cerrados (Milán, Bonn, Copenhague, Ciudad Ho Chi Minh); mensaje de Navidad de los obispos; en Holguín, la denuncia de una agresión a un preso del 11J (según Martí Noticias) y estudiantes holguineros entre los ganadores del Hackathon InnoLabs. Después, el chisme de la cocina (arranca la final Industriales-Las Tunas, Cuba en la final mundial de Béisbol5, adiós a Tony González y Leo Cárdenas), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Si Trump ya identificó a un posible presidente interino para Cuba: CiberCuba entendió que dijo que sí pero no quiso decirlo; el despacho de EFE recogido por Diario de Cuba dice que no quiso tocar el tema; la grabación admite ambas lecturas.",
+   "Oferta de exilio en Turquía y planes militares pendientes de aprobación: según The New York Times y The Atlantic, con fuentes anónimas; sin confirmación oficial.",
+   "Cierre de los consulados de Milán, Bonn, Copenhague y Ciudad Ho Chi Minh: según Diario de Cuba, a partir de avisos consulares; no se aclara si es temporal o definitivo.",
+   "Unos 1.500 MW instalados en parques solares al cierre de 2026: cifra oficial dada por Díaz-Canel según Granma; no verificada de forma independiente.",
+   "Que en 2026 haya llegado un solo barco con combustible a Cuba: según el ministro de Economía, citado por Granma y Diario de Cuba.",
+   "Agresión a un preso político del 11J en la prisión provisional de Holguín, atribuida por su familia a la Seguridad del Estado: según Martí Noticias, a partir de la denuncia de la familia; las autoridades penitenciarias lo atribuyen a un conflicto entre reclusos."
+  ],
+  "sources": [
+   {
+    "outlet": "DW, con AFP (internacional)",
+    "title": "Trump downplays reports of possible US attack on Cuba",
+    "url": "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462"
+   },
+   {
+    "outlet": "RTÉ, con AFP (internacional)",
+    "title": "Trump downplays reports of plans to attack Cuba",
+    "url": "https://www.rte.ie/news/us/2026/1213/1602737-trump-us-cuba/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a EFE",
+    "title": "Trump dice que 'todavía' no piensa en una acción militar en Cuba, pero 'algo sucederá'",
+    "url": "https://diariodecuba.com/cuba/1797158461_70233.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trump dice que por ahora no contempla una acción militar en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-dice-que-por-ahora-no-contempla-una-accion-militar-en-cuba/486715.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump asegura tener identificada a la «Delcy cubana»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e207888-s27061-nid348031-trump-asegura-tener-identificada-delcy-cubana"
+   },
+   {
+    "outlet": "C-SPAN (EE. UU.)",
+    "title": "President Trump: Something will probably happen with Cuba over the not-too-distant future",
+    "url": "https://www.youtube.com/watch?v=dpQazRNmQ1o"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Granma (oficial)",
+    "title": "Díaz-Canel promete 'pagar el máximo precio' para que EEUU no 'tutele' a Cuba",
+    "url": "https://diariodecuba.com/cuba/1797156099_70232.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "La Habana ordena elevar niveles de preparación militar",
+    "url": "https://www.radiotelevisionmarti.com/a/la-habana-ordena-elevar-niveles-de-preparaci%C3%B3n-militar/486705.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a la Presidencia de Cuba (oficial)",
+    "title": "Díaz-Canel pide a empresas y municipios buscar divisas para comprar combustible porque el Estado ya no puede garantizarlo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348025-diaz-canel-pide-empresas-municipios-buscar-divisas"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Granma (oficial)",
+    "title": "El Plan económico de 2027 admite el desastre en Cuba, pero sin cifras",
+    "url": "https://diariodecuba.com/economia/1797166274_69943.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Cuba ratifica ruta de transformaciones económicas",
+    "url": "https://www.prensa-latina.cu/2026/12/12/cuba-ratifica-ruta-de-transformaciones-economicas/"
+   },
+   {
+    "outlet": "14ymedio (independiente), citando a la ONEI (oficial)",
+    "title": "El cerdo y el arroz, entre lo que más se encareció",
+    "url": "https://www.14ymedio.com/economia/cerdo-arroz-esenciales-fiestas-cuba_1_1134412.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Más cierres: el régimen clausura los consulados de Cuba en Milán, Copenhague y Ciudad Ho Chi Minh",
+    "url": "https://diariodecuba.com/cuba/1797119699_70231.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'Cuba necesita más que caridad': mensaje de los obispos por Navidad",
+    "url": "https://diariodecuba.com/cuba/1797097250_70226.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "\"Cuba está enferma\", valiente mensaje de Obispos católicos urge \"a un nuevo día de justicia, verdad y paz\"",
+    "url": "https://www.radiotelevisionmarti.com/a/cuba-est%C3%A1-enferma-valiente-mensaje-de-obispos-cat%C3%B3licos-urge-a-un-nuevo-d%C3%ADa-de-justicia-verdad-y-paz/486700.html"
+   },
+   {
+    "outlet": "ACN (oficial)",
+    "title": "Cuba y China Taipéi por la corona de la Copa Mundial de Béisbol5",
+    "url": "https://www.acn.cu/deportes/cuba-y-china-taipei-por-la-corona-de-la-copa-mundial-de-beisbol5"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Cuba vence a Japón y accede a la final de la Copa Mundial de Béisbol5",
+    "url": "https://www.prensa-latina.cu/2026/12/12/cuba-vence-a-japon-y-accede-a-la-final-de-la-copa-mundial-de-beisbol5/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Industriales y Las Tunas preparan final cubana de béisbol",
+    "url": "https://www.prensa-latina.cu/2026/12/11/industriales-y-las-tunas-preparan-final-cubana-de-beisbol/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Fallece a los 87 años Tony González, histórico torpedero de Industriales",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348023-fallece-87-anos-tony-gonzalez-historico-torpedero"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Muere a los 87 años Leo Cárdenas, matancero que brilló como campocorto de los Rojos de Cincinnati",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e43231-s27066-nid348032-muere-87-anos-leo-cardenas-matancero-brillo"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Denuncian agresión contra preso del 11J en la cárcel provincial de Holguín",
+    "url": "https://www.radiotelevisionmarti.com/a/denuncian-agresi%C3%B3n-contra-preso-del-11j-en-la-c%C3%A1rcel-provincial-de-holgu%C3%ADn/486708.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Estudiantes holguineros entre los ganadores del Hackathon InnoLabs Cuba",
+    "url": "https://www.ahora.cu/es/holguin/27877-estudiantes-holguineros-entre-los-ganadores-del-hackathon-innolabs-cuba"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:51",
+    "name": "Titulares: el «todavía no» de Trump y el cierre del pleno"
+   },
+   {
+    "t": "06:34",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:14",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:13",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:35",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-13",
+  "file": "ventanita-2026-12-13.mp3",
+  "length": 16056524,
+  "duration": "00:13:23",
+  "guid": "ventanita-2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-12",
   "kind": "diario",
   "title": "Sábado 12 de diciembre: el salvoconducto que piden en La Habana, los planes que cuenta The Atlantic y los Mercados de Barrio de Holguín",
@@ -3202,10 +3373,11 @@
   ],
   "key": "2026-11-28",
   "file": "ventanita-2026-11-28.mp3",
-  "length": 15423404,
+  "length": 4627196,
   "duration": "00:12:51",
   "guid": "ventanita-2026-11-28",
-  "pubDate": "Sat, 28 Nov 2026 08:45:00 -0700"
+  "pubDate": "Sat, 28 Nov 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-28",
@@ -3337,10 +3509,11 @@
   ],
   "key": "semanal-2026-11-28",
   "file": "ventanita-semanal-2026-11-28.mp3",
-  "length": 18947564,
+  "length": 5684516,
   "duration": "00:15:47",
   "guid": "ventanita-semanal-2026-11-28",
-  "pubDate": "Sat, 28 Nov 2026 08:00:00 -0700"
+  "pubDate": "Sat, 28 Nov 2026 08:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-27",
