@@ -171,6 +171,346 @@
   "pubDate": "Sun, 13 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-13",
+  "kind": "semanal",
+  "topic": "Política",
+  "title": "Política: la semana del exilio en Turquía, la avioneta sobre La Habana y el «todavía no» de Trump",
+  "summary": "Especial de política de los domingos. La semana en orden: el director de la CIA dice que el equipo de la captura de Maduro mira a Cuba; Rubio quiere una Cuba libre sin fecha; sanciones a CUPET y fin del parole de reunificación familiar; el viernes, el New York Times (exilio en Turquía para la cúpula) y The Atlantic (planes militares pendientes de aprobación), ambos con fuentes anónimas; el «todavía no» de Trump. La respuesta de La Habana: del «hablamos de todo» en Newsweek al «máximo precio» del XII Pleno, la defensa como prioridad y el combustible que ya no reparte el Estado. La avioneta sobre La Habana y el aviso de la Cancillería; el Día de los Derechos Humanos y el mensaje de los obispos; consulados que cierran y aliados en Vietnam, Rusia y Brasil; en Holguín, el relevo de la vicegobernadora y una denuncia desde la prisión provisional. Y qué mirar: el G20 en Miami y la Asamblea Nacional del 17 de diciembre.",
+  "unconfirmed": [
+   "Oferta de exilio en Turquía a entre tres y seis dirigentes cubanos, y que al menos uno estaría dispuesto a salir: según The New York Times, con fuentes anónimas; sin confirmación oficial.",
+   "Planes de acción militar pendientes de aprobación de Trump y Rubio, posiblemente antes del 3 de enero: según The Atlantic, con seis fuentes anónimas.",
+   "Que miembros del gobierno cubano hayan pedido un salvoconducto: según funcionarios estadounidenses no identificados citados por Martí Noticias; La Habana lo niega.",
+   "Si Trump ya identificó a un posible líder de transición: CiberCuba y EFE recogen respuestas distintas; la grabación admite ambas lecturas.",
+   "Cierre de consulados en Milán, Bonn, Copenhague y Ciudad Ho Chi Minh: según Diario de Cuba, a partir de avisos consulares.",
+   "Agresión a un preso político del 11J en la prisión provisional de Holguín: según Martí Noticias, a partir de la denuncia de la familia; las autoridades lo atribuyen a una pelea entre reclusos.",
+   "Cifras de represión del 10 de diciembre y de noviembre: son de cada organización (OCLE, Defensa CD, OCDH); el gobierno no ha dado su versión."
+  ],
+  "sources": [
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Equipo que preparó captura de Maduro está enfocado ahora en Cuba, dice el director de la CIA",
+    "url": "https://www.radiotelevisionmarti.com/a/equipo-que-prepar%C3%B3-captura-de-maduro-est%C3%A1-enfocado-ahora-en-cuba-dice-el-director-de-la-cia/485819.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "\"No dejen que les pase lo que le pasó a Maduro\"",
+    "url": "https://www.14ymedio.com/cuba/jefe-cia-advirtio-regimen-cubano_1_1134163.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trump afirma que Cuba podría ver cambios en dos años o antes",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-afirma-que-cuba-podr%C3%ADa-ver-cambios-en-dos-a%C3%B1os-o-antes/485878.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "\"La transición de Cuba va a tomar cierto tiempo\"",
+    "url": "https://www.14ymedio.com/cuba/marco-rubio-transicion-cuba-democracia-no-se-cuanto-tiempo_1_1134310.html"
+   },
+   {
+    "outlet": "EFE / el Nuevo Herald (internacional / Miami)",
+    "title": "Cuba responde a Rubio: EEUU no tiene autoridad para aplicar un castigo colectivo a la isla",
+    "url": "https://www.elnuevoherald.com/noticias/america-latina/cuba-es/article318485290.html"
+   },
+   {
+    "outlet": "Reuters vía Marine Log / Infomarine (internacional)",
+    "title": "US Sanctions Cuban State Oil Company",
+    "url": "https://www.infomarine.net/en/insight/56-marinelog/78980-us-sanctions-cuban-state-oil-c.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Trump vuelve a cancelar la reunificación familiar para cubanos y otras nacionalidades",
+    "url": "https://www.14ymedio.com/migracion/trump-vuelve-cancelar-programa-reunificacion_1_1134380.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Fin del parole de reunificación familiar: qué deben hacer los cubanos que entraron con el CFRP",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e43231-s27061-nid347864-fin-parole-reunificacion-familiar-deben-hacer-cubanos"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "EEUU ofrece exilio en Turquía a Díaz-Canel y Raúl Castro",
+    "url": "https://diariodecuba.com/cuba/1796999396_70215.html"
+   },
+   {
+    "outlet": "El País US (internacional)",
+    "title": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+    "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "NYT: Un alto cargo del régimen, dispuesto a aceptar la oferta de exilio en Turquía de EE UU",
+    "url": "https://www.14ymedio.com/cuba/alto-cargo-regimen-dispuesto-aceptar_1_1134399.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a The Atlantic",
+    "title": "'The Atlantic': una acción militar contra el régimen de Cuba puede producirse antes de Año Nuevo",
+    "url": "https://diariodecuba.com/cuba/1797034382_70221.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump y Rubio podrían autorizar una operación militar en Cuba antes de fin de año, revela The Atlantic",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e208574-s27061-nid347937-trump-rubio-podrian-autorizar-operacion-militar-cuba"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a Martí Noticias",
+    "title": "Miembros del régimen cubano piden salvoconducto a EE.UU., confirman funcionarios de Washington a Martí Noticias",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e208574-s27061-nid347925-miembros-regimen-cubano-piden-salvoconducto-eeuu"
+   },
+   {
+    "outlet": "DW, con AFP (internacional)",
+    "title": "Trump downplays reports of possible US attack on Cuba",
+    "url": "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a EFE",
+    "title": "Trump dice que 'todavía' no piensa en una acción militar en Cuba, pero 'algo sucederá'",
+    "url": "https://diariodecuba.com/cuba/1797158461_70233.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump asegura tener identificada a la «Delcy cubana»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e207888-s27061-nid348031-trump-asegura-tener-identificada-delcy-cubana"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump asegura tener identificada a la «Delcy cubana» (agenda del G20 en Miami)",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e207888-s27061-nid348031-trump-asegura-tener-identificada-delcy-cubana"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Newsweek",
+    "title": "La Habana dice estar lista para hablar de 'todo' con Trump, pero exige revisar derechos humanos en EEUU",
+    "url": "https://diariodecuba.com/cuba/1796798426_70182.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Cuba, dispuesta a negociar sobre reformas políticas con EE UU",
+    "url": "https://www.14ymedio.com/cuba/cuba-dispuesta-negociar-reformas-politicas_1_1134286.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Vicecanciller del régimen culpa a inteligencia de EE.UU. de filtraciones sobre posible intervención militar en Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-12-u1-e207888-s27061-nid347960-vicecanciller-regimen-culpa-inteligencia-eeuu"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Granma (oficial)",
+    "title": "Díaz-Canel promete 'pagar el máximo precio' para que EEUU no 'tutele' a Cuba",
+    "url": "https://diariodecuba.com/cuba/1797156099_70232.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "La Habana ordena elevar niveles de preparación militar",
+    "url": "https://www.radiotelevisionmarti.com/a/la-habana-ordena-elevar-niveles-de-preparaci%C3%B3n-militar/486705.html"
+   },
+   {
+    "outlet": "Radio Habana Cuba (oficial)",
+    "title": "Mantener el seguimiento a los acuerdos de los Plenos del Comité Central del Partido",
+    "url": "https://www.radiohc.cu/mantener-el-seguimiento-a-los-acuerdos-de-los-plenos-del-comite-central-del-partido/"
+   },
+   {
+    "outlet": "Presidencia de Cuba (oficial)",
+    "title": "Inicia XII Pleno del Comité Central del Partido",
+    "url": "https://www.presidencia.gob.cu/es/noticias/inicia-xii-pleno-del-comite-central-del-partido-audio/"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a la Presidencia (oficial)",
+    "title": "Díaz-Canel pide a empresas y municipios buscar divisas para comprar combustible",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348025-diaz-canel-pide-empresas-municipios-buscar-divisas"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Granma (oficial)",
+    "title": "El Plan económico de 2027 admite el desastre en Cuba, pero sin cifras",
+    "url": "https://diariodecuba.com/economia/1797166274_69943.html"
+   },
+   {
+    "outlet": "AP (internacional)",
+    "title": "Cuba calls on US to prevent unauthorized incursions into its airspace",
+    "url": "https://apnews.com/article/cuba-us-leaflets-48f8c1f5ac449419b7448d0d89805508"
+   },
+   {
+    "outlet": "France 24 / AFP (internacional)",
+    "title": "Cuba advierte que \"no tolerará\" otra violación de su espacio aéreo tras el sobrevuelo de La Habana",
+    "url": "https://www.france24.com/es/minuto-a-minuto/20261209-cuba-advierte-que-no-tolerar%C3%A1-otra-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-la-habana"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "La Habana, \"preocupada\" ante \"las pretensiones\" del piloto canadiense",
+    "url": "https://www.14ymedio.com/cuba/habana-expresa-ee-uu-preocupacion_1_1134254.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Autoridades incautan la avioneta del piloto que sobrevoló La Habana",
+    "url": "https://diariodecuba.com/cuba/1796981885_70211.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Rubio sobre el piloto que sobrevoló Cuba: 'No es lo típico de la CIA'",
+    "url": "https://diariodecuba.com/cuba/1796887666_70196.html"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "Régimen cubano reprimió a 56 personas y ejecutó 34 detenciones arbitrarias en el marco del Día de los Derechos Humanos",
+    "url": "https://www.infobae.com/cuba/2026/12/11/regimen-cubano-reprimio-a-56-personas-y-ejecuto-34-detenciones-arbitrarias-en-el-marco-del-dia-de-los-derechos-humanos/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Escala la represión en Cuba: detenciones, cercos y cortes de internet",
+    "url": "https://diariodecuba.com/derechos-humanos/1796974212_70210.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Unas 2,000 personas quedan sin alimentos tras detención de activistas de \"Salvar a Cuba\"",
+    "url": "https://www.radiotelevisionmarti.com/a/unas-2-000-personas-quedan-sin-alimentos-tras-detenci%C3%B3n-de-activistas-de-salvar-a-cuba/486501.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Cuba registra más de 1.300 detenciones arbitrarias en 11 meses, revela informe",
+    "url": "https://www.radiotelevisionmarti.com/a/cuba-registra-m%C3%A1s-de-1-300-detenciones-arbitrarias-en-11-meses-revela-informe/486314.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Noviembre cierra con 426 acciones represivas en Cuba",
+    "url": "https://www.14ymedio.com/cuba/noviembre-cierra-426-acciones-represivas-cuba_1_1134220.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "EEUU exige la liberación inmediata del periodista cubano Henry Constantín",
+    "url": "https://www.radiotelevisionmarti.com/a/eeuu-exige-la-liberaci%C3%B3n-inmediata-del-periodista-cubano-henry-constant%C3%ADn/485826.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "La Seguridad del Estado advierte a dos periodistas de 'La Hora de Cuba'",
+    "url": "https://www.14ymedio.com/cuba/seguridad-advierte-periodistas-hora-cuba_1_1134273.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'Cuba necesita más que caridad': mensaje de los obispos por Navidad",
+    "url": "https://diariodecuba.com/cuba/1797097250_70226.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "\"Cuba está enferma\", valiente mensaje de Obispos católicos",
+    "url": "https://www.radiotelevisionmarti.com/a/cuba-est%C3%A1-enferma-valiente-mensaje-de-obispos-cat%C3%B3licos-urge-a-un-nuevo-d%C3%ADa-de-justicia-verdad-y-paz/486700.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Díaz-Canel da 'tareas' a las iglesias cubanas; la ONU denuncia su control",
+    "url": "https://diariodecuba.com/cuba/1797001408_70214.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Más cierres: el régimen clausura los consulados de Cuba en Milán, Copenhague y Ciudad Ho Chi Minh",
+    "url": "https://diariodecuba.com/cuba/1797119699_70231.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cierra dos consulados en España y deja sin servicio directo a miles de cubanos",
+    "url": "https://diariodecuba.com/cuba/1797006968_70217.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Primer ministro invita a su par cubano a visitar Vietnam",
+    "url": "https://www.prensa-latina.cu/2026/12/12/primer-ministro-invita-a-su-par-cubano-a-visitar-vietnam/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Vietnam da otro paso para convertirse en un importante socio militar del régimen de Cuba",
+    "url": "https://diariodecuba.com/cuba/1797015218_70219.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Rusia recibe a Chapman con promesas, pero el crudo no llega a Cuba",
+    "url": "https://diariodecuba.com/cuba/1796906062_70201.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Granma",
+    "title": "Brasil sella 22 proyectos de salud con La Habana y declara su 'indignación' con el embargo",
+    "url": "https://diariodecuba.com/cuba/1796812054_70183.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "China condena violación de soberanía y respalda a Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/07/china-condena-violacion-de-soberania-y-respalda-a-cuba/"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Congreso de Chile comenzará a investigar la represión en Cuba, asegura diputada",
+    "url": "https://www.radiotelevisionmarti.com/a/congreso-de-chile-comenzar%C3%A1-a-investigar-la-represi%C3%B3n-en-cuba-asegura-diputada/486448.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Liberada de su cargo vicegobernadora de Holguín",
+    "url": "https://www.ahora.cu/es/holguin/27854-liberada-de-su-cargo-vicegobernadora-de-holguin"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cesa a la vicegobernadora de Holguín: otro relevo sin explicaciones",
+    "url": "https://diariodecuba.com/cuba/1796991746_70213.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Denuncian agresión contra preso del 11J en la cárcel provincial de Holguín",
+    "url": "https://www.radiotelevisionmarti.com/a/denuncian-agresi%C3%B3n-contra-preso-del-11j-en-la-c%C3%A1rcel-provincial-de-holgu%C3%ADn/486708.html"
+   }
+  ],
+  "humor_note": "Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "01:09",
+    "name": "Washington aprieta: de la CIA al «todavía no»"
+   },
+   {
+    "t": "05:31",
+    "name": "La respuesta de La Habana: «el máximo precio»"
+   },
+   {
+    "t": "08:58",
+    "name": "El cielo de La Habana: la avioneta y el aviso"
+   },
+   {
+    "t": "10:29",
+    "name": "Derechos humanos: el diez de diciembre"
+   },
+   {
+    "t": "12:24",
+    "name": "Una diplomacia en retirada, y los amigos que quedan"
+   },
+   {
+    "t": "14:07",
+    "name": "El Oriente: Holguín en la semana política"
+   },
+   {
+    "t": "15:13",
+    "name": "Qué mirar en los próximos días"
+   },
+   {
+    "t": "16:27",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-13",
+  "file": "ventanita-semanal-2026-12-13.mp3",
+  "length": 20570444,
+  "duration": "00:17:08",
+  "guid": "ventanita-semanal-2026-12-13",
+  "pubDate": "Sun, 13 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-12",
   "kind": "diario",
   "title": "Sábado 12 de diciembre: el salvoconducto que piden en La Habana, los planes que cuenta The Atlantic y los Mercados de Barrio de Holguín",
@@ -3377,7 +3717,8 @@
   "duration": "00:12:51",
   "guid": "ventanita-2026-11-28",
   "pubDate": "Sat, 28 Nov 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-11-28.mp3"
  },
  {
   "date": "2026-11-28",
@@ -3513,7 +3854,8 @@
   "duration": "00:15:47",
   "guid": "ventanita-semanal-2026-11-28",
   "pubDate": "Sat, 28 Nov 2026 08:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-semanal-2026-11-28.mp3"
  },
  {
   "date": "2026-11-27",
