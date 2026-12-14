@@ -1,5 +1,171 @@
 [
  {
+  "date": "2026-12-14",
+  "kind": "diario",
+  "title": "Lunes 14 de diciembre: Trump habla de armas y drones, arrestan al piloto de las octavillas y los Leones pegan primero",
+  "summary": "Titulares: en Doral, a horas del G20 en Miami, Trump dice que no se tomaría «a la ligera» que Cuba fabricara armas o drones, sin presentar pruebas (CiberCuba, Türkiye Today, Martí Noticias); la prensa oficial publica el discurso de cierre del pleno («ninguna potencia extranjera» gobernará Cuba) y Marrero admite «resistencia al cambio»; arrestan en Florida, por cargos que no tienen que ver con Cuba, al piloto que lanzó octavillas sobre La Habana; al menos siete sedes diplomáticas cubanas cierran, y en un aviso el propio gobierno lo atribuye a la situación financiera; sale una unidad de la termoeléctrica de Cienfuegos con déficit de más de 1.700 MW; 19 heridos en un choque de un ómnibus Yutong en Ciego de Ávila; en Holguín, detenidos los sospechosos del asesinato de un cubanoamericano y la denuncia de un huevo a 250 pesos. Después, el chisme de la cocina (Industriales gana 5-4 el primer juego de la final, plata en el Mundial de Béisbol5, Lara y Robeisy ganan por nocaut, la entrevista de Silvio Rodríguez), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Que Cuba fabrique armas o drones: Trump lo planteó como hipótesis y no presentó pruebas.",
+   "Planes militares de EE. UU. contra Cuba y ofertas de exilio: según The New York Times y The Atlantic, con fuentes anónimas; sin confirmación oficial.",
+   "Circunstancias del arresto de Steven Mylrea: versión policial citada por Diario de Cuba; los cargos deben probarse ante un tribunal.",
+   "Huevo a 250 pesos en el mercado informal de Holguín: según CiberCuba, a partir de una publicación en Facebook del escritor Manuel García Verdecia; fuente única.",
+   "Cobertura del 38 % de la demanda máxima: cálculo de Diario de Cuba sobre el parte de la Unión Eléctrica.",
+   "El costo de un cartón de 30 huevos a ese precio (7.500 pesos): cuenta hecha por nosotros."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump lanza nueva advertencia al régimen cubano: «Si los viéramos haciendo algo malo, como fabricar armas o drones, no lo tomaríamos a la ligera»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-14-u1-e208512-s27061-nid348084-trump-lanza-nueva-advertencia-al-regimen-cubano"
+   },
+   {
+    "outlet": "Türkiye Today (internacional)",
+    "title": "Trump says US 'wouldn't take it lightly' if Cuba produces weapons, drones",
+    "url": "https://www.turkiyetoday.com/world/trump-says-us-wouldnt-take-it-lightly-if-cuba-produces-weapons-drones-3234490"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trump dice que por ahora no contempla una acción militar en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-dice-que-por-ahora-no-contempla-una-accion-militar-en-cuba/486715.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel: «A este país no lo gobernará, dominará, ni tutelará jamás ninguna potencia extranjera»",
+    "url": "http://www.cubadebate.cu/especiales/2026/12/13/diaz-canel-a-este-pais-no-lo-gobernara-dominara-ni-tutelara-jamas-ninguna-potencia-extranjera/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Ninguna fuerza del mundo podrá ser capaz de vencernos",
+    "url": "https://www.granma.cu/cuba/2026-12-12/ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos-12-12-2026-17-12-18"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Marrero invoca a Raúl Castro ante el Pleno del PCC y admite 'resistencia' a las 'transformaciones'",
+    "url": "https://diariodecuba.com/economia/1797243771_70245.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Policía arresta en Florida al piloto que sobrevoló La Habana",
+    "url": "https://diariodecuba.com/cuba/1797231191_70244.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Arrestan en Florida al piloto canadiense que sobrevoló Cuba en avioneta",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e208512-s27061-nid348071-arrestan-florida-al-piloto-canadiense-sobrevolo-cuba"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Cuba reduce su red exterior por dificultades financieras",
+    "url": "https://www.14ymedio.com/cuba/cuba-reduce-red-exterior-dificultades_1_1134466.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a la Unión Eléctrica (oficial)",
+    "title": "Un bloque de la termoeléctrica de Cienfuegos sale del sistema al menos una semana",
+    "url": "https://diariodecuba.com/cuba/1797201647_70242.html"
+   },
+   {
+    "outlet": "14ymedio (independiente), citando a Juventud Rebelde e Invasor (oficiales)",
+    "title": "Un choque entre un ómnibus y un camión con remolque deja 19 heridos en Ciego de Ávila",
+    "url": "https://www.14ymedio.com/cuba/choque-omnibus-camion-19-heridos-ciego-de-avila_1_1134474.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Capturan a los dos sospechosos del asesinato de un cubanoamericano en Holguín",
+    "url": "https://www.14ymedio.com/cuba/capturan-las-tunas-sospechosos-asesinato-cubanoamericano-holguin_1_1134426.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Amigo de cubanoamericano asesinado en Holguín: \"Lo mataron por cuatro tarecos\"",
+    "url": "https://www.cibercuba.com/noticias/2026-12-11-u1-e192519-s27061-nid347936-amigo-cubanoamericano-asesinado-holguin-mataron"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "250 pesos por un huevo en Holguín: «Esto es para gritar y bien alto»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209395-s27061-nid348051-250-pesos-huevo-holguin-gritar-bien-alto"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Industriales golpea primero en el playoffs final del béisbol cubano",
+    "url": "https://www.prensa-latina.cu/2026/12/13/industriales-golpea-primero-en-el-playoffs-final-del-beisbol-cubano/"
+   },
+   {
+    "outlet": "Baseball de Cuba (independiente)",
+    "title": "Armenteros silencia el Mella e Industriales golpea primero en la gran final ante Las Tunas",
+    "url": "https://www.baseballdecuba.com/final-de-cuba-armenteros-silencia-el-mella-e-industriales-golpea-primero-en-la-gran-final-ante-las-tunas/"
+   },
+   {
+    "outlet": "ACN (oficial)",
+    "title": "China Taipéi destrona a Cuba en la final mundial de Béisbol5",
+    "url": "https://www.acn.cu/deportes/china-taipei-destrona-a-cuba-en-la-final-mundial-de-beisbol5"
+   },
+   {
+    "outlet": "CNA Enfoque en Taiwán (internacional)",
+    "title": "Taiwán derrota a Cuba y conquista su primer título de la Copa Mundial de Baseball5",
+    "url": "https://espanol.focustaiwan.tw/sports/20261214es0007"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Erislandy Lara noquea a Tim Tszyu y retiene su cinturón mediano de la AMB",
+    "url": "https://www.radiotelevisionmarti.com/a/erislandy-lara-noquea-a-tim-tszyu-y-retiene-su-cintur%C3%B3n-mediano-de-la-amb/486716.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Robeisy Ramírez vuelve tras dos años y noquea en el segundo asalto",
+    "url": "https://diariodecuba.com/deportes/1797174449_70235.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Folha de S.Paulo",
+    "title": "Silvio Rodríguez tilda de 'contrarrevolucionaria' a la Ofensiva Revolucionaria",
+    "url": "https://diariodecuba.com/cuba/1797187581_70240.html"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:49",
+    "name": "Titulares: las armas, los drones y el G20 en Miami"
+   },
+   {
+    "t": "06:21",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:09",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:06",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:39",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-14",
+  "file": "ventanita-2026-12-14.mp3",
+  "length": 16032044,
+  "duration": "00:13:22",
+  "guid": "ventanita-2026-12-14",
+  "pubDate": "Mon, 14 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-13",
   "kind": "diario",
   "title": "Domingo 13 de diciembre: el «todavía no» de Trump, el combustible que ya no reparte el Estado y la final que empieza hoy",
@@ -3366,10 +3532,11 @@
   ],
   "key": "2026-11-29",
   "file": "ventanita-2026-11-29.mp3",
-  "length": 15693164,
+  "length": 4708196,
   "duration": "00:13:05",
   "guid": "ventanita-2026-11-29",
-  "pubDate": "Sun, 29 Nov 2026 08:45:00 -0700"
+  "pubDate": "Sun, 29 Nov 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-29",
@@ -3535,10 +3702,11 @@
   ],
   "key": "semanal-2026-11-29",
   "file": "ventanita-semanal-2026-11-29.mp3",
-  "length": 18525644,
+  "length": 5557940,
   "duration": "00:15:26",
   "guid": "ventanita-semanal-2026-11-29",
-  "pubDate": "Sun, 29 Nov 2026 08:00:00 -0700"
+  "pubDate": "Sun, 29 Nov 2026 08:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-28",
