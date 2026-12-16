@@ -1,5 +1,166 @@
 [
  {
+  "date": "2026-12-16",
+  "kind": "diario",
+  "title": "Miércoles 16 de diciembre: indulto de Navidad, el mensaje borrado de la embajada y la final llega al Latinoamericano",
+  "summary": "Titulares: el gobierno anuncia un indulto presidencial a 709 presos por Navidad, comunicado al papa León XIV (línea oficial: cancillería y Granma); Cubalex documenta al menos nueve presos políticos excarcelados, siete del 11J, y 13 presos comunes en El Típico, Las Tunas (Diario de Cuba, Martí Noticias, 14ymedio); la embajada cubana en Washington publica y borra en X un mensaje que alude a propuestas con terceros países (Martí Noticias, CiberCuba); NBC, ABC y CBS reportan ejercicios militares previstos en Guantánamo, sin operación ordenada; Trump y Rubio hablan de Cuba al cerrar el G20; la ONEI registra la mayor subida mensual de precios del año, con el cerdo a la cabeza, y 14ymedio, citando al New York Times, reporta la pérdida de cerca del 80% de las gallinas ponedoras; actualización del incendio de La Habana Vieja; en Las Tunas, asesinan a un campesino en Majibacoa; en Holguín, la parajudoca Sheyla Hernández y el ajedrecista Héctor Luis Fuentes entre los mejores deportistas con discapacidad del año. Después, el chisme de la cocina (tercer juego de la final Industriales–Las Tunas en el Latinoamericano, Davisleydi Velazco fuera de la lista del INDER, El Chacal y Baby Lores, un lechón para un círculo infantil de Holguín), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Al menos nueve presos políticos excarcelados (siete del 11J) y 13 presos comunes en El Típico, Las Tunas: según Cubalex, citada por Diario de Cuba; no hay lista oficial de beneficiarios.",
+   "Dirigentes cubanos que preguntaron por una salida segura a un tercer país: según un funcionario estadounidense anónimo citado por USA Today (vía Diario de Cuba); sin nombres ni confirmación oficial.",
+   "Horario de publicación y borrado del mensaje de la embajada cubana en X: según Martí Noticias.",
+   "El inmueble del incendio de La Habana Vieja era un negocio privado de venta de combustible con unos 4.500 litros: según un bombero anónimo citado por Martí Noticias; sin confirmación oficial.",
+   "Menos de 300.000 gallinas ponedoras en Cuba: cifra atribuida a un funcionario del Grupo Empresarial Ganadero en un reportaje del New York Times, según 14ymedio.",
+   "Precio de la libra de cerdo a 2.000 pesos en una feria de Holguín: según Diario de Cuba."
+  ],
+  "sources": [
+   {
+    "outlet": "Cancillería de Cuba (oficial)",
+    "title": "Anuncia Gobierno cubano decisión de indultar a más de 700 sancionados",
+    "url": "https://cubaminrex.cu/es/anuncia-gobierno-cubano-decision-de-indultar-mas-de-700-sancionados"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen indulta a 709 presos cubanos: salen manifestantes del 11J",
+    "url": "https://diariodecuba.com/derechos-humanos/1797400575_70282.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Varios presos políticos liberados tras indulto anunciado por La Habana a cientos personas",
+    "url": "https://www.radiotelevisionmarti.com/a/varios-presos-pol%C3%ADticos-liberados-tras-indulto-anunciado-por-la-habana-a-cientos-personas/486903.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El régimen cubano anuncia la excarcelación de 709 presos",
+    "url": "https://www.14ymedio.com/cuba/regimen-cubano-anuncia-excarcelacion-709_1_1134551.html"
+   },
+   {
+    "outlet": "Cooperativa.cl, con EFE (internacional)",
+    "title": "Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+    "url": "https://www.cooperativa.cl/noticias/mundo/cuba/gobierno-de-cuba-anuncia-el-indulto-de-709-presos-con-motivo-de-la-navidad/2026-12-15/224431.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Sólo dos horas... La Habana borra post que confirmaba negociación sobre posible exilio para la cúpula",
+    "url": "https://www.radiotelevisionmarti.com/a/s%C3%B3lo-dos-horas-la-habana-borra-post-que-confirmaba-negociaci%C3%B3n-sobre-posible-exilio-para-la-c%C3%BApula/486846.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Régimen cubano admite propuestas de exilio para sus dirigentes a través de su embajada en Washington",
+    "url": "https://www.cibercuba.com/noticias/2026-12-15-u1-e207888-s27061-nid348233-regimen-cubano-admite-propuestas-exilio-sus"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a USA Today, Los Angeles Times y NBC News",
+    "title": "Funcionarios cubanos buscan una salida a un tercer país mientras EEUU intensifica la planificación militar",
+    "url": "https://diariodecuba.com/cuba/1797419554_70284.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a NBC, ABC y CBS",
+    "title": "NBC revela que fuerzas especiales de EE.UU. participarían en ejercicios militares en Guantánamo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-16-u1-e207888-s27061-nid348319-nbc-revela-fuerzas-especiales-eeuu-participarian"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trump asegura que \"algo muy positivo va a pasar en Cuba\"",
+    "url": "https://www.radiotelevisionmarti.com/a/486856.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), con datos de la ONEI (oficial)",
+    "title": "Habrá muy poco cerdo en las cenas cubanas de diciembre, confirma la ONEI",
+    "url": "https://diariodecuba.com/economia/1797377233_70280.html"
+   },
+   {
+    "outlet": "14ymedio (independiente), citando a The New York Times",
+    "title": "Cuba ha perdido desde principios de año el 80% de sus gallinas",
+    "url": "https://www.14ymedio.com/economia/cuba-perdido-80-porciento-gallinas_1_1134531.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Ascienden a 24 los heridos por la explosión de combustible en La Habana Vieja",
+    "url": "https://diariodecuba.com/cuba/1797420921_70285.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "\"Asesinado en su propia finca\", homicidio en Majibacoa suma otro capítulo a ola de crímenes en campos de Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/asesinado-en-su-propia-finca-homicidio-en-majibacoa-suma-otro-cap%C3%ADtulo-a-ola-de-cr%C3%ADmenes-en-campos-de-cuba/486719.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Sheyla Hernández y Héctor Luis Fuentes, entre los mejores de Cuba",
+    "url": "https://www.ahora.cu/es/deportes/27887-sheyla-hernandez-y-hector-luis-fuentes-entre-los-mejores-de-cuba"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Béisbol cubano: Industriales busca otro paso hacia la corona",
+    "url": "https://www.prensa-latina.cu/2026/12/16/beisbol-cubano-industriales-busca-otro-paso-hacia-la-corona/"
+   },
+   {
+    "outlet": "Cuba Noticias 360 (independiente)",
+    "title": "Industriales amenaza con liquidar la final en La Habana y pone contra las cuerdas a Las Tunas",
+    "url": "https://www.cubanoticias360.com/industriales-amenaza-con-liquidar-la-final-en-la-habana-y-pone-contra-las-cuerdas-a-las-tunas/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Davisleydi Velazco, tercera del mundo en triple salto y fuera de la lista de atletas del año del INDER",
+    "url": "https://diariodecuba.com/deportes/1797355964_70274.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«La gratitud no tiene final»: El Chacal emociona con sus palabras a Baby Lores y anuncia una sorpresa para 2027",
+    "url": "https://www.cibercuba.com/noticias/2026-12-16-u65722-e65722-s27065-nid348308-gratitud-tiene-final-chacal-emociona-sus-palabras"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El gesto de una familia que sorprendió a los trabajadores de un círculo infantil en Holguín",
+    "url": "https://www.cibercuba.com/noticias/2026-12-15-u1-e74-s27061-nid348223-gesto-familia-sorprendio-trabajadores-circulo-infantil"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:49",
+    "name": "Titulares: el indulto de Navidad"
+   },
+   {
+    "t": "06:59",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:30",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:24",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:54",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-16",
+  "file": "ventanita-2026-12-16.mp3",
+  "length": 16340684,
+  "duration": "00:13:37",
+  "guid": "ventanita-2026-12-16",
+  "pubDate": "Wed, 16 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-15",
   "kind": "diario",
   "title": "Martes 15 de diciembre: Colombia rompe con Cuba, explosión en La Habana Vieja y los Leones ponen el 2-0",
@@ -3405,10 +3566,11 @@
   ],
   "key": "2026-12-01",
   "file": "ventanita-2026-12-01.mp3",
-  "length": 15966764,
+  "length": 4790276,
   "duration": "00:13:18",
   "guid": "ventanita-2026-12-01",
-  "pubDate": "Tue, 01 Dec 2026 08:45:00 -0700"
+  "pubDate": "Tue, 01 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-30",
@@ -3576,7 +3738,8 @@
   "duration": "00:13:06",
   "guid": "ventanita-2026-11-30",
   "pubDate": "Mon, 30 Nov 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-11-30.mp3"
  },
  {
   "date": "2026-11-29",
