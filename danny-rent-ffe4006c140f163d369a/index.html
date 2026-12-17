@@ -977,4 +977,4 @@ document.addEventListener('click',e=>{if(e.target.id==='done'){closeSheet();refr
 $('#traygo').onclick=compare;$('#trayclr').onclick=()=>{cmp=[];document.querySelectorAll('[data-cmp]').forEach(b=>{b.classList.remove('on');b.textContent='+ Compare'});renderTray()};
 const hash=new URLSearchParams(location.hash.slice(1));if(hash.get('view')==='list')S.view='list';
 renderChips();setView(S.view);window.addEventListener('load',()=>setTimeout(()=>{if(S.view==='map'){map.invalidateSize();renderMap(true)}},300));window.addEventListener('resize',()=>{if(S.view==='map')map.invalidateSize()});
-</script></body></html>
+</script><script src="../assets/track.js" defer data-app="danny-rent"></script></body></html>

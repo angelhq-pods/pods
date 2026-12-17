@@ -30,6 +30,17 @@ function parseDur(s) {
   if (/^\d+$/.test(s)) return +s;
   return s.split(':').map(Number).reduce((a, b) => a * 60 + b, 0);
 }
+// 2026-12-17 usage analytics: RSS enclosure URLs go through the analytics-media redirector so podcast
+// apps are counted. The web player keeps playing the direct GitHub Pages MP3 (web plays are counted by
+// assets/track.js), so map redirector URLs back to the direct file. Archived episodes live on pods-archive-1.
+const REDIRECTOR = 'https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/';
+function directAudioUrl(u) {
+  if (!u || !u.startsWith(REDIRECTOR)) return u;
+  const m = u.slice(REDIRECTOR.length).match(/^([A-Za-z0-9-]+)\/(?:episodes\/)?([A-Za-z0-9._-]+\.mp3)$/);
+  if (!m) return u;
+  return `../${m[1]}/episodes/${m[2]}`; // direct file on this site; archived episodes fall back on error (see below)
+}
+
 function parseFeed(xml, show) {
   const doc = new DOMParser().parseFromString(xml, 'application/xml');
   if (doc.querySelector('parsererror')) throw new Error('Feed could not be read');
@@ -43,7 +54,7 @@ function parseFeed(xml, show) {
       id: guid, show: show.key,
       title: it.querySelector('title')?.textContent.trim() || 'Episode',
       desc: (it.getElementsByTagNameNS(IT, 'summary')[0]?.textContent || it.querySelector('description')?.textContent || '').trim(),
-      url: enc?.getAttribute('url'),
+      url: directAudioUrl(enc?.getAttribute('url')),
       length: +(enc?.getAttribute('length') || 0),
       pub: Date.parse(it.querySelector('pubDate')?.textContent || '') || 0,
       dur: parseDur(it.getElementsByTagNameNS(IT, 'duration')[0]?.textContent),
@@ -204,6 +215,7 @@ function load(e, autoplay) {
   document.documentElement.style.setProperty('--accent', s.accent);
   const start = st.done[e.id] ? 0 : (st.pos[e.id] || 0);
   pendingSeek = start > 0 ? start : null;
+  delete audio.dataset.archiveTried;
   audio.src = e.url;
   audio.playbackRate = st.speed || 1;
   audio.defaultPlaybackRate = st.speed || 1;
@@ -266,7 +278,19 @@ audio.addEventListener('play', () => { paintPlayer(); render(); if ('mediaSessio
 audio.addEventListener('pause', () => { savePos(true); paintPlayer(); render(); if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused'; });
 audio.addEventListener('ended', () => { if (current) { st.done[current.id] = 1; delete st.pos[current.id]; save(); toast('Finished · marked as played'); } paintPlayer(); render(); });
 audio.addEventListener('ratechange', posState);
-audio.addEventListener('error', () => { if (current) toast("Couldn't load audio. Check your connection."); });
+audio.addEventListener('error', () => {
+  // Older episodes were moved to the pods-archive-1 Pages site: if the direct file is gone, play it from there.
+  const m = (audio.getAttribute('src') || '').match(/^\.\.\/([A-Za-z0-9-]+)\/episodes\/([A-Za-z0-9._-]+\.mp3)$/);
+  if (m && current && !audio.dataset.archiveTried) {
+    audio.dataset.archiveTried = '1';
+    const t = audio.currentTime || pendingSeek || 0, wasPlaying = !audio.paused || pendingSeek !== null;
+    audio.src = `https://angelhq-pods.github.io/pods-archive-1/${m[1]}/episodes/${m[2]}`;
+    if (t > 0) { try { audio.currentTime = t; } catch {} }
+    if (wasPlaying) resume();
+    return;
+  }
+  if (current) toast("Couldn't load audio. Check your connection.");
+});
 function skip(sec) {
   if (!current) return;
   const d = audio.duration || durOf(current);

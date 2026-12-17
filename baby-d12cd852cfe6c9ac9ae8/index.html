@@ -59,4 +59,4 @@ function tab(t){document.querySelectorAll('#tabs button').forEach(b=>b.classList
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>tab(b.dataset.t));if(localStorage['ls-tab']=='log')tab('log');
 $('#ls-theme-listen').innerHTML=LSTheme.html();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
-</script><script src="log-config.js"></script><script src="supabase.js" defer></script><script src="log.js" defer></script></body></html>
+</script><script src="log-config.js"></script><script src="supabase.js" defer></script><script src="log.js" defer></script><script src="../assets/track.js" defer data-app="little-steps"></script></body></html>

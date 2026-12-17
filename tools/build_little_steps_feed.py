@@ -21,6 +21,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parents[1]
 BABY = ROOT / "baby-d12cd852cfe6c9ac9ae8"
 BASE = "https://angelhq-pods.github.io/pods"
+REDIRECTOR = "https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/"
 TZ = datetime.timezone(datetime.timedelta(hours=-7))
 
 
@@ -51,6 +52,9 @@ def main() -> None:
         if not fp.is_file():
             sys.exit(f"missing audio {fp}")
         url = site + e["audio"]
+        # 2026-12-17 usage analytics: the RSS enclosure goes through the analytics-media redirector
+        # (logs the play, then 302s to the same MP3). The web app plays e["audio"] directly.
+        enc_url = REDIRECTOR + "baby-d12cd852cfe6c9ac9ae8/" + e["audio"]
         pub = base_pub + datetime.timedelta(days=int(e.get("order") or 0))
         eid = escape(e["id"])
         etitle = escape(e["title"])
@@ -58,7 +62,7 @@ def main() -> None:
         items.append(f"""    <item>
       <title>{etitle}</title>
       <description>{sub}</description>
-      <enclosure url="{escape(url)}" length="{fp.stat().st_size}" type="audio/mpeg"/>
+      <enclosure url="{escape(enc_url)}" length="{fp.stat().st_size}" type="audio/mpeg"/>
       <guid isPermaLink="false">{eid}</guid>
       <pubDate>{email.utils.format_datetime(pub)}</pubDate>
       <link>{escape(url)}</link>

@@ -947,4 +947,4 @@ $('#traygo').onclick=compare;$('#trayclr').onclick=()=>{cmp=[];document.querySel
 // compare sheet images are lazily set by lazy(); sheet close re-fits on filter change
 const hash=new URLSearchParams(location.hash.slice(1));if(hash.get('view')==='list')S.view='list';
 renderChips();setView(S.view);window.addEventListener('load',()=>setTimeout(()=>{if(S.view==='map'){map.invalidateSize();renderMap(true)}},300));window.addEventListener('resize',()=>{if(S.view==='map')map.invalidateSize()});
-</script></body></html>
+</script><script src="../assets/track.js" defer data-app="homemap"></script></body></html>

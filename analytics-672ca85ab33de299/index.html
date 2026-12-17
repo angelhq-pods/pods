@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<title>Usage Analytics</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2f;--panel2:#17213b;--line:#22304f;--text:#e8edf7;--muted:#8d9ab8;--accent:#5b8cff;--accent2:#22c7a9;--warn:#f5b942;--cold:#ff6b6b;--ok:#3ddc97;--rss:#a78bfa}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:20px 18px 60px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+h1{font-size:22px;margin:0;letter-spacing:-.01em}h1 small{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:linear-gradient(180deg,var(--panel),#0f1730);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .l{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.kpi .v{font-size:28px;font-weight:700;margin-top:4px;letter-spacing:-.02em}
+.kpi .s{color:var(--muted);font-size:12px;margin-top:2px}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-bottom:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.card h2{font-size:14px;margin:0 0 10px;color:#cfd8ee;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.card h2 span{color:var(--muted);font-weight:500;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em;position:sticky;top:0;background:var(--panel)}
+td.n,th.n{text-align:left}
+tr:hover td{background:#15203a}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.02em}
+.pill.active{background:rgba(61,220,151,.15);color:var(--ok)}.pill.cooling{background:rgba(245,185,66,.15);color:var(--warn)}
+.pill.cold,.pill.never{background:rgba(255,107,107,.15);color:var(--cold)}
+.bar-row{display:grid;grid-template-columns:minmax(90px,40%) 1fr 38px;gap:8px;align-items:center;margin:6px 0;font-size:12.5px}
+.bar-row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d5dcf0}
+.bar{height:9px;background:#1c2845;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7aa2ff);border-radius:6px}
+.bar.alt i{background:linear-gradient(90deg,var(--accent2),#5ee0c8)}
+.legend{display:flex;gap:14px;color:var(--muted);font-size:12px;margin-top:6px}.legend b{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+svg.chart{width:100%;height:220px;display:block}
+.alerts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.alert{border:1px solid rgba(255,107,107,.35);background:rgba(255,107,107,.08);color:#ffd1d1;border-radius:10px;padding:8px 12px;font-size:13px}
+.alert.cool{border-color:rgba(245,185,66,.35);background:rgba(245,185,66,.08);color:#ffe6b0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+.muted{color:var(--muted)}.small{font-size:12px}
+#gate{max-width:420px;margin:12vh auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+#gate input{width:100%;background:#0d1428;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px 12px;font:inherit;margin:12px 0}
+.err{color:var(--cold);font-size:13px;min-height:18px}
+.scroll{overflow-x:auto}
+footer{color:var(--muted);font-size:12px;margin-top:18px}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.grid,.three{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="gate" hidden>
+  <h1>Usage Analytics</h1>
+  <p class="muted small">Private dashboard. Enter the access key, or open your saved link that includes it.</p>
+  <input id="keyin" type="password" placeholder="Access key" autocomplete="off">
+  <button class="primary" id="unlock">Unlock</button>
+  <div class="err" id="gateerr"></div>
+</div>
+
+<div class="wrap" id="dash" hidden>
+  <header class="top">
+    <h1>Usage Analytics <small id="sub">Podcasts &amp; web apps · times in MST (Phoenix)</small></h1>
+    <div class="controls">
+      <select id="days"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last 12 months</option></select>
+      <button id="refresh">Refresh</button>
+      <button id="forget" title="Remove the saved key from this browser">Forget key</button>
+    </div>
+  </header>
+  <div class="alerts" id="alerts"></div>
+  <section class="kpis" id="kpis"></section>
+  <section class="card" style="margin-bottom:14px">
+    <h2>Shows &amp; apps <span id="period"></span></h2>
+    <div class="scroll"><table id="apps"></table></div>
+  </section>
+  <section class="grid">
+    <div class="card"><h2>Daily activity <span>by MST day</span></h2><svg class="chart" id="chart" viewBox="0 0 800 220" preserveAspectRatio="none"></svg>
+      <div class="legend"><span><b style="background:#5b8cff"></b>Visits</span><span><b style="background:#22c7a9"></b>Web plays</span><span><b style="background:#a78bfa"></b>Podcast-app plays</span></div></div>
+    <div class="card"><h2>Top locations <span>approx., from IP</span></h2><div id="locs"></div></div>
+  </section>
+  <section class="three">
+    <div class="card"><h2>Devices</h2><div id="devices"></div></div>
+    <div class="card"><h2>Operating systems</h2><div id="os"></div></div>
+    <div class="card"><h2>Podcast apps (RSS)</h2><div id="podapps"></div></div>
+  </section>
+  <section class="card">
+    <h2>Recent events <span>newest first</span></h2>
+    <div class="scroll"><table id="recent"></table></div>
+  </section>
+  <footer id="foot"></footer>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var ENDPOINT = 'https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-stats';
+  var LS = 'ahq-analytics-key';
+  var $ = function(s){ return document.querySelector(s); };
+  var esc = function(t){ return String(t == null ? '' : t).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+
+  function getKey(){
+    var h = location.hash || '';
+    var m = h.match(/[#&]k=([^&]+)/);
+    if (m) {
+      var k = decodeURIComponent(m[1]);
+      try { localStorage.setItem(LS, k); } catch(e){}
+      history.replaceState(null, '', location.pathname + location.search);
+      return k;
+    }
+    try { return localStorage.getItem(LS) || ''; } catch(e){ return ''; }
+  }
+  var key = getKey();
+
+  function fmtMST(iso){
+    if (!iso) return '—';
+    return new Date(iso).toLocaleString('en-US', { timeZone: 'America/Phoenix', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' MST';
+  }
+  function daysAgo(d){ if (d == null) return 'never'; if (d < 1) return d < 0.05 ? 'just now' : Math.round(d * 24) + 'h ago'; return d.toFixed(d < 10 ? 1 : 0) + 'd ago'; }
+
+  function showGate(msg){ $('#dash').hidden = true; $('#gate').hidden = false; $('#gateerr').textContent = msg || ''; }
+  function showDash(){ $('#gate').hidden = true; $('#dash').hidden = false; }
+
+  async function load(){
+    if (!key) { showGate(''); return; }
+    var days = $('#days').value;
+    $('#refresh').textContent = 'Loading…';
+    try {
+      var r = await fetch(ENDPOINT + '?days=' + encodeURIComponent(days), { headers: { 'x-analytics-key': key }, cache: 'no-store', credentials: 'omit' });
+      if (r.status === 401 || r.status === 403) { try { localStorage.removeItem(LS); } catch(e){} key = ''; showGate('That key was not accepted.'); return; }
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      render(await r.json());
+      showDash();
+    } catch (e) { if ($('#dash').hidden) showGate('Could not load data: ' + e.message); else $('#foot').textContent = 'Refresh failed: ' + e.message; }
+    finally { $('#refresh').textContent = 'Refresh'; }
+  }
+
+  function bars(el, list, alt){
+    if (!list || !list.length) { el.innerHTML = '<div class="muted small">No data yet.</div>'; return; }
+    var max = Math.max.apply(null, list.map(function(x){ return x.count; }));
+    el.innerHTML = list.map(function(x){ return '<div class="bar-row"><span class="nm" title="' + esc(x.name) + '">' + esc(x.name) + '</span><span class="bar' + (alt ? ' alt' : '') + '"><i style="width:' + (100 * x.count / max).toFixed(1) + '%"></i></span><span>' + x.count + '</span></div>'; }).join('');
+  }
+
+  function chart(series){
+    var svg = $('#chart'), W = 800, H = 220, padL = 34, padB = 26, padT = 10;
+    if (!series.length) { svg.innerHTML = ''; return; }
+    var max = 1; series.forEach(function(s){ max = Math.max(max, s.visits, s.web_plays, s.rss_plays); });
+    var n = series.length, gw = (W - padL - 8) / n, bw = Math.max(1.5, Math.min(14, gw / 4));
+    var y = function(v){ return padT + (H - padT - padB) * (1 - v / max); };
+    var out = '';
+    for (var g = 0; g <= 2; g++) { var v = Math.round(max * g / 2), yy = y(v); out += '<line x1="' + padL + '" x2="' + W + '" y1="' + yy + '" y2="' + yy + '" stroke="#22304f"/><text x="' + (padL - 6) + '" y="' + (yy + 4) + '" fill="#8d9ab8" font-size="11" text-anchor="end">' + v + '</text>'; }
+    var colors = ['#5b8cff', '#22c7a9', '#a78bfa'], keys = ['visits', 'web_plays', 'rss_plays'];
+    series.forEach(function(s, i){
+      var cx = padL + gw * i + gw / 2;
+      keys.forEach(function(k, j){ var v = s[k]; var x = cx + (j - 1.5) * bw + bw * 0.25; out += '<rect x="' + x.toFixed(1) + '" y="' + y(v).toFixed(1) + '" width="' + (bw * 0.85).toFixed(1) + '" height="' + (y(0) - y(v)).toFixed(1) + '" fill="' + colors[j] + '" rx="1.5"><title>' + s.day + ' · ' + k.replace('_', ' ') + ': ' + v + '</title></rect>'; });
+      var step = Math.ceil(n / 8);
+      if (i % step === 0 || i === n - 1) out += '<text x="' + cx + '" y="' + (H - 8) + '" fill="#8d9ab8" font-size="11" text-anchor="middle">' + s.day.slice(5) + '</text>';
+    });
+    svg.innerHTML = out;
+  }
+
+  function render(d){
+    var t = d.totals;
+    $('#sub').textContent = 'Podcasts & web apps · updated ' + fmtMST(d.generated_at) + ' · times in MST (Phoenix)';
+    $('#period').textContent = 'last ' + d.days + ' days';
+    var cold = d.apps.filter(function(a){ return a.status === 'cold' || a.status === 'never'; });
+    var cooling = d.apps.filter(function(a){ return a.status === 'cooling'; });
+    $('#alerts').innerHTML = cold.map(function(a){ return '<div class="alert">❄ <b>' + esc(a.name) + '</b> ' + (a.status === 'never' ? 'has no recorded activity yet' : 'is going cold — last activity ' + daysAgo(a.days_since_activity)) + '</div>'; }).join('')
+      + cooling.map(function(a){ return '<div class="alert cool">◔ <b>' + esc(a.name) + '</b> is cooling — last activity ' + daysAgo(a.days_since_activity) + '</div>'; }).join('');
+    var plays = t.web_plays + t.rss_plays;
+    $('#kpis').innerHTML = [
+      ['Visits', t.visits, t.unique_visitors + ' unique visitors (approx.)'],
+      ['Plays', plays, t.web_plays + ' web · ' + t.rss_plays + ' podcast apps'],
+      ['Web plays', t.web_plays, 'players on the site'],
+      ['Podcast-app plays', t.rss_plays, 'Apple Podcasts, Overcast, etc.'],
+      ['Going cold', cold.length, cooling.length + ' cooling · of ' + d.apps.length + ' tracked']
+    ].map(function(k){ return '<div class="kpi"><div class="l">' + k[0] + '</div><div class="v">' + k[1] + '</div><div class="s">' + esc(k[2]) + '</div></div>'; }).join('');
+
+    var head = '<tr><th class="n">Show / app</th><th>Status</th><th>Visits</th><th>Uniques</th><th>Home-Screen visits</th><th>Web plays</th><th>App plays</th><th>25%</th><th>50%</th><th>90%</th><th>Completion</th><th>Last listen</th><th>Last visit</th><th>Since activity</th></tr>';
+    $('#apps').innerHTML = '<thead>' + head + '</thead><tbody>' + d.apps.map(function(a){
+      return '<tr><td class="n"><b>' + esc(a.name) + '</b></td><td><span class="pill ' + a.status + '">' + a.status + '</span></td><td>' + a.visits + '</td><td>' + a.unique_visitors + '</td><td>' + a.standalone_visits + '</td><td>' + a.web_plays + '</td><td>' + (a.kind === 'podcast' ? a.rss_plays : '—') + '</td><td>' + a.m25 + '</td><td>' + a.m50 + '</td><td>' + a.m90 + '</td><td>' + (a.completion_rate == null ? '—' : a.completion_rate + '%') + '</td><td>' + esc(fmtMST(a.last_listen)) + '</td><td>' + esc(fmtMST(a.last_visit)) + '</td><td>' + daysAgo(a.days_since_activity) + '</td></tr>';
+    }).join('') + '</tbody>';
+
+    chart(d.series);
+    bars($('#locs'), d.locations, true);
+    bars($('#devices'), d.devices);
+    bars($('#os'), d.os, true);
+    var pa = []; d.apps.forEach(function(a){ (a.podcast_apps || []).forEach(function(x){ var f = pa.find(function(y){ return y.name === x.name; }); if (f) f.count += x.count; else pa.push({ name: x.name, count: x.count }); }); });
+    pa.sort(function(a, b){ return b.count - a.count; });
+    bars($('#podapps'), pa);
+
+    var names = {}; d.apps.forEach(function(a){ names[a.id] = a.name; });
+    $('#recent').innerHTML = '<thead><tr><th class="n">Time (MST)</th><th class="n">App</th><th class="n">Event</th><th class="n">Episode</th><th class="n">Device</th><th class="n">Client</th><th class="n">Location</th></tr></thead><tbody>' + (d.recent.length ? d.recent.map(function(r){
+      var who = names[r.app_id] || r.app_id; if (r.app_id === 'briefs' && r.show_id && names[r.show_id]) who += ' · ' + names[r.show_id];
+      return '<tr><td class="n">' + esc(fmtMST(r.ts)) + '</td><td class="n">' + esc(who) + '</td><td class="n">' + esc(r.event_type.replace('_', ' ')) + (r.source === 'rss' ? ' (podcast app)' : '') + '</td><td class="n">' + esc(r.episode || '') + '</td><td class="n">' + esc([r.device, r.os].filter(Boolean).join(' · ')) + (r.standalone ? ' · Home Screen' : '') + '</td><td class="n">' + esc(r.client || '') + '</td><td class="n">' + esc(r.location || '') + '</td></tr>';
+    }).join('') : '<tr><td class="n muted" colspan="7">No events in this period yet.</td></tr>') + '</tbody>';
+    $('#foot').textContent = 'Locations are approximate (city level, from IP; no GPS). Unique visitors are approximate (salted anonymous hash). Podcast-app plays are deduplicated per listener and episode within 30 minutes. Bots and test events are excluded.' + (d.excluded && d.excluded.test_rows_in_window ? '' : '');
+  }
+
+  $('#unlock').onclick = function(){ key = $('#keyin').value.trim(); if (key) { try { localStorage.setItem(LS, key); } catch(e){} load(); } };
+  $('#keyin').addEventListener('keydown', function(e){ if (e.key === 'Enter') $('#unlock').click(); });
+  $('#refresh').onclick = load;
+  $('#days').onchange = load;
+  $('#forget').onclick = function(){ try { localStorage.removeItem(LS); } catch(e){} key = ''; showGate('Key removed from this browser.'); };
+  load();
+  setInterval(function(){ if (key && !document.hidden) load(); }, 5 * 60 * 1000);
+})();
+</script>
+</body>
+</html>
