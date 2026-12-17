@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:35:04 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:49:46 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>7-Day X Recap — Dec 17, 2026</title>
+      <description>A special eight-day catch-up told as one story: a rate hike that was called correctly, a rally that wasn't, and a week when the anger turned on its own side. Plus a twelve-day retirement-account lockout, a famous investor's will, and a running thread on aging and health. Ends with which tracked predictions were graded, the new calls, and what to watch next. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A special eight-day catch-up told as one story: a rate hike that was called correctly, a rally that wasn't, and a week when the anger turned on its own side. Plus a twelve-day retirement-account lockout, a famous investor's will, and a running thread on aging and health. Ends with which tracked predictions were graded, the new calls, and what to watch next. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-17.mp3" length="13190924" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-weekly-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:30:00 -0700</pubDate>
+      <itunes:duration>00:11:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 9, 2026</title>
       <description>New York's mayor rallies for an $8 billion tax-the-rich plan, and the debate turns to who really pays and whether wealth leaves the city. A Cloudflare outage rumor spreads a day after its CEO questioned Bitcoin's security, while Apple suffers a real outage. Also: a $730 million health-insurance fraud case, faith and parenting reflections, a graded metals-and-Bitcoin bottom call, and the Fed decision due today. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -107,7 +118,7 @@
       <title>X Briefing — Dec 2, 2026</title>
       <description>A Giving Tuesday episode about legacy: one man asks his followers how they'll remember him, and by evening the question has a much bigger frame when one of the most famous investors in history dies at 96. Also: a fight over foster-care savings accounts and which governors have signed up, a heated argument over attacks on churches in the West Bank, a one-day prediction that came true within minutes, and a debate over betting on death. One new forecast is logged and resolved. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A Giving Tuesday episode about legacy: one man asks his followers how they'll remember him, and by evening the question has a much bigger frame when one of the most famous investors in history dies at 96. Also: a fight over foster-care savings accounts and which governors have signed up, a heated argument over attacks on churches in the West Bank, a one-day prediction that came true within minutes, and a debate over betting on death. One new forecast is logged and resolved. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-02.mp3" length="7314764" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-02.mp3" length="2194604" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:06</itunes:duration>
@@ -118,7 +129,7 @@
       <title>X Briefing — Dec 1, 2026</title>
       <description>A Cyber Monday episode about two clocks: a crypto crowd that treats the four-year cycle as destiny and dates the next top and bottom, and a political crowd counting down to 2028 with dread. Also: a long receipts thread against a ride-hailing founder's "we never lobbied" claim, a theoretical AI cryptography paper that spooked markets, a chipmaker's board shake-up, and rules for middle age. Six new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A Cyber Monday episode about two clocks: a crypto crowd that treats the four-year cycle as destiny and dates the next top and bottom, and a political crowd counting down to 2028 with dread. Also: a long receipts thread against a ride-hailing founder's "we never lobbied" claim, a theoretical AI cryptography paper that spooked markets, a chipmaker's board shake-up, and rules for middle age. Six new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-01.mp3" length="8491724" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-01.mp3" length="2547764" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:07:05</itunes:duration>
@@ -129,7 +140,7 @@
       <title>X Briefing — Nov 30, 2026</title>
       <description>A first-Sunday-of-Advent edition about when to speak up and when to stay quiet: a third-century martyr's lesson, a fierce backlash over a newspaper's photo feature from rural Afghanistan, and advice on hiding your wins from envy. Also: Spain's election and whether the political pendulum swings back, rumors about AI breaking encryption, a crypto token's continued slide, a Broadway parade controversy, and two new calls on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A first-Sunday-of-Advent edition about when to speak up and when to stay quiet: a third-century martyr's lesson, a fierce backlash over a newspaper's photo feature from rural Afghanistan, and advice on hiding your wins from envy. Also: Spain's election and whether the political pendulum swings back, rumors about AI breaking encryption, a crypto token's continued slide, a Broadway parade controversy, and two new calls on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-30.mp3" length="8352044" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-30.mp3" length="2505860" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:58</itunes:duration>
@@ -140,7 +151,7 @@
       <title>Weekly X Recap — Nov 29, 2026</title>
       <description>A Thanksgiving week told as a story: a fallen tech CEO's surprise return and the public scorecard it settled, a tariff leak that became policy, and a stock rebound that Bitcoin sat out. Then the doubts about who pays for online opinions, a crypto token's collapse, a holiday turn toward faith and loneliness, and a running debate about careers, credentials and staying in the game. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A Thanksgiving week told as a story: a fallen tech CEO's surprise return and the public scorecard it settled, a tariff leak that became policy, and a stock rebound that Bitcoin sat out. Then the doubts about who pays for online opinions, a crypto token's collapse, a holiday turn toward faith and loneliness, and a running debate about careers, credentials and staying in the game. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-29.mp3" length="9185324" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-29.mp3" length="2755772" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-weekly-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 07:30:00 -0700</pubDate>
       <itunes:duration>00:07:39</itunes:duration>
@@ -151,7 +162,7 @@
       <title>X Briefing — Nov 29, 2026</title>
       <description>A quiet holiday Saturday with one loud story: a Trump-family-linked crypto token's overnight crash and the "rug pull" accusations that followed, set against an eighth-century saint who refused the emperor's coin. Also: faith as an answer to a dark holiday mood, why staying in the game beats talent in business, whether AI and robots can really collapse real estate values, and the unclaimed kids' investment accounts. Plus the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A quiet holiday Saturday with one loud story: a Trump-family-linked crypto token's overnight crash and the "rug pull" accusations that followed, set against an eighth-century saint who refused the emperor's coin. Also: faith as an answer to a dark holiday mood, why staying in the game beats talent in business, whether AI and robots can really collapse real estate values, and the unclaimed kids' investment accounts. Plus the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-29.mp3" length="8336204" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-29.mp3" length="2501108" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:57</itunes:duration>
@@ -162,7 +173,7 @@
       <title>X Briefing — Nov 28, 2026</title>
       <description>A Black Friday edition. A post about a heavy holiday mood turns into a late-night thread of readers sharing loss, layoffs and loneliness, while the crypto crowd argues over whether Bitcoin's scarcity or an AI-cracks-the-math essay wins out. Also: a beaten-down freelance marketplace stock as a value play, gifts versus passions in career choice, opera and travel, a fight over an investigative newsroom's claimed recoveries, and four new calls on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A Black Friday edition. A post about a heavy holiday mood turns into a late-night thread of readers sharing loss, layoffs and loneliness, while the crypto crowd argues over whether Bitcoin's scarcity or an AI-cracks-the-math essay wins out. Also: a beaten-down freelance marketplace stock as a value play, gifts versus passions in career choice, opera and travel, a fight over an investigative newsroom's claimed recoveries, and four new calls on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-28.mp3" length="8149484" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-28.mp3" length="2445164" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:47</itunes:duration>
@@ -173,7 +184,7 @@
       <title>X Briefing — Nov 27, 2026</title>
       <description>A short Thanksgiving-night edition. A viral argument over a surgeon's salary turns into a wider debate about whether the classic prestige careers still pay off, and the replies fill up with thanks from grateful patients. Also: a resurfaced exposé of a progressive think tank courting populists, fringe campus chapters, a trucker licensing case, and a quiet night on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A short Thanksgiving-night edition. A viral argument over a surgeon's salary turns into a wider debate about whether the classic prestige careers still pay off, and the replies fill up with thanks from grateful patients. Also: a resurfaced exposé of a progressive think tank courting populists, fringe campus chapters, a trucker licensing case, and a quiet night on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-27.mp3" length="8201324" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-27.mp3" length="2460500" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:50</itunes:duration>
@@ -184,7 +195,7 @@
       <title>X Briefing — Nov 26, 2026</title>
       <description>A holiday catch-up covering Thanksgiving Eve and Thanksgiving Day. New tariffs become official and inflation runs hot, yet stocks claw back a steep plunge. Also: a pledge to put company shares into every child's investment account, a viral reflection on returning to church, a thread on spiritual warfare, a brigading fight, and the latest on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A holiday catch-up covering Thanksgiving Eve and Thanksgiving Day. New tariffs become official and inflation runs hot, yet stocks claw back a steep plunge. Also: a pledge to put company shares into every child's investment account, a viral reflection on returning to church, a thread on spiritual warfare, a brigading fight, and the latest on the predictions tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-26.mp3" length="8265164" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-26.mp3" length="2479724" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:53</itunes:duration>
