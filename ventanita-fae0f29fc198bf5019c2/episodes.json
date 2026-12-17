@@ -1,5 +1,200 @@
 [
  {
+  "date": "2026-12-17",
+  "kind": "diario",
+  "title": "Jueves 17 de diciembre: la oferta de Brasil, las conversaciones trancadas y una final pasada por agua",
+  "summary": "Titulares: según el diario español ABC (vía 14ymedio y CiberCuba), Lula ofreció a Rubio acoger en Brasil a la cúpula cubana; la vicecanciller Josefina Vidal dice a NPR que las conversaciones con EE. UU. están estancadas, mientras Fernández de Cossío (Prensa Latina, Granma) afirma que no hay un diálogo específico pero sí canales; entra en vigor la ley que cancela las elecciones municipales y prorroga a los delegados hasta 2027; comienza la sesión de la Asamblea Nacional; Cubalex cuenta al menos 24 presos políticos excarcelados y pide una amnistía; el CPJ sitúa a Cuba como el país latinoamericano con más periodistas presos; el Pentágono responde sobre Guantánamo; alerta de salud por chikungunya; el pronóstico de apagones de la UNE. En Oriente: feminicidio en Banes, más de 106 horas sin corriente en El Cobre y la feria de fin de año de Holguín. Después, el chisme de la cocina (la lluvia suspende el tercer juego Industriales–Las Tunas, Yanquiel Fernández firma con Hiroshima, el rumor sobre Claudia Lores, San Lázaro y el congresista más joven, nieto de cubanos), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Oferta de Lula para acoger en Brasil a los dirigentes cubanos: según el diario ABC, con fuentes diplomáticas anónimas (recogido por 14ymedio y CiberCuba); sin confirmación de ningún gobierno.",
+   "Al menos 24 presos políticos excarcelados tras el indulto: recuento de Cubalex, citado por Diario de Cuba; no hay lista oficial.",
+   "Más de 106 horas sin corriente en El Castillito, El Cobre (Santiago de Cuba): testimonio de un vecino a Martí Noticias; una sola fuente.",
+   "Claudia Lores, de la selección de Baseball5, se habría quedado en Miami: rumor reportado por Swing Completo y recogido por CiberCuba; sin confirmación de la atleta ni de la federación.",
+   "Declaraciones de Josefina Vidal a NPR: según la reseña de CiberCuba."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente), citando a ABC",
+    "title": "Brasil, dispuesto a recibir a la cúpula del régimen cubano para evitar una intervención militar de EE UU",
+    "url": "https://www.14ymedio.com/cuba/brasil-dispuesto-recibir-cupula-regimen_1_1134591.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a ABC",
+    "title": "Brasil ofrece a EE.UU. acoger a los líderes del régimen cubano a cambio de evitar una acción militar en la isla, según ABC",
+    "url": "https://www.cibercuba.com/noticias/2026-12-16-u1-e207888-s27061-nid348359-brasil-ofrece-eeuu-acoger-lideres-regimen-cubano"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a NPR",
+    "title": "Gobierno de Cuba reconoce el estancamiento de las conversaciones con EE.UU. y rechaza exigencias de cambios políticos",
+    "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e199370-s27061-nid348434-gobierno-cuba-reconoce-estancamiento-conversaciones"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "No existe un diálogo específico con EEUU, señala Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/16/no-existe-un-dialogo-especifico-con-eeuu-senala-cuba/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Cuba ve posible mejores relaciones con EE.UU., pese a su agresividad",
+    "url": "https://www.granma.cu/cuba/2026-12-17/cuba-ve-posible-mejores-relaciones-con-eeuu-pese-a-su-agresividad-17-12-2026-07-12-41"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Entra en vigor la ley con la que el régimen cancela las elecciones municipales",
+    "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e199894-s27061-nid348400-entra-vigor-ley-regimen-cancela-elecciones"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Postergadas las elecciones municipales en plena crisis",
+    "url": "https://www.14ymedio.com/cuba/regimen-cubano-posterga-elecciones-municipales-pleno-deterioro-economico-social_1_1134582.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Comisiones de la Asamblea Nacional analizan el Plan de la Economía para 2027",
+    "url": "https://www.granma.cu/cuba/2026-12-16/comisiones-de-la-asamblea-nacional-analizan-el-plan-de-la-economia-para-2027-16-12-2026-10-12-12"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a Cubalex",
+    "title": "Excarcelados en Cuba: ya son 24 presos políticos y Cubalex pide amnistía, no indulto",
+    "url": "https://diariodecuba.com/derechos-humanos/1797488716_70298.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.), citando al CPJ",
+    "title": "CPJ: Cuba es el país de América Latina con más periodistas y comunicadores encarcelados",
+    "url": "https://www.radiotelevisionmarti.com/a/cuba-encabeza-am%C3%A9rica-latina-como-el-pa%C3%ADs-con-m%C3%A1s-periodistas-encarcelados/487944.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Cuba, líder en periodistas presos de las Américas: seis de los ocho",
+    "url": "https://diariodecuba.com/derechos-humanos/1797501519_70299.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El Pentágono sobre el envío de soldados a Guantánamo: no especula, pero está 'preparado'",
+    "url": "https://diariodecuba.com/cuba/1797515005_70305.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "EEUU responde sobre supuesto movimiento de tropas en Guantánamo",
+    "url": "https://www.radiotelevisionmarti.com/a/eeuu-responde-sobre-supuesto-movimiento-de-tropas-en-guant%C3%A1namo/487940.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "EEUU emite alerta sanitaria por aumento de casos de chikungunya en viajeros procedentes de Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/eeuu-emite-alerta-sanitaria-por-aumento-de-casos-de-chikungunya-en-viajeros-procedentes-de-cuba/487922.html"
+   },
+   {
+    "outlet": "Granma (oficial), nota de la Unión Eléctrica",
+    "title": "Afectaciones al servicio eléctrico para hoy jueves",
+    "url": "https://www.granma.cu/cuba/2026-12-17/afectaciones-al-servicio-electrico-para-hoy-jueves-17-12-2026-07-12-17"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Una joven de 23 años, asesinada en Holguín por el padre de su hijo",
+    "url": "https://www.14ymedio.com/cuba/joven-23-anos-asesinada-holguin_1_1134552.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Conmoción por el asesinato de joven madre cubana de 23 años en Holguín",
+    "url": "https://www.cibercuba.com/noticias/2026-12-16-u1-e129488-s27061-nid348317-conmocion-joven-madre-cubana-23-anos-holguin"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Más de 106 horas en penumbras... vecinos de El Cobre reclaman ayuda",
+    "url": "https://www.radiotelevisionmarti.com/a/m%C3%A1s-de-106-horas-en-penumbras-vecinos-de-el-cobre-denuncian-prolongado-apag%C3%B3n-y-falta-de-respuesta-en-santiago-de-cuba/487947.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Holguín de feria de fin de año el 27",
+    "url": "https://www.ahora.cu/es/holguin/27896-holguin-de-feria-de-fin-de-ano-el-27"
+   },
+   {
+    "outlet": "JIT (oficial, deportes)",
+    "title": "Final de la pelota cubana en modo felino",
+    "url": "https://www.jit.cu/final-de-la-pelota-cubana-en-modo-felino/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "SNB 65: Industriales recibe a Las Tunas en el Latinoamericano con la final 2-0 a su favor",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/16/snb-65-industriales-recibe-a-las-tunas-en-el-latinoamericano-con-la-final-2-0-a-su-favor/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Yanquiel Fernández se va a Japón: firma con los Carp de Hiroshima por más de un millón de dólares",
+    "url": "https://www.cibercuba.com/noticias/2026-12-16-u1-e43231-s27066-nid348312-yanquiel-fernandez-japon-firma-carp-hiroshima-millon"
+   },
+   {
+    "outlet": "CiberCuba (independiente), citando a Swing Completo",
+    "title": "Claudia Lores, subcampeona mundial de Baseball5, abandona la delegación cubana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e199370-s27061-nid348410-claudia-lores-subcampeona-mundial-baseball5-abandona"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Béisbol5 cubano conserva la cima del ranking mundial",
+    "url": "https://www.prensa-latina.cu/2026/12/16/beisbol5-cubano-conserva-la-cima-del-ranking-mundial/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Rosa María Payá insta a los cubanos a pedir la intercesión de San Lázaro",
+    "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e43231-s27061-nid348430-rosa-maria-paya-insta-cubanos-pedir-intercesion-san"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "17 de diciembre, fecha de resonancia cultural e histórica en Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/17/17-de-diciembre-fecha-de-resonancia-cultural-e-historica-en-cuba/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Nieto de exiliados cubanos hará historia como el congresista más joven de Estados Unidos",
+    "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e135253-s27061-nid348438-nieto-exiliados-cubanos-hara-historia-congresista"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:50",
+    "name": "Titulares: Brasil, Washington y la Asamblea"
+   },
+   {
+    "t": "06:30",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:34",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:12",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:34",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-17",
+  "file": "ventanita-2026-12-17.mp3",
+  "length": 16001804,
+  "duration": "00:13:20",
+  "guid": "ventanita-2026-12-17",
+  "pubDate": "Thu, 17 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-16",
   "kind": "diario",
   "title": "Miércoles 16 de diciembre: indulto de Navidad, el mensaje borrado de la embajada y la final llega al Latinoamericano",
@@ -3402,10 +3597,11 @@
   ],
   "key": "2026-12-02",
   "file": "ventanita-2026-12-02.mp3",
-  "length": 18424364,
+  "length": 5527484,
   "duration": "00:15:21",
   "guid": "ventanita-2026-12-02",
-  "pubDate": "Wed, 02 Dec 2026 08:45:00 -0700"
+  "pubDate": "Wed, 02 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-01",
@@ -3570,7 +3766,8 @@
   "duration": "00:13:18",
   "guid": "ventanita-2026-12-01",
   "pubDate": "Tue, 01 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-01.mp3"
  },
  {
   "date": "2026-11-30",
