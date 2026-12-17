@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Angel's private industry and market briefings from the Market Analyst bot. Unlisted feed for personal use.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:24:22 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:51:40 -0700</lastBuildDate>
     <itunes:author>Market Analyst</itunes:author>
     <itunes:owner><itunes:name>Market Analyst</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Two-Week Edition, Dec 7–16: The Fed Hikes, AI Financing Cracks, Hardware Orders Boom</title>
+      <description>Two-week edition covering Dec 7–16, 2026. The Fed hiked and signaled more, a $45B data center paused for lack of financing, and Nvidia's 10-Q revealed control weaknesses before a China shipment halt. Then Broadcom, Oracle, Jabil and Micron answered with record orders. Plus softer factories, new Ohio plants, Rocket Lab's… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Two-week edition covering Dec 7–16, 2026. The Fed hiked and signaled more, a $45B data center paused for lack of financing, and Nvidia's 10-Q revealed control weaknesses before a China shipment halt. Then Broadcom, Oracle, Jabil and Micron answered with record orders. Plus softer factories, new Ohio plants, Rocket Lab's… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-17.mp3" length="13250444" type="audio/mpeg"/>
+      <guid isPermaLink="false">market-analyst-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:11:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monday Addendum: Tesla-SpaceX Talks End, Chips Slide Into the Open</title>
       <description>Monday Addendum (Dec 7, 2026): Tesla and SpaceX end merger talks over valuation (Tesla ~-8.5% premarket, SpaceX ~flat); Nvidia slides ~5% premarket to ~$131 after a reported DOJ probe of ex-Megaspeed exec Alice Huang, while Taiwan's Taiex falls ~5% and chip names (Micron, Broadcom, Oracle) slip; Anthropic dips after… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -41,7 +52,7 @@
       <title>Monday Addendum: AI rebound extends as Nvidia lags before Huang's hearings</title>
       <description>Monday Addendum (Nov 30, 2026): AI stocks extend their rebound premarket (Nasdaq-100 futures ~+1%, Micron ~+4%, SK hynix +11% in Seoul) but Nvidia lags ~2% ahead of Jensen Huang's testimony in Washington this week; WSJ reports SpaceX and Tesla near an all-stock merger (Tesla up, SpaceX down premarket); Houthi strikes on… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>Monday Addendum (Nov 30, 2026): AI stocks extend their rebound premarket (Nasdaq-100 futures ~+1%, Micron ~+4%, SK hynix +11% in Seoul) but Nvidia lags ~2% ahead of Jensen Huang's testimony in Washington this week; WSJ reports SpaceX and Tesla near an all-stock merger (Tesla up, SpaceX down premarket); Houthi strikes on… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-11-30.mp3" length="5742284" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-11-30.mp3" length="1722860" type="audio/mpeg"/>
       <guid isPermaLink="false">market-analyst-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:04:47</itunes:duration>
@@ -52,7 +63,7 @@
       <title>Huang Returns, Credit Balks: AI's Rebound Week and a Locked-In Fed Hike</title>
       <description>Week of Nov 23–27, 2026: Nvidia brought Jensen Huang back and the stock jumped 31%, powering the S&amp;P 500's best week since April 2025. But lenders didn't join the party: the cost of insuring Oracle, Alphabet, SpaceX and CoreWeave debt hit records, and Anthropic briefly fell below its IPO price. Plus a hot economy (GDP… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>Week of Nov 23–27, 2026: Nvidia brought Jensen Huang back and the stock jumped 31%, powering the S&amp;P 500's best week since April 2025. But lenders didn't join the party: the cost of insuring Oracle, Alphabet, SpaceX and CoreWeave debt hit records, and Anthropic briefly fell below its IPO price. Plus a hot economy (GDP… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-11-28.mp3" length="12901964" type="audio/mpeg"/>
+      <enclosure url="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-11-28.mp3" length="3870764" type="audio/mpeg"/>
       <guid isPermaLink="false">market-analyst-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:10:45</itunes:duration>

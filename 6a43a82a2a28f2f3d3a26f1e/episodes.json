@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-17",
+  "key": "2026-12-17",
+  "file": "market-analyst-2026-12-17.mp3",
+  "title": "Two-Week Edition, Dec 7\u201316: The Fed Hikes, AI Financing Cracks, Hardware Orders Boom",
+  "description": "Two-week edition covering Dec 7\u201316, 2026. The Fed hiked and signaled more, a $45B data center paused for lack of financing, and Nvidia's 10-Q revealed control weaknesses before a China shipment halt. Then Broadcom, Oracle, Jabil and Micron answered with record orders. Plus softer factories, new Ohio plants, Rocket Lab's\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 13250444,
+  "duration": "00:11:02",
+  "guid": "market-analyst-2026-12-17",
+  "pubDate": "Thu, 17 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-07",
   "key": "2026-12-07",
   "file": "market-analyst-2026-12-07.mp3",
@@ -27,10 +38,11 @@
   "file": "market-analyst-2026-11-30.mp3",
   "title": "Monday Addendum: AI rebound extends as Nvidia lags before Huang's hearings",
   "description": "Monday Addendum (Nov 30, 2026): AI stocks extend their rebound premarket (Nasdaq-100 futures ~+1%, Micron ~+4%, SK hynix +11% in Seoul) but Nvidia lags ~2% ahead of Jensen Huang's testimony in Washington this week; WSJ reports SpaceX and Tesla near an all-stock merger (Tesla up, SpaceX down premarket); Houthi strikes on\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 5742284,
+  "length": 1722860,
   "duration": "00:04:47",
   "guid": "market-analyst-2026-11-30",
-  "pubDate": "Mon, 30 Nov 2026 06:00:00 -0700"
+  "pubDate": "Mon, 30 Nov 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-28",
@@ -38,10 +50,11 @@
   "file": "market-analyst-2026-11-28.mp3",
   "title": "Huang Returns, Credit Balks: AI's Rebound Week and a Locked-In Fed Hike",
   "description": "Week of Nov 23\u201327, 2026: Nvidia brought Jensen Huang back and the stock jumped 31%, powering the S&P 500's best week since April 2025. But lenders didn't join the party: the cost of insuring Oracle, Alphabet, SpaceX and CoreWeave debt hit records, and Anthropic briefly fell below its IPO price. Plus a hot economy (GDP\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 12901964,
+  "length": 3870764,
   "duration": "00:10:45",
   "guid": "market-analyst-2026-11-28",
-  "pubDate": "Sat, 28 Nov 2026 06:00:00 -0700"
+  "pubDate": "Sat, 28 Nov 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-23",
