@@ -1,5 +1,210 @@
 [
  {
+  "date": "2026-12-18",
+  "kind": "diario",
+  "title": "Viernes 18 de diciembre: los planes militares según CNN, la Asamblea y Las Tunas revive la final",
+  "summary": "Titulares: según CNN (vía CiberCuba y Diario de Cuba), altos mandos militares de EE. UU. planifican una posible operación en Cuba; el general Legrá (Reuters, vía The Guardian y Al Jazeera) dice que Cuba revisó sus planes de defensa ante posibles ataques aéreos, y Granma recoge la denuncia de Cuba ante el Consejo de Seguridad de la ONU; la embajada de EE. UU. avisa de una manifestación frente a su sede este viernes; segunda jornada de la Asamblea Nacional, con la reorganización del Consejo de Ministros, el recorte de más de 118.000 plazas estatales y el reconocimiento de que las importaciones de alimentos de 2027 cubrirán menos del 10% de lo necesario; Cubalex cuenta 31 presos políticos excarcelados y denuncia que Yilian Oramas volvió a prisión; la fiscal general admite condenas a gobernadores; ayuda humanitaria del Reino Unido; el pronóstico de apagones de la UNE. En Holguín: incendio en la Loma de la Cruz y el municipio Holguín como sede del 1 de enero. Después, el chisme de la cocina (Las Tunas gana 11-5 y la serie queda 2-1, el perro de la salida de San Lázaro, el Bis Music Fest se muda al Teatro Martí, la muerte del pintor Wayacón y el video de El Chacal sobre su padre), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Planificación militar de EE. UU. para una posible operación en Cuba: reportaje de CNN basado en funcionarios anónimos (recogido por CiberCuba, Diario de Cuba y The Guardian); el Pentágono no especula y nadie ha dicho que haya una operación ordenada.",
+   "Manifestación prevista este viernes frente a la embajada de EE. UU. en La Habana: aviso de la propia embajada, según Infobae; una sola fuente consultada.",
+   "31 presos políticos excarcelados tras el indulto: recuento de Cubalex, citado por Diario de Cuba; no hay lista oficial.",
+   "Revocación de la libertad condicional de Yilian Oramas: denuncia de su madre difundida por Cubalex (Diario de Cuba y Martí Noticias).",
+   "Incendio en la Loma de la Cruz de Holguín: según CiberCuba, a partir de reportes y fotos en redes sociales; una sola fuente, causa desconocida."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente), citando a CNN",
+    "title": "CNN revela que altos mandos militares de EE.UU. planifican una posible operación en Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-18-u1-e135253-s27061-nid348510-cnn-revela-altos-mandos-militares-eeuu-planifican"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente), citando a CNN",
+    "title": "Una operación militar en Cuba, el tema de una reunión de oficiales de alto rango en EEUU",
+    "url": "https://diariodecuba.com/cuba/1797590673_70322.html"
+   },
+   {
+    "outlet": "The Guardian (prensa internacional), con Reuters",
+    "title": "Cuba boosts military defences as it reports intensified US surveillance flights",
+    "url": "https://www.theguardian.com/world/2026/dec/18/cuba-boosts-military-defences-us-surveillance-flights"
+   },
+   {
+    "outlet": "Al Jazeera (prensa internacional), con Reuters",
+    "title": "Cuba strengthens defences as US military pressure mounts",
+    "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Cuba denuncia ante el Consejo de Seguridad de la ONU la escalada de agresiones de Estados Unidos contra su paz y seguridad",
+    "url": "https://www.granma.cu/mundo/2026-12-18/cuba-denuncia-ante-el-consejo-de-seguridad-de-la-onu-la-escalada-de-agresiones-de-estados-unidos-contra-su-paz-y-seguridad"
+   },
+   {
+    "outlet": "Infobae (prensa internacional)",
+    "title": "La Embajada de Estados Unidos alerta sobre una manifestación frente a su sede en La Habana este viernes",
+    "url": "https://www.infobae.com/cuba/2026/12/18/la-embajada-de-estados-unidos-alerta-sobre-una-manifestacion-frente-a-su-sede-en-la-habana-este-viernes/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Comenzó segunda jornada del Octavo Periodo de Sesiones del Parlamento cubano",
+    "url": "https://www.granma.cu/cuba/2026-12-18/comenzo-segunda-jornada-del-octavo-periodo-de-sesiones-del-parlamento-cubano-18-12-2026-08-12-23"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Régimen cubano rediseña su Consejo de Ministros: ocho nuevas carteras y varios cambios de mando",
+    "url": "https://www.cibercuba.com/noticias/2026-12-17-u1-e74-s27061-nid348473-regimen-cubano-redisena-consejo-ministros-ocho-nuevas"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por el gobierno de EE. UU.)",
+    "title": "Cambios ministeriales en Cuba: ¿Renovación, chivos expiatorios... qué señales envía La Habana?",
+    "url": "https://www.radiotelevisionmarti.com/a/cambios-ministeriales-en-cuba-renovaci%C3%B3n-chivos-expiatorios-qu%C3%A9-se%C3%B1ales-env%C3%ADa-la-habana/488032.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Qué implica la eliminación de 118.000 plazas estatales y el Decreto-Ley 120 en Cuba?",
+    "url": "https://diariodecuba.com/cuba/1797597417_70324.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen destinará menos del 10% de lo necesario para alimentar a los cubanos en 2027",
+    "url": "https://diariodecuba.com/cuba/1797592242_70321.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cubano devuelve a prisión a una presa política con VIH mientras indulta a otros 31",
+    "url": "https://diariodecuba.com/derechos-humanos/1797598821_70325.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por el gobierno de EE. UU.)",
+    "title": "Revocan libertad condicional a la presa política cubana Yilian Oramas",
+    "url": "https://www.radiotelevisionmarti.com/a/revocan-libertad-condicional-a-la-presa-pol%C3%ADtica-cubana-yilian-oramas/487945.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Fiscal general de Cuba admite condenas a dirigentes",
+    "url": "https://www.cibercuba.com/noticias/2026-12-18-u1-e199291-s27061-nid348523-fiscal-general-cuba-admite-condenas-dirigentes"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Asamblea Nacional prioriza la defensa en plena crisis y la Fiscalía informa de juicios a gobernadores cubanos",
+    "url": "https://diariodecuba.com/cuba/1797576400_70320.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reino Unido anuncia 1,5 millones de libras esterlinas en ayuda humanitaria para Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-18-u1-e199370-s27061-nid348544-reino-unido-anuncia-15-millones-libras-esterlinas"
+   },
+   {
+    "outlet": "Granma (oficial), nota de la Unión Eléctrica",
+    "title": "Afectaciones al servicio eléctrico para hoy viernes",
+    "url": "https://www.granma.cu/cuba/2026-12-18/afectaciones-al-servicio-electrico-para-hoy-viernes-18-12-2026-09-12-09"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Bomberos sofocan incendio en la emblemática Loma de la Cruz de Holguín",
+    "url": "https://www.cibercuba.com/noticias/2026-12-18-u1-e199291-s27061-nid348526-bomberos-sofocan-incendio-emblematica-loma-cruz"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Municipio Holguín, sede por aniversario 68 del Triunfo de la Revolución",
+    "url": "https://www.ahora.cu/es/holguin/27908-municipio-holguin-sede-por-el-aniversario-68-del-triunfo-de-la-revolucion"
+   },
+   {
+    "outlet": "JIT (oficial, deportes)",
+    "title": "Las hachas llegaron afiladas al Coloso de Cerro",
+    "url": "https://www.jit.cu/las-hachas-llegaron-afiladas-al-coloso-de-cerro/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Quintero y Díaz, artífices de la reacción tunera",
+    "url": "https://www.granma.cu/deportes/2026-12-17/quintero-y-diaz-artifices-de-la-reaccion-tunera-17-12-2026-19-12-10"
+   },
+   {
+    "outlet": "OnCuba News",
+    "title": "65 Serie Nacional: Leñadores sacuden sus bates y evitan la escoba de Industriales",
+    "url": "https://oncubanews.com/deportes/beisbol/65-serie-nacional-lenadores-sacuden-sus-bates-y-evitan-la-escoba-de-industriales/"
+   },
+   {
+    "outlet": "Baseball de Cuba",
+    "title": "Final de Cuba | Henry Quintero apaga el Latinoamericano y Las Tunas reacciona para devolverle vida a la gran final",
+    "url": "https://www.baseballdecuba.com/final-de-cuba-henry-quintero-apaga-el-latinoamericano-y-las-tunas-reacciona-para-devolverle-vida-a-la-gran-final/"
+   },
+   {
+    "outlet": "Radio Cadena Agramonte (oficial)",
+    "title": "SNB 65: Industriales y Las Tunas vuelven al combate",
+    "url": "https://www.cadenagramonte.cu/deportes/snb-65-industriales-y-las-tunas-vuelven-al-combate/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Así fue la salida de San Lázaro en El Rincón, pero un inesperado detalle se robó toda la atención",
+    "url": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348538-asi-fue-salida-san-lazaro-rincon-inesperado"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Galas de clausura del Festival Bis Music de Cuba traslada su sede",
+    "url": "https://www.prensa-latina.cu/2026/12/18/galas-de-clausura-del-festival-bis-music-de-cuba-traslada-su-sede/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Falleció en Remedios el artista cubano Julián Espinosa Rebollido, “Wayacón”",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/17/fallecio-en-remedios-el-artista-cubano-julian-espinosa-rebollido-wayacon/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Falleció Lola Calviño, una mujer del cine cubano",
+    "url": "https://www.granma.cu/cultura/2026-12-17/fallecio-lola-calvino-una-mujer-del-cine-cubano-17-12-2026-10-12-22"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El Chacal rompe en lágrimas al hablar de su padre y deja una reflexión que toca el corazón",
+    "url": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348548-chacal-rompe-lagrimas-al-hablar-padre-deja"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:51",
+    "name": "Titulares: planes militares, la Asamblea y la comida"
+   },
+   {
+    "t": "07:04",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "10:14",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:50",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "13:09",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-18",
+  "file": "ventanita-2026-12-18.mp3",
+  "length": 16654124,
+  "duration": "00:13:53",
+  "guid": "ventanita-2026-12-18",
+  "pubDate": "Fri, 18 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-17",
   "kind": "diario",
   "title": "Jueves 17 de diciembre: la oferta de Brasil, las conversaciones trancadas y una final pasada por agua",
@@ -3445,10 +3650,11 @@
   ],
   "key": "2026-12-03",
   "file": "ventanita-2026-12-03.mp3",
-  "length": 15577964,
+  "length": 4673636,
   "duration": "00:12:59",
   "guid": "ventanita-2026-12-03",
-  "pubDate": "Thu, 03 Dec 2026 08:45:00 -0700"
+  "pubDate": "Thu, 03 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-02",
@@ -3601,7 +3807,8 @@
   "duration": "00:15:21",
   "guid": "ventanita-2026-12-02",
   "pubDate": "Wed, 02 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-02.mp3"
  },
  {
   "date": "2026-12-01",
