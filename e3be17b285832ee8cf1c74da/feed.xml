@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:26:53 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:35:10 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 18, 2026</title>
+      <description>Congress overrides a presidential veto on an Epstein files transparency bill, and reactions split over what the new law will actually release. New York passes a delivery-worker protection bill aimed at Amazon, prompting warnings about lost jobs and predictions about robot delivery. A strong stock market rally, a cancer-vaccine surge, and a running debate over whether big online voices are paid round out the day. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Congress overrides a presidential veto on an Epstein files transparency bill, and reactions split over what the new law will actually release. New York passes a delivery-worker protection bill aimed at Amazon, prompting warnings about lost jobs and predictions about robot delivery. A strong stock market rally, a cancer-vaccine surge, and a running debate over whether big online voices are paid round out the day. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-18.mp3" length="8366444" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>7-Day X Recap — Dec 17, 2026</title>
       <description>A special eight-day catch-up told as one story: a rate hike that was called correctly, a rally that wasn't, and a week when the anger turned on its own side. Plus a twelve-day retirement-account lockout, a famous investor's will, and a running thread on aging and health. Ends with which tracked predictions were graded, the new calls, and what to watch next. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -107,7 +118,7 @@
       <title>X Briefing — Dec 3, 2026</title>
       <description>An episode about one scare and three different reactions. A government warning about future-proofing encryption, backed by the biggest names in tech, sent crypto markets to a two-year low overnight, while commentators blamed the messengers, called it a non-event, or made jokes. Also: a contested welfare-cost report and the fight over amnesty, a day of faith, family and a long-running feud, and a debate about where a billionaire's money goes. Four new forecasts and one resolved call go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>An episode about one scare and three different reactions. A government warning about future-proofing encryption, backed by the biggest names in tech, sent crypto markets to a two-year low overnight, while commentators blamed the messengers, called it a non-event, or made jokes. Also: a contested welfare-cost report and the fight over amnesty, a day of faith, family and a long-running feud, and a debate about where a billionaire's money goes. Four new forecasts and one resolved call go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-03.mp3" length="8019884" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-03.mp3" length="2406284" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:41</itunes:duration>

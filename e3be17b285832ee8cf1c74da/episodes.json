@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-18",
+  "key": "2026-12-18",
+  "file": "x-briefing-2026-12-18.mp3",
+  "title": "X Briefing \u2014 Dec 18, 2026",
+  "description": "Congress overrides a presidential veto on an Epstein files transparency bill, and reactions split over what the new law will actually release. New York passes a delivery-worker protection bill aimed at Amazon, prompting warnings about lost jobs and predictions about robot delivery. A strong stock market rally, a cancer-vaccine surge, and a running debate over whether big online voices are paid round out the day. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8366444,
+  "duration": "00:06:58",
+  "guid": "x-briefing-2026-12-18",
+  "pubDate": "Fri, 18 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-17",
   "key": "weekly-2026-12-17",
   "file": "x-briefing-weekly-2026-12-17.mp3",
@@ -93,10 +104,11 @@
   "file": "x-briefing-2026-12-03.mp3",
   "title": "X Briefing \u2014 Dec 3, 2026",
   "description": "An episode about one scare and three different reactions. A government warning about future-proofing encryption, backed by the biggest names in tech, sent crypto markets to a two-year low overnight, while commentators blamed the messengers, called it a non-event, or made jokes. Also: a contested welfare-cost report and the fight over amnesty, a day of faith, family and a long-running feud, and a debate about where a billionaire's money goes. Four new forecasts and one resolved call go on the tracker. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8019884,
+  "length": 2406284,
   "duration": "00:06:41",
   "guid": "x-briefing-2026-12-03",
-  "pubDate": "Thu, 03 Dec 2026 06:00:00 -0700"
+  "pubDate": "Thu, 03 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-02",
@@ -108,7 +120,8 @@
   "duration": "00:06:06",
   "guid": "x-briefing-2026-12-02",
   "pubDate": "Wed, 02 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-02.mp3"
  },
  {
   "date": "2026-12-01",
@@ -120,7 +133,8 @@
   "duration": "00:07:05",
   "guid": "x-briefing-2026-12-01",
   "pubDate": "Tue, 01 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-01.mp3"
  },
  {
   "date": "2026-11-30",
@@ -132,7 +146,8 @@
   "duration": "00:06:58",
   "guid": "x-briefing-2026-11-30",
   "pubDate": "Mon, 30 Nov 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-30.mp3"
  },
  {
   "date": "2026-11-29",
@@ -144,7 +159,8 @@
   "duration": "00:07:39",
   "guid": "x-briefing-weekly-2026-11-29",
   "pubDate": "Sun, 29 Nov 2026 07:30:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-29.mp3"
  },
  {
   "date": "2026-11-29",
@@ -156,7 +172,8 @@
   "duration": "00:06:57",
   "guid": "x-briefing-2026-11-29",
   "pubDate": "Sun, 29 Nov 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-29.mp3"
  },
  {
   "date": "2026-11-28",
@@ -168,7 +185,8 @@
   "duration": "00:06:47",
   "guid": "x-briefing-2026-11-28",
   "pubDate": "Sat, 28 Nov 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-28.mp3"
  },
  {
   "date": "2026-11-27",
@@ -180,7 +198,8 @@
   "duration": "00:06:50",
   "guid": "x-briefing-2026-11-27",
   "pubDate": "Fri, 27 Nov 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-27.mp3"
  },
  {
   "date": "2026-11-26",
@@ -192,7 +211,8 @@
   "duration": "00:06:53",
   "guid": "x-briefing-2026-11-26",
   "pubDate": "Thu, 26 Nov 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-26.mp3"
  },
  {
   "date": "2026-11-25",
