@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Angel's private industry and market briefings from the Market Analyst bot. Unlisted feed for personal use.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:26:53 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:45:37 -0700</lastBuildDate>
     <itunes:author>Market Analyst</itunes:author>
     <itunes:owner><itunes:name>Market Analyst</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Dec 17–18 Catch-Up: Nvidia and Anthropic Surge, Micron's 3.6B Quarter, and PJM's Grid Warning</title>
+      <description>Focused Dec 17–18 catch-up edition. S&amp;P 500 +4.7% and Nasdaq +6.1% in two days as Lutnick's Senate testimony lifted Nvidia (+14.6%) and Nasdaq-100 buying pushed Anthropic past $2T ($155.07). Micron quadrupled revenue to $63.6B and announced a $25B NY packaging fab yet fell Friday; EIA Form 860M and PJM underscored the US… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Focused Dec 17–18 catch-up edition. S&amp;P 500 +4.7% and Nasdaq +6.1% in two days as Lutnick's Senate testimony lifted Nvidia (+14.6%) and Nasdaq-100 buying pushed Anthropic past $2T ($155.07). Micron quadrupled revenue to $63.6B and announced a $25B NY packaging fab yet fell Friday; EIA Form 860M and PJM underscored the US… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-19.mp3" length="11099084" type="audio/mpeg"/>
+      <guid isPermaLink="false">market-analyst-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:09:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Two-Week Edition, Dec 7–16: The Fed Hikes, AI Financing Cracks, Hardware Orders Boom</title>
       <description>Two-week edition covering Dec 7–16, 2026. The Fed hiked and signaled more, a $45B data center paused for lack of financing, and Nvidia's 10-Q revealed control weaknesses before a China shipment halt. Then Broadcom, Oracle, Jabil and Micron answered with record orders. Plus softer factories, new Ohio plants, Rocket Lab's… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
