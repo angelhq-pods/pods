@@ -1,0 +1,328 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: light)');
+function eff(){var p=localStorage['ls-theme']||'auto';return p=='auto'?(m&&m.matches?'light':'dark'):p}
+function apply(){var t=eff();d.dataset.theme=t;var c=t=='light'?'#F6F3FB':'#0B0820';document.querySelectorAll('meta[name=theme-color]').forEach(function(x){x.content=c});
+var s=document.querySelector('meta[name=apple-mobile-web-app-status-bar-style]');if(s)s.content=t=='light'?'default':'black-translucent';
+document.querySelectorAll('.ls-theme button').forEach(function(b){b.classList.toggle('on',b.dataset.theme==(localStorage['ls-theme']||'auto'))});
+if(window.LSLog&&window.LSLog.rerender)window.LSLog.rerender()}
+window.LSTheme={apply:apply,get:function(){return localStorage['ls-theme']||'auto'},set:function(v){localStorage['ls-theme']=v;apply()},
+html:function(){var p=localStorage['ls-theme']||'auto';return '<div class="ls-theme" role="group" aria-label="Appearance"><span>Appearance</span><div class="seg">'+[['auto','Match phone'],['light','Light'],['dark','Dark']].map(function(o){return '<button type="button" data-theme="'+o[0]+'" class="'+(p==o[0]?'on':'')+'">'+o[1]+'</button>'}).join('')+'</div></div>'}};
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ls-theme button');if(b){e.preventDefault();LSTheme.set(b.dataset.theme)}});
+if(m)(m.addEventListener?m.addEventListener('change',apply):m.addListener(apply));apply();document.addEventListener('DOMContentLoaded',apply)})()</script>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B0820"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Little Steps"><meta name="referrer" content="no-referrer">
+<title>Co-Sleeping &amp; Safe Sleep Guide · Little Steps</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/favicon-32.png">
+<style>
+:root{color-scheme:dark;--krgba17910725535:rgba(179,107,255,.35);--krgba00055:rgba(0,0,0,.55);--krgba194911815:rgba(194,91,181,.5);--krgba0004:rgba(0,0,0,.4);--krgba20719624522:rgba(207,196,245,.22);--kF2B35B:#F2B35B;--kE97E5A:#E97E5A;--k2A1408:#2A1408;--kEEE9FF:#EEE9FF;--k16112E:#16112E;--k2A2150:#2A2150;--kA99CD6:#A99CD6;--k1E1A4A:#1E1A4A;--k3A1838:#3A1838;--k14304A:#14304A;--k1E3A2C:#1E3A2C;--kB36BFF:#B36BFF;--kfff:#fff;--kD9B8FF:#D9B8FF;--k0B0820:#0B0820;--kFF8A8A:#FF8A8A;--k221A44:#221A44;--k0F0B24:#0F0B24;--k7E73A8:#7E73A8;--k7EE0A8:#7EE0A8;--k160B2E:#160B2E;--k3A1525:#3A1525;--k1A1436:#1A1436;--k3A3166:#3A3166;--kE9B8E6:#E9B8E6;--kFFD86B:#FFD86B;--k3A1730:#3A1730;--k151033:#151033;--kD9D2FF:#D9D2FF;--kCFC4F5:#CFC4F5;--k110C2A:#110C2A;--k241C48:#241C48;--k5A4E8C:#5A4E8C;--k1E1838:#1E1838;--kF2E4D2:#F2E4D2;--k2A1730:#2A1730;--kF6D9E8:#F6D9E8;--krgba18134097:rgba(18,13,40,.97);--krgba14103298:rgba(14,10,32,.98);--kD8D0F5:#D8D0F5;}
+:root[data-theme=light]{color-scheme:light;--krgba17910725535:rgba(142,79,230,.25);--krgba00055:rgba(36,27,61,.32);--krgba194911815:rgba(194,91,181,.35);--krgba0004:rgba(36,27,61,.18);--krgba20719624522:rgba(74,64,112,.14);--kF2B35B:#F2B35B;--kE97E5A:#E97E5A;--k2A1408:#2A1408;--kEEE9FF:#241B3D;--k16112E:#FFFFFF;--k2A2150:#E4DDF2;--kA99CD6:#655B8A;--k1E1A4A:#E8E8FB;--k3A1838:#F9E4F2;--k14304A:#E0F0FA;--k1E3A2C:#E1F4E9;--kB36BFF:#8E4FE6;--kfff:#2A1F4A;--kD9B8FF:#7A3FC8;--k0B0820:#F6F3FB;--kFF8A8A:#C0343C;--k221A44:#EFEAF8;--k0F0B24:#F5F1FB;--k7E73A8:#776D98;--k7EE0A8:#1C8048;--k160B2E:#FFFFFF;--k3A1525:#FBE4E6;--k1A1436:#FFFFFF;--k3A3166:#D5CDE6;--kE9B8E6:#8A3D85;--kFFD86B:#9A6E00;--k3A1730:#FBE4EA;--k151033:#F3EFFA;--kD9D2FF:#3B3260;--kCFC4F5:#4A4070;--k110C2A:#F5F1FB;--k241C48:#ECE6F5;--k5A4E8C:#B3A8D6;--k1E1838:#FBF3E6;--kF2E4D2:#5A4320;--k2A1730:#FCEAF2;--kF6D9E8:#6B2A4A;--krgba18134097:rgba(255,255,255,.96);--krgba14103298:rgba(255,255,255,.97);--kD8D0F5:#3B3260;}
+
+@font-face{font-family:BC;src:url(fonts/BarlowCondensed-Black.ttf)}@font-face{font-family:BCS;src:url(fonts/BarlowCondensed-SemiBold.ttf)}
+*{box-sizing:border-box}body{margin:0;background:var(--k0B0820);color:var(--kEEE9FF);font:16px/1.5 -apple-system,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 calc(150px + env(safe-area-inset-bottom))}
+header{padding:18px 18px 6px;display:flex;align-items:center;gap:10px}header h1{font:44px BC;letter-spacing:.5px;margin:0}header i{width:12px;height:12px;border-radius:50%;background:var(--kB36BFF);box-shadow:0 0 14px var(--kB36BFF)}
+.hero{margin:8px 18px 18px;border-radius:18px;overflow:hidden;position:relative}.hero img{width:100%;display:block}
+h2{font:22px BCS;text-transform:uppercase;letter-spacing:1px;color:var(--kD9B8FF);margin:22px 18px 8px}
+.ep{display:flex;gap:12px;margin:0 14px 10px;padding:10px;background:var(--k16112E);border-radius:14px;cursor:pointer;border:1px solid var(--k2A2150)}
+.ep.on{border-color:var(--kB36BFF)}.ep img{width:84px;height:84px;border-radius:10px}.ep b{display:block;font:20px BCS}.ep small{color:var(--kA99CD6)}
+.empty{margin:0 18px;color:var(--k7E73A8);font-size:14px}
+#pl{position:fixed;left:0;right:0;bottom:0;background:var(--krgba18134097);backdrop-filter:blur(12px);padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--k2A2150)}
+#pl .t{font:18px BCS;margin-bottom:6px}#pl audio{width:100%}
+.d{margin:0 18px}.d details{background:var(--k16112E);border-radius:12px;padding:10px 14px;margin:8px 0}.d summary{font-weight:600;cursor:pointer}
+.d p{white-space:pre-wrap;color:var(--kD8D0F5)}.d a{color:var(--kD9B8FF);word-break:break-word}.note{font-size:13px;color:var(--kA99CD6);margin:14px 18px}
+#tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--krgba14103298);border-top:1px solid var(--k2A2150);padding-bottom:env(safe-area-inset-bottom);z-index:20}
+#tabs button{flex:1;background:none;border:0;color:var(--k7E73A8);font:600 12px -apple-system,system-ui,sans-serif;padding:7px 0 6px;display:flex;flex-direction:column;align-items:center;gap:1px}#tabs button span{font-size:22px;filter:grayscale(1) opacity(.6)}
+#tabs button.on{color:var(--kD9B8FF)}#tabs button.on span{filter:none}#pl{bottom:calc(56px + env(safe-area-inset-bottom));padding-bottom:12px}body{padding-bottom:calc(210px + env(safe-area-inset-bottom))}
+</style>
+<style>
+body.guide{padding-bottom:calc(90px + env(safe-area-inset-bottom));overflow-x:hidden}
+.guide main{max-width:680px;margin:0 auto;padding:0 16px}
+.guide header{padding:14px 16px 4px;max-width:680px;margin:0 auto}
+.guide header h1{font-size:34px}
+.g-back{display:inline-flex;align-items:center;gap:6px;color:var(--kD9B8FF);text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+.g-hero{border-radius:20px;padding:20px 18px 18px;margin:8px 0 14px;background:linear-gradient(135deg,#4B2A8A 0%,#8E3FA8 55%,#C2557F 100%);color:#fff;box-shadow:0 8px 26px var(--krgba0004)}
+.g-hero .kicker{font:15px BCS;letter-spacing:2px;text-transform:uppercase;opacity:.9}
+.g-hero h2{font:40px/1 BC;color:#fff;margin:4px 0 8px;text-transform:none;letter-spacing:.3px}
+.g-hero p{margin:0;font-size:15px;line-height:1.45;color:#F4ECFF}
+.g-disc{background:var(--k1E1838);color:var(--kF2E4D2);border-radius:14px;padding:12px 14px;font-size:14px;margin:0 0 14px;border:1px solid var(--k2A2150)}
+.g-jump{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:2px 0 10px;margin:0 -16px 6px;padding-left:16px;padding-right:16px;scrollbar-width:none}
+.g-jump::-webkit-scrollbar{display:none}
+.g-jump a{flex:0 0 auto;white-space:nowrap;text-decoration:none;font-size:13px;font-weight:600;color:var(--kD9B8FF);background:var(--k16112E);border:1px solid var(--k2A2150);border-radius:999px;padding:7px 12px}
+.g-sec{background:var(--k16112E);border:1px solid var(--k2A2150);border-radius:18px;padding:16px 16px 6px;margin:0 0 14px;scroll-margin-top:12px}
+.g-sec>h2{font:27px/1.05 BC;letter-spacing:.4px;color:var(--kEEE9FF);margin:0 0 4px;text-transform:none}
+.g-sec .sub{color:var(--kA99CD6);font-size:13px;margin:0 0 10px}
+.g-sec h3{font:20px BCS;letter-spacing:.5px;color:var(--kD9B8FF);margin:16px 0 6px;text-transform:uppercase}
+.g-sec p,.g-sec li{font-size:15.5px;line-height:1.55;color:var(--kD8D0F5)}
+.g-sec p{margin:0 0 10px}
+.g-sec ul,.g-sec ol{margin:0 0 10px;padding-left:22px}
+.g-sec li{margin:0 0 6px}
+.g-sec a{color:var(--kD9B8FF);word-break:break-word}
+.g-sec b{color:var(--kEEE9FF)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin:0 4px 4px 0;vertical-align:middle}
+.tag.s{background:var(--k1E3A2C);color:var(--k7EE0A8)}
+.tag.d{background:var(--k1E1838);color:var(--kFFD86B)}
+.tag.t{background:var(--k221A44);color:var(--kCFC4F5)}
+.legend{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 8px}
+.take{background:var(--k0F0B24);border-left:4px solid var(--kB36BFF);border-radius:12px;padding:11px 13px;margin:12px 0 12px}
+.take .h{font:17px BCS;letter-spacing:.6px;text-transform:uppercase;color:var(--kD9B8FF);margin:0 0 4px}
+.take ul{margin:0;padding-left:20px}.take li{font-size:15px;margin:0 0 4px}
+.warn{border-left-color:var(--kFF8A8A)}
+.warn .h{color:var(--kFF8A8A)}
+.age{background:linear-gradient(135deg,var(--k3A1730),var(--k1E1A4A));border:1px solid var(--k2A2150);border-radius:16px;padding:13px 15px;margin:0 0 14px}
+.age b.t{display:block;font:21px BCS;letter-spacing:.5px;color:var(--kFFD86B);text-transform:uppercase;margin-bottom:4px}
+.age p{margin:0;font-size:15px;color:var(--kD8D0F5)}
+.seven{list-style:none;padding:0!important;counter-reset:s}
+.seven li{counter-increment:s;display:flex;gap:10px;align-items:flex-start;background:var(--k0F0B24);border-radius:12px;padding:9px 11px;margin:0 0 7px}
+.seven li:before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--kB36BFF);color:var(--k160B2E);font:18px BC;display:grid;place-items:center}
+.feed{display:grid;gap:8px;margin:0 0 10px}
+.feed div{background:var(--k0F0B24);border-radius:12px;padding:10px 12px}
+.feed b{display:block;font:18px BCS;letter-spacing:.4px;margin-bottom:2px}
+.feed p{margin:0;font-size:14.5px}
+.feed .a{border-left:4px solid var(--k7EE0A8)}.feed .b{border-left:4px solid var(--kFFD86B)}.feed .c{border-left:4px solid var(--kE97E5A)}
+.g-table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 10px}
+.g-table th,.g-table td{text-align:left;vertical-align:top;padding:7px 6px;border-top:1px solid var(--k221A44);color:var(--kD8D0F5)}
+.g-table th{color:var(--kA99CD6);font-weight:600;font-size:12px;border-top:0}
+.srcs{font-size:13.5px}.srcs li{font-size:13.5px;margin-bottom:7px}
+.g-foot{font-size:13px;color:var(--kA99CD6);margin:6px 2px 18px}
+.g-top{display:block;text-align:center;color:var(--kD9B8FF);font-weight:600;text-decoration:none;margin:4px 0 10px}
+#tabs a{flex:1;text-decoration:none;color:var(--k7E73A8);font:600 12px -apple-system,system-ui,sans-serif;padding:7px 0 6px;display:flex;flex-direction:column;align-items:center;gap:1px}
+#tabs a span{font-size:22px;filter:grayscale(1) opacity(.6)}
+#tabs a.on{color:var(--kD9B8FF)}#tabs a.on span{filter:none}
+.ls-theme{margin:10px 0 6px}
+:root[data-theme=light] .g-hero{background:linear-gradient(135deg,#6A3CC4 0%,#A24DBE 55%,#D4608C 100%)}
+</style></head>
+<body class="guide" id="top">
+<header><i></i><h1>LITTLE STEPS</h1></header>
+<main>
+<a class="g-back" href="./">‹ Back to Little Steps</a>
+<div class="g-hero"><div class="kicker">Little Steps Guide</div><h2>Co-Sleeping &amp; Safe Sleep</h2><p>The mainstream safe-sleep baseline, plus what co-sleeping researchers and breastfeeding organizations advise for making shared sleep as safe as possible.</p></div>
+
+<div class="g-disc"><b>Please read:</b> This is general information from published guidance, not medical advice or a diagnosis. Every baby and every sleep setup is different. Check with your pediatrician about your baby's sleep, and with an IBCLC (lactation consultant) if feeding questions come up. If your baby ever has trouble breathing, turns blue or gray, or is hard to wake, call 911.</div>
+
+<div class="age"><b class="t">Why the first months matter most</b><p>Babies are most vulnerable to sleep-related death in the first months of life, with risk typically peaking around 2–4 months of age (Basis describes the peak for term babies as around 2–3 months). The AAP notes that the risk of sleep-related death while bed sharing is 5 to 10 times higher when a baby is younger than 4 months. Whatever sleep arrangement you choose, this is the window to be most careful.</p></div>
+
+<nav class="g-jump" aria-label="Jump to section">
+<a href="#consensus">At a glance</a><a href="#baseline">AAP &amp; CDC</a><a href="#feeding">Feeding type</a><a href="#mckenna">McKenna</a><a href="#lll">Safe Sleep Seven</a><a href="#abm">ABM protocol</a><a href="#basis">Basis / UK</a><a href="#debate">Where experts differ</a><a href="#checklist">Checklist</a><a href="#sources">Sources</a>
+</nav>
+
+<section class="g-sec" id="consensus">
+<h2>How strong is the evidence?</h2>
+<p class="sub">Each point below is tagged so you can see what almost everyone agrees on and what is still argued.</p>
+<div class="legend"><span class="tag s">Strong consensus</span><span class="tag d">Active debate</span><span class="tag t">Thinner evidence</span></div>
+<h3>Strong consensus</h3>
+<ul>
+<li><span class="tag s">Strong consensus</span> Put babies on their <b>back</b> for every sleep.</li>
+<li><span class="tag s">Strong consensus</span> <b>Never</b> sleep with a baby on a sofa, armchair, recliner, cushion, or waterbed.</li>
+<li><span class="tag s">Strong consensus</span> No bed sharing if anyone in the bed smokes or vapes (or the baby was exposed to smoking in pregnancy), has drunk alcohol, or has taken drugs or medicines that cause drowsiness.</li>
+<li><span class="tag s">Strong consensus</span> Use a <b>firm, flat</b> surface, with no loose blankets, pillows, or gaps the baby could get trapped in, and keep the baby's head uncovered.</li>
+<li><span class="tag s">Strong consensus</span> Don't swaddle a baby who is sharing a bed, and don't let the baby overheat.</li>
+<li><span class="tag s">Strong consensus</span> Babies born preterm or at low birth weight are at higher risk; keep them in their own sleep space.</li>
+<li><span class="tag s">Strong consensus</span> Keep the baby in the <b>same room</b> as a caregiver for sleep, day and night, for at least the first 6 months.</li>
+<li><span class="tag s">Strong consensus</span> Never leave a baby alone on an adult bed, and keep other children and pets out of the bed.</li>
+</ul>
+<h3>Active debate</h3>
+<ul>
+<li><span class="tag d">Active debate</span> Whether bed sharing still raises SIDS risk when <i>none</i> of the known hazards are present: a sober, non-smoking household, a full-term healthy baby, and a breastfeeding mother. Studies disagree (see <a href="#debate">Where experts differ</a>).</li>
+<li><span class="tag d">Active debate</span> Whether public advice should tell all parents never to bed share (AAP), or assume some bed sharing will happen and teach people how to make it safer (ABM, McKenna, Basis, and UK guidance such as NICE and The Lullaby Trust).</li>
+</ul>
+<h3>Thinner evidence / practical judgment</h3>
+<ul>
+<li><span class="tag t">Thinner evidence</span> How much sidecar and bedside sleepers help, and which products are safe.</li>
+<li><span class="tag t">Thinner evidence</span> Specific tests for mattress firmness, and exactly when to change sleep arrangements as a baby grows.</li>
+</ul>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>The "never" rules are the same in every source on this page: no sofas or recliners, no smoking, no alcohol or drowsy medicines, baby on the back, firm flat surface.</li><li>The disagreement is narrower than it sounds. It's about babies in households with none of those hazards.</li></ul></div>
+</section>
+
+<section class="g-sec" id="baseline">
+<h2>The mainstream baseline: AAP &amp; CDC</h2>
+<p class="sub">American Academy of Pediatrics, 2022 Safe Sleep Policy Statement; CDC SUID data.</p>
+<p>The CDC reports about <b>3,400 sudden unexpected infant deaths (SUID)</b> in the United States in 2024: 1,351 from SIDS, 1,099 from unknown causes, and 947 from accidental suffocation and strangulation in bed. The AAP's 2022 policy statement puts the yearly figure at around 3,500.</p>
+<h3>What the AAP recommends</h3>
+<ul>
+<li>Place the baby on their <b>back</b> for every nap and at night.</li>
+<li>Use a <b>firm, flat, non-inclined</b> sleep surface (incline no more than 10 degrees) that meets CPSC safety standards, with a fitted sheet only.</li>
+<li><b>"Share a room with your baby, but never share a bed."</b> The AAP recommends that parents avoid bed sharing under any circumstances, and instead room share (baby's own sleep space in the parents' room) for at least the first 6 months. It says room sharing can decrease the risk of SIDS by as much as 50%.</li>
+<li>If you bring your baby into bed to feed or comfort them, put them back in their own sleep space before you go to sleep. If you might fall asleep, the AAP says to clear pillows, blankets, and other items away from the baby, and to move the baby back as soon as you wake.</li>
+<li>Keep soft objects and loose bedding out of the sleep area, avoid overheating, and don't use weighted sleep products.</li>
+<li>Other protective steps: human milk feeding, a pacifier at sleep time once breastfeeding is established, routine immunizations, prenatal care, and a smoke-free home and car.</li>
+</ul>
+<h3>How much riskier is bed sharing in certain situations? (AAP figures)</h3>
+<ul>
+<li>Up to <b>67 times higher</b> when a baby sleeps with someone on a couch, soft armchair, or cushion.</li>
+<li>More than <b>10 times higher</b> when bed sharing with someone who is very tired or has used alcohol, drugs, or medicines that make it harder to wake.</li>
+<li><b>5 to 10 times higher</b> when the baby is younger than 4 months.</li>
+<li><b>2 to 5 times higher</b> when the baby was born preterm or at low birth weight.</li>
+<li>Especially high when a parent smokes or vapes, or smoked during pregnancy.</li>
+</ul>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>The lowest-risk setup, according to the AAP, is a baby on their back, in their own firm, flat crib or bassinet, in your room.</li><li>If you feed your baby in bed at night, plan ahead for staying awake or for putting the baby back afterward. Sitting up in bed is safer than a sofa or recliner.</li><li>Talk with your pediatrician about your baby's sleep setup, especially in the first 4 months.</li></ul></div>
+</section>
+
+<section class="g-sec" id="feeding">
+<h2>Feeding type matters: nursing, pumped milk, formula</h2>
+<p class="sub">Why "breastsleeping" research doesn't automatically carry over to bottle feeding.</p>
+<p>Human milk itself is protective: the AAP says breast milk reduces the risk of SIDS, and that includes expressed breast milk. But the co-sleeping research is about something more specific than what is in the milk. It is about <b>how a mother and baby lie together</b> when the baby feeds directly at the breast.</p>
+<div class="feed">
+<div class="a"><b>Direct nursing at the breast</b><p>This is the situation McKenna calls "breastsleeping," and it is what La Leche League's Safe Sleep Seven means by "a breastfeeding mother." Video studies summarized by ABM and Basis found that nursing mothers tend to curl around the baby (the "cuddle curl"), with the baby lying on their back at breast level, below the pillows. The baby tends to stay near the breast, and mother and baby wake more often and more in sync.</p></div>
+<div class="b"><b>Expressed or pumped breast milk in a bottle</b><p>The baby gets the protective benefits of breast milk, but bottle feeding doesn't put the baby in that breast-level position. The cuddle-curl and "anchoring" away from pillows that researchers describe are tied to nursing directly at the breast, not to the milk. La Leche League South Africa notes that bottle feeding itself has been linked with suffocation risk in shared beds, because a bottle-fed baby isn't drawn to the breast and may end up nearer pillows.* McKenna's own guidelines say: "Bottlefeeding babies should always sleep alongside the mother on a separate surface rather than in the bed."</p></div>
+<div class="c"><b>Formula</b><p>Formula feeding is linked with a higher risk of SIDS. ABM notes that formula-fed babies in video studies were more often placed higher in the bed, at face level or on or around pillows. Basis says the protective curled position was seen much less consistently in formula-feeding families, and that some guidance advises non-breastfeeding parents not to bed share and to use a separate sleep surface close by instead.</p></div>
+</div>
+<p>If your baby gets a mix, such as nursing plus bottles of pumped milk or formula, ask your pediatrician or an IBCLC how the guidance applies to your situation. Combined feeding ("combi-feeding") is listed by La Leche League GB among factors linked with higher SIDS risk.</p>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>Pumped milk is breast milk, but feeding it by bottle is still bottle feeding when it comes to bed-sharing position.</li><li>If your baby is mostly bottle-fed (pumped milk or formula), the researcher and advocate sources point to a <b>separate sleep surface next to you</b>, such as a bassinet or sidecar, rather than in the bed.</li><li>Pumping in the night doesn't change this; what matters is how the baby is fed and where they sleep.</li></ul></div>
+</section>
+
+<section class="g-sec" id="mckenna">
+<h2>Dr. James McKenna &amp; the Notre Dame Mother-Baby Behavioral Sleep Lab</h2>
+<p class="sub">Anthropologist who coined "breastsleeping"; studied mothers and babies sleeping together in the lab and at home.</p>
+<p>McKenna argues that for a breastfeeding pair, sleeping close together and feeding at night are one linked system, which he and Lee Gettler named <b>"breastsleeping"</b> (Acta Paediatrica). His lab's position is that the risks or benefits of co-sleeping depend on the conditions: "What goes on in bed is what matters." He separates hazardous bed sharing from planned bed sharing by a sober, informed, breastfeeding mother.</p>
+<h3>Key ideas</h3>
+<ul>
+<li><b>C-curl / cuddle curl:</b> the mother lies on her side, curled around the baby, with an arm above the baby's head and knees drawn up below the baby's feet. The baby lies at breast level, on their back, away from pillows.</li>
+<li><b>Synchronous arousals:</b> bed-sharing breastfeeding mothers and babies have more frequent light-sleep arousals and tend to wake in response to each other. McKenna and others suggest this lighter sleep may help protect babies.</li>
+<li><b>Same basics for every baby:</b> back to sleep, firm clean surface, no smoke, head never covered, no pillows, stuffed toys, sheepskins, beanbags, or waterbeds, no gaps between mattress and frame, and never on a couch or sofa.</li>
+<li><b>Who should not share the bed:</b> anyone who has taken sedatives, drugs, or alcohol, or who is otherwise hard to wake; sleeping adults who don't know the baby is in the bed; and siblings (babies under a year should not sleep with older children).</li>
+<li><b>Bottle-fed babies:</b> should sleep alongside the mother on a separate surface rather than in the bed.</li>
+<li>Other practical notes: tie up very long hair, and if a parent is extremely obese or has trouble sensing where the baby is, consider a separate surface alongside, such as a co-sleeper attachment.</li>
+<li>McKenna says he does not recommend one arrangement for everyone, because he doesn't know each family's circumstances. He encourages parents to get informed and choose what fits.</li>
+</ul>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>McKenna's safer bed-sharing picture is specific: a breastfeeding mother nursing directly, sober, non-smoking, with a healthy baby, in the cuddle-curl position.</li><li>If the baby is bottle-fed, his advice is a separate surface right beside the mother.</li><li>Adult beds weren't designed for babies, so prepare the bed as if sharing might happen, even if you don't plan it.</li></ul></div>
+</section>
+
+<section class="g-sec" id="lll">
+<h2>La Leche League International: The Safe Sleep Seven</h2>
+<p class="sub">From LLLI's book <i>Sweet Sleep</i>; applies to breastfeeding mothers.</p>
+<p>LLLI says that <b>if you are breastfeeding</b> and meet all seven, bed sharing is safer:</p>
+<ol class="seven">
+<li><span><b>No smoking.</b> A nonsmoker, and no smoking in the home.</span></li>
+<li><span><b>Sober adults.</b> No alcohol and no drowsy medicines or drugs.</span></li>
+<li><span><b>Breastfeeding,</b> day and night (nursing at the breast).</span></li>
+<li><span><b>Healthy baby,</b> born full term.</span></li>
+<li><span><b>Baby on back,</b> face up, when not nursing.</span></li>
+<li><span><b>No sweat.</b> Light clothing, no swaddling, no overheating.</span></li>
+<li><span><b>Safe surface.</b> No soft mattress, extra pillows, toys, or tight or heavy covers; clear of strings and cords; gaps firmly filled (for example with rolled towels or baby blankets).</span></li>
+</ol>
+<h3>Safe surface setup (from LLL guidance)</h3>
+<ul>
+<li>The mattress should be firm enough that the baby doesn't roll into the dip your body makes and get stuck there.</li>
+<li>Keep the baby away from gaps between the bed and a wall: move the bed, or sleep between the baby and the gap. Fill gaps between mattress and rail firmly.</li>
+<li>Remove extra pillows, stuffed animals, bolsters, and sleep positioners; avoid heavy quilts and comforters. Your own pillow and light bedding are described as fine by LLL South Africa.</li>
+<li>If you have a bed partner, sleep between the baby and your partner until you know everyone's nighttime habits.</li>
+<li>Some parents put the mattress on the floor for a while, or pad the floor beside the bed, in case of falls.*</li>
+<li>Couches and recliners have too many cracks and cushions to be safe, even for drowsy nursing.</li>
+</ul>
+<p>LLL also stresses: <b>even if you never plan to bed share,</b> set up your bed so it's as safe as possible, so that if you fall asleep you won't end up on the sofa.</p>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>The Safe Sleep Seven is all-or-nothing: LLL's reassurance applies only when <i>every</i> item is true.</li><li>Item 3 means nursing at the breast. A baby fed pumped milk or formula by bottle doesn't meet it as LLL describes it.</li><li>Make your bed safe even if you plan for the baby to sleep in a bassinet.</li></ul></div>
+</section>
+
+<section class="g-sec" id="abm">
+<h2>Academy of Breastfeeding Medicine: Bedsharing &amp; Breastfeeding protocol</h2>
+<p class="sub">ABM Clinical Protocol #6, Revision 2019 (published in <i>Breastfeeding Medicine</i>, 2020), by Blair, Ball, McKenna and colleagues. Note: ABM Protocol #36 is a different document, about mastitis.</p>
+<p>ABM takes a <b>harm-reduction</b> approach. It notes that bed sharing is common and often unplanned, and that telling parents never to bed share may lead exhausted parents to fall asleep in riskier places, like a sofa. It recommends open, nonjudgmental conversations with all parents about where the baby sleeps.</p>
+<h3>Safe bed-sharing advice, in ABM's order of importance</h3>
+<ol>
+<li>Never sleep with infants on a sofa, armchair, or unsuitable surface, including a pillow.</li>
+<li>Place infants to sleep away from any person impaired by alcohol or drugs.</li>
+<li>Place infants on their back for sleep.</li>
+<li>Keep infants away from secondhand smoke and from a caregiver who routinely smokes, and from clothing or objects that smell of smoke.</li>
+<li>Keep the bed away from walls and furniture so the baby can't get wedged.</li>
+<li>The bed surface should be firm, like a crib, without thick covers (duvets), pillows, or other objects that could cover the head.</li>
+<li>Don't leave the infant alone on an adult bed.</li>
+<li>The C-position ("cuddle curl"), with the infant's head across from the breast, the adult's legs and arm curled around the infant, and the infant on their back away from the pillow, is described as the optimal position.</li>
+<li>There isn't enough evidence to make recommendations about multiple bed sharers or where the infant sleeps relative to both parents when no hazards are present.</li>
+</ol>
+<h3>Risk factors ABM lists</h3>
+<p>Sofa sharing; sharing a chair with a sleeping adult; sleeping next to an adult impaired by alcohol or drugs; sleeping next to an adult who smokes; sleeping on the stomach; never having started breastfeeding; soft bedding; and being born preterm or at low birth weight.</p>
+<h3>Sofas and recliners vs. a prepared bed</h3>
+<p>ABM puts "never sleep with infants on a sofa or armchair" first on its list. UK data it draws on (Blair et al., 2014) found co-sleeping on a sofa associated with about 18 times the odds of SIDS. For families at higher risk, ABM suggests sidecars or in-bed devices (such as wahakura or Pēpi-Pod) can be considered, and emphasizes room sharing where bed sharing can't be done safely.</p>
+<p>ABM concludes that existing evidence "does not support the conclusion" that bed sharing among breastfeeding infants causes SIDS when no known hazards are present, but adds that larger studies are needed.</p>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>If you're so tired you might fall asleep feeding, a prepared adult bed is far safer than a sofa or recliner.</li><li>ABM's list is ranked: surface first, then impairment, then back sleeping, then smoke.</li><li>Ask your pediatrician or IBCLC to talk through your own risk factors.</li></ul></div>
+</section>
+
+<section class="g-sec" id="basis">
+<h2>Basis / Durham Infancy &amp; Sleep Centre, and UK guidance</h2>
+<p class="sub">Baby Sleep Information Source, led by Professor Helen Ball (Durham University); UK NICE and The Lullaby Trust.</p>
+<p>Basis explains that bed sharing can be <b>planned or unplanned</b>. Many parents who don't plan to bed share do so at some point: UK studies cited by Basis found about 47–48% of families bed shared in the baby's first month. Basis notes that many deaths linked to co-sleeping happened when parents fell asleep with the baby without meaning to, often with alcohol, drugs, or smoking involved. Its advice is to prepare a safe space in the bed <i>before</i> sleeping, just in case.</p>
+<h3>Planned vs. unplanned</h3>
+<ul>
+<li><b>Planned:</b> parents choose to share the bed and can set it up safely.</li>
+<li><b>Unplanned:</b> a parent falls asleep while feeding or settling the baby, sometimes after leaving the bedroom and sitting on a sofa. Basis points out that sofa sharing carries a very high risk, citing Blair et al. (2009), who found co-sleeping on a sofa or armchair associated with about a 50-fold increase in SIDS risk.</li>
+</ul>
+<h3>Feeding and position</h3>
+<p>Basis summarizes video studies showing breastfeeding mothers consistently using the C-shape cuddle curl, with babies on their backs at chest level, below pillow height. Formula-fed babies were more likely to be placed higher in the bed, sometimes on or between pillows. For parents who have never breastfed, Basis says safe positioning may need to be taught rather than assumed, and some guidance suggests they avoid bed sharing and use a separate surface close by, such as a bedside crib or co-sleeper.</p>
+<h3>UK guidance (NICE 2021; The Lullaby Trust)</h3>
+<ul>
+<li><b>NICE postnatal care guideline (NG194)</b> says to discuss safer bed-sharing practices with parents: firm flat mattress, baby lying face up, not on a sofa or chair, no pillows or duvets near the baby, and no other children or pets in the bed. It says to strongly advise against bed sharing if the baby was low birth weight, or if either parent has had 2 or more units of alcohol, smokes, has taken medicine that causes drowsiness, or has used recreational drugs.</li>
+<li><b>The Lullaby Trust</b> says the safest place is the baby's own separate sleep space, but recommends making your bed as safe as possible because many parents co-sleep unplanned. It says co-sleeping is very dangerous after alcohol, with smoking or smoking in pregnancy, after drugs or sleepy medicines, and for babies born before 37 weeks or under 2.5 kg. It advises keeping pillows and adult bedding away from the baby, keeping adult bedding at waist height, checking for gaps and entrapment, keeping other children and pets out, never leaving a baby alone on an adult bed, and never falling asleep with a baby on a sofa or armchair.</li>
+</ul>
+<h3>Side-car and bedside sleepers <span class="tag t">Thinner evidence</span></h3>
+<p>A side-car crib attaches to the side of the adult bed, giving the baby a separate surface within arm's reach. LLL describes a sidecar or bedside cot as a possible compromise, while still advising making your own bed safe. ABM says sidecars or in-bed devices can be considered (rated level 2 evidence). In the US, the AAP says in-bed sleepers and similar products are only a safe option if they meet federal CPSC sleep-product safety standards, so check any product before using it.* There is limited evidence on how much these products change outcomes.</p>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>Assume bed sharing might happen, even if you don't plan it, and prepare the bed in advance.</li><li>Night feeds: feed sitting up in bed rather than on a sofa or recliner, or have your partner help you stay awake.</li><li>A bedside bassinet or sidecar keeps the baby close on a separate surface. Check that it meets US safety standards.</li></ul></div>
+</section>
+
+<section class="g-sec" id="debate">
+<h2>Where experts differ <span class="tag d">Active debate</span></h2>
+<p class="sub">The same kind of data, read differently.</p>
+<h3>Carpenter et al. 2013 (BMJ Open)</h3>
+<p>Combined five large SIDS case-control datasets (1,472 SIDS cases and 4,679 controls). When neither parent smoked, the baby was under 3 months, breastfed, and had no other risk factors, the adjusted odds ratio for bed sharing versus room sharing was <b>5.1</b> (95% CI 2.3–11.4). The estimated absolute risk was very low either way: 0.08 per 1,000 live births for room-sharing infants, rising to 0.23 per 1,000 when bed sharing. The authors concluded that bed sharing raises SIDS risk even without smoking, alcohol, or drugs.</p>
+<h3>Blair et al. 2014 (PLOS ONE)</h3>
+<p>Combined two UK case-control studies (400 SIDS infants and 1,386 controls). Co-sleeping on a sofa (OR 18.3) or next to a parent who drank more than two units of alcohol (OR 18.3) carried very high risk, and co-sleeping next to a smoker was risky for babies under 3 months (OR 8.9). But bed sharing <b>in the absence of these hazards</b> was not significantly associated with SIDS overall (OR 1.1, 95% CI 0.6–2.0). For babies under 3 months the OR was 1.6 (0.96–2.7), also not statistically significant.</p>
+<h3>Why the recommendations differ</h3>
+<ul>
+<li><b>AAP:</b> advises against bed sharing in all cases. It points to the elevated risk in young babies and the difficulty of guaranteeing that no hazards are present, and favors room sharing without bed sharing.</li>
+<li><b>ABM, McKenna, Basis:</b> emphasize that risk depends heavily on circumstances, and that many families bed share anyway, sometimes accidentally. They focus on helping every family reduce hazards and avoid the most dangerous places, especially sofas and chairs.</li>
+<li>The studies differ in which hazards they adjusted for, how they defined bed sharing, and how they handled missing data, which helps explain the different results.*</li>
+</ul>
+<div class="take"><div class="h">What this means / What to do</div><ul><li>Everyone agrees the big dangers are sofas and recliners, smoking, alcohol or drowsy drugs, stomach sleeping, soft bedding, and premature birth.</li><li>For a young baby with no hazards present, researchers disagree on whether bed sharing adds risk. The AAP's advice is the most cautious: don't bed share.</li><li>If you choose to bed share, meet every safety condition, and discuss it with your pediatrician.</li></ul></div>
+</section>
+
+<section class="g-sec" id="checklist">
+<h2>Quick checklist</h2>
+<p class="sub">Points all the sources on this page agree on, unless marked.</p>
+<table class="g-table"><tr><th>Check</th><th>Why</th></tr>
+<tr><td>Baby on their back</td><td>Back sleeping lowers SIDS risk</td></tr>
+<tr><td>No sofa, armchair, or recliner</td><td>Very high risk of suffocation and wedging</td></tr>
+<tr><td>No smoking, vaping, alcohol, or drowsy medicines</td><td>Greatly increases risk</td></tr>
+<tr><td>Firm, flat mattress; no gaps</td><td>Prevents entrapment and rolling into dips</td></tr>
+<tr><td>Pillows and loose bedding away from baby</td><td>Prevents head covering and overheating</td></tr>
+<tr><td>No swaddling in a shared bed; light clothing</td><td>Baby needs arms free; avoids overheating</td></tr>
+<tr><td>Baby not preterm or low birth weight</td><td>Higher vulnerability</td></tr>
+<tr><td>No other children or pets in the bed</td><td>Accident risk</td></tr>
+<tr><td>Baby never left alone on an adult bed</td><td>Falls and entrapment</td></tr>
+<tr><td>Bottle-fed babies: separate surface beside you</td><td>McKenna, Basis (advocate guidance)</td></tr>
+<tr><td>Extra care under 4 months</td><td>Peak vulnerability window</td></tr>
+</table>
+<div class="take warn"><div class="h">Check with your pediatrician</div><ul><li>Before changing where your baby sleeps, talk with your pediatrician, especially if your baby was born early or small, has a health condition, or you take any medication.</li><li>For breastfeeding questions, an IBCLC can help.</li><li>* Marks a point we could not fully verify against a primary source.</li></ul></div>
+</section>
+
+<section class="g-sec" id="sources">
+<h2>Sources</h2>
+<ul class="srcs">
+<li><a href="https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022" target="_blank" rel="noopener noreferrer">AAP Task Force on SIDS: Sleep-Related Infant Deaths: Updated 2022 Recommendations (Pediatrics)</a></li>
+<li><a href="https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx" target="_blank" rel="noopener noreferrer">HealthyChildren.org (AAP): How to Keep Your Sleeping Baby Safe</a></li>
+<li><a href="https://www.cdc.gov/sudden-infant-death/data-research/data/index.html" target="_blank" rel="noopener noreferrer">CDC: Data and Statistics for SUID and SIDS</a></li>
+<li><a href="https://cosleeping.nd.edu/safe-co-sleeping-guidelines/" target="_blank" rel="noopener noreferrer">Notre Dame Mother-Baby Behavioral Sleep Laboratory: Safe Cosleeping Guidelines (McKenna)</a></li>
+<li><a href="https://cosleeping.nd.edu/" target="_blank" rel="noopener noreferrer">Notre Dame Mother-Baby Behavioral Sleep Laboratory: home</a></li>
+<li><a href="https://llli.org/wp-content/uploads/Safe-Sleep-7-infographic.pdf" target="_blank" rel="noopener noreferrer">La Leche League International: Safe Sleep Seven infographic (PDF)</a></li>
+<li><a href="https://www.lllsa.org/sleep-bedshare" target="_blank" rel="noopener noreferrer">La Leche League South Africa: Safe Sleep for Breastfeeding Babies (Safe Sleep Seven explained)</a></li>
+<li><a href="https://laleche.org.uk/safe-sleep-the-breastfed-baby/" target="_blank" rel="noopener noreferrer">La Leche League GB: Safer Sleep &amp; the Breastfed Baby</a></li>
+<li><a href="https://www.bfmed.org/assets/Protocol%20Number%206%202019%20Revision.pdf" target="_blank" rel="noopener noreferrer">ABM Clinical Protocol #6: Bedsharing and Breastfeeding, Revision 2019 (PDF)</a></li>
+<li><a href="https://www.basisonline.org.uk/bed-sharing/" target="_blank" rel="noopener noreferrer">Basis: Informed Choices – Bed-Sharing</a></li>
+<li><a href="https://www.basisonline.org.uk/sleep-health-safety/" target="_blank" rel="noopener noreferrer">Basis: Sleep Safety</a></li>
+<li><a href="https://www.nice.org.uk/guidance/ng194/chapter/Recommendations" target="_blank" rel="noopener noreferrer">NICE NG194 Postnatal care: bed sharing recommendations (2021)</a></li>
+<li><a href="https://www.lullabytrust.org.uk/baby-safety/co-sleeping/" target="_blank" rel="noopener noreferrer">The Lullaby Trust: Co-sleeping</a></li>
+<li><a href="https://bmjopen.bmj.com/content/3/5/e002299" target="_blank" rel="noopener noreferrer">Carpenter et al. 2013, BMJ Open: Bed sharing when parents do not smoke</a></li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0107799" target="_blank" rel="noopener noreferrer">Blair et al. 2014, PLOS ONE: Bed-sharing in the absence of hazardous circumstances</a></li>
+</ul>
+</section>
+<p class="g-foot">General information from published guidance. Not medical advice — check with your pediatrician about feeding, sleep and health. * = not yet verified.</p>
+<div id="ls-theme-guide"></div>
+<a class="g-top" href="#top">↑ Back to top</a>
+</main>
+<nav id="tabs"><a href="./"><span>🎧</span>Listen</a><a href="./" data-log="1"><span>📝</span>Log</a><a href="sleep.html" class="on" aria-current="page"><span>🌙</span>Guide</a></nav>
+<script>
+document.getElementById('ls-theme-guide').innerHTML=LSTheme.html();
+document.querySelector('#tabs a[data-log]').addEventListener('click',function(){try{localStorage['ls-tab']='log'}catch(e){}});
+document.querySelector('#tabs a[href="./"]:not([data-log])').addEventListener('click',function(){try{localStorage['ls-tab']='listen'}catch(e){}});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+<script src="../assets/track.js" defer data-app="little-steps"></script>
+</body></html>
