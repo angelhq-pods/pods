@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/baby-d12cd852cfe6c9ac9ae8/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private listen-ahead guide to a baby's first year. Weekly episodes through the twelfth week, then monthly through month twelve. Each chapter starts with a mainstream baseline, then a clearly labeled natural lens.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:26:53 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:07:43 -0700</lastBuildDate>
     <itunes:author>Little Steps</itunes:author>
     <itunes:owner><itunes:name>Little Steps</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/baby-d12cd852cfe6c9ac9ae8/covers/week-0-1-v1.jpg"/>
@@ -334,6 +334,20 @@
       <itunes:summary>First birthday</itunes:summary>
       <itunes:duration>00:08:21</itunes:duration>
       <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Safe Co-Sleeping: The Guide in Audio</title>
+      <description>Special episode · Audio summary of the Safe Co-Sleeping Guide</description>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/baby-d12cd852cfe6c9ac9ae8/episodes/safe-co-sleeping.mp3" length="2510540" type="audio/mpeg"/>
+      <guid isPermaLink="false">safe-co-sleeping</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 -0700</pubDate>
+      <link>https://angelhq-pods.github.io/pods/baby-d12cd852cfe6c9ac9ae8/episodes/safe-co-sleeping.mp3</link>
+      <itunes:title>Safe Co-Sleeping: The Guide in Audio</itunes:title>
+      <itunes:summary>Special episode · Audio summary of the Safe Co-Sleeping Guide</itunes:summary>
+      <itunes:duration>00:03:29</itunes:duration>
+      <itunes:episode>24</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

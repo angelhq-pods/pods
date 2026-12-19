@@ -90,12 +90,15 @@ body.guide{padding-bottom:calc(90px + env(safe-area-inset-bottom));overflow-x:hi
 #tabs a.on{color:var(--kD9B8FF)}#tabs a.on span{filter:none}
 .ls-theme{margin:10px 0 6px}
 :root[data-theme=light] .g-hero{background:linear-gradient(135deg,#6A3CC4 0%,#A24DBE 55%,#D4608C 100%)}
+.g-listen{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:12px 14px;border-radius:16px;text-decoration:none;color:var(--kEEE9FF);background:var(--k16112E);border:2px solid var(--kB36BFF);box-shadow:0 4px 16px var(--krgba0004)}.g-listen .gl-i{font-size:28px}.g-listen span:nth-child(2){flex:1}.g-listen b{display:block;font:21px BCS;letter-spacing:.4px;color:var(--kD9B8FF)}.g-listen small{display:block;font-size:13px;color:var(--kA99CD6);margin-top:1px}.g-listen .gl-a{font-size:20px;color:var(--kB36BFF)}
 </style></head>
 <body class="guide" id="top">
 <header><i></i><h1>LITTLE STEPS</h1></header>
 <main>
 <a class="g-back" href="./">‹ Back to Little Steps</a>
 <div class="g-hero"><div class="kicker">Little Steps Guide</div><h2>Safe Co-Sleeping Guide</h2><p>How co-sleeping researchers, breastfeeding organizations, and safe-bedsharing practitioners describe making shared sleep as safe as possible, including perspectives from around the world and from history and anthropology.</p></div>
+
+<a class="g-listen" href="./#safe-co-sleeping"><span class="gl-i">🎧</span><span><b>Listen to the audio summary</b><small>The whole guide as a short, narrated story</small></span><span class="gl-a">▶</span></a>
 
 <div class="g-disc">General information from published research by co-sleeping researchers and advocates. Check with your pediatrician or an IBCLC (lactation consultant) for questions specific to your baby.</div>
 
@@ -374,7 +377,7 @@ body.guide{padding-bottom:calc(90px + env(safe-area-inset-bottom));overflow-x:hi
 <script>
 document.getElementById('ls-theme-guide').innerHTML=LSTheme.html();
 document.querySelector('#tabs a[data-log]').addEventListener('click',function(){try{localStorage['ls-tab']='log'}catch(e){}});
-document.querySelector('#tabs a[href="./"]:not([data-log])').addEventListener('click',function(){try{localStorage['ls-tab']='listen'}catch(e){}});
+document.querySelectorAll('#tabs a[href="./"]:not([data-log]),a.g-back,a.g-listen').forEach(function(a){a.addEventListener('click',function(){try{localStorage['ls-tab']='listen'}catch(e){}})});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
 </script>
 <script src="../assets/track.js" defer data-app="little-steps"></script>
