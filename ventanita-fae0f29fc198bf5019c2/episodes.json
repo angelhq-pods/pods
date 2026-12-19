@@ -200,6 +200,181 @@
   "pubDate": "Sat, 19 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-19",
+  "kind": "semanal",
+  "topic": "Historia",
+  "title": "Historia: del diez de marzo al primero de enero, la dictadura de Batista y la Revolución (1952–1959)",
+  "summary": "Especial de historia: Cuba de 1952 a 1959. Los años después del golpe del 10 de marzo, los Estatutos Constitucionales y las elecciones de 1954; el joven abogado Fidel Castro y el asalto al cuartel Moncada y al de Bayamo el 26 de julio de 1953; el juicio y el alegato La historia me absolverá, la prisión en Isla de Pinos y la amnistía de 1955; el exilio en México, el Movimiento 26 de Julio y el desembarco del Granma el 2 de diciembre de 1956; la Sierra Maestra, Celia Sánchez y la entrevista de Herbert Matthews en el New York Times; el Directorio Revolucionario y el ataque al Palacio Presidencial del 13 de marzo de 1957, Humboldt 7 y el asesinato de Frank País; la lucha clandestina y la represión; la huelga del 9 de abril de 1958, la ofensiva de verano y El Jigüe, el Pacto de Caracas y las elecciones del 3 de noviembre; la batalla de Santa Clara, el tren blindado y la huida de Batista en la madrugada del 1 de enero de 1959.",
+  "unconfirmed": [
+   "Número de asaltantes del Moncada: las fuentes dan cifras distintas (unas 135, otras más); coinciden en 61 rebeldes muertos.",
+   "Número de sobrevivientes reunidos en la Sierra Maestra tras Alegría de Pío: la cifra popular es doce, pero algunos historiadores hablan de al menos veinte.",
+   "El papel del teniente Pedro Sarría al impedir que mataran a Fidel Castro tras el Moncada corresponde a los relatos más conocidos.",
+   "Las cifras de muertos en la huelga del 9 de abril de 1958 varían según la fuente; no se citan en el episodio."
+  ],
+  "sources": [
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Golpe de Estado en Cuba de 1952",
+    "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Cuba_de_1952"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Fulgencio Batista",
+    "url": "https://es.wikipedia.org/wiki/Fulgencio_Batista"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Cuartel Moncada",
+    "url": "https://es.wikipedia.org/wiki/Cuartel_Moncada"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "La historia me absolverá",
+    "url": "https://es.wikipedia.org/wiki/La_historia_me_absolver%C3%A1"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Granma (yate)",
+    "url": "https://es.wikipedia.org/wiki/Granma_(yate)"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Movimiento 26 de Julio",
+    "url": "https://es.wikipedia.org/wiki/Movimiento_26_de_Julio"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Che Guevara (sobrevivientes de la Sierra)",
+    "url": "https://es.wikipedia.org/wiki/Che_Guevara"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Celia Sánchez",
+    "url": "https://es.wikipedia.org/wiki/Celia_S%C3%A1nchez"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Herbert Matthews",
+    "url": "https://es.wikipedia.org/wiki/Herbert_Matthews"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Radio Rebelde",
+    "url": "https://es.wikipedia.org/wiki/Radio_Rebelde"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Directorio Revolucionario 13 de marzo",
+    "url": "https://es.wikipedia.org/wiki/Directorio_Revolucionario_13_de_marzo"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Frank País",
+    "url": "https://es.wikipedia.org/wiki/Frank_Pa%C3%ADs"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Huelga del 9 de abril de 1958",
+    "url": "https://es.wikipedia.org/wiki/Huelga_del_9_de_abril_de_1958"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Pacto de Caracas",
+    "url": "https://es.wikipedia.org/wiki/Pacto_de_Caracas"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Elecciones generales de Cuba de 1958",
+    "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Cuba_de_1958"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Batalla de Santa Clara",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Santa_Clara"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Revolución cubana",
+    "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana"
+   },
+   {
+    "outlet": "Hugh Thomas",
+    "title": "Cuba: The Pursuit of Freedom (obra de referencia citada por las fuentes)",
+    "url": "https://es.wikipedia.org/wiki/Hugh_Thomas_(historiador)"
+   },
+   {
+    "outlet": "Antonio Rafael de la Cova",
+    "title": "The Moncada Attack: Birth of the Cuban Revolution (2007)",
+    "url": "https://es.wikipedia.org/wiki/Cuartel_Moncada"
+   }
+  ],
+  "humor_note": "Episodio de historia sin segmentos de humor. Resumen propio a partir de las fuentes citadas; cifras y detalles discutidos señalados como tales. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "01:00",
+    "name": "Después del golpe: los años de la dictadura"
+   },
+   {
+    "t": "02:40",
+    "name": "Un joven abogado y el Moncada"
+   },
+   {
+    "t": "04:28",
+    "name": "La historia me absolverá"
+   },
+   {
+    "t": "05:34",
+    "name": "El Granma"
+   },
+   {
+    "t": "07:04",
+    "name": "La Sierra Maestra"
+   },
+   {
+    "t": "08:39",
+    "name": "El Palacio Presidencial y la lucha en las ciudades"
+   },
+   {
+    "t": "10:55",
+    "name": "Mil novecientos cincuenta y ocho: la huelga, la ofensiva y las elecciones"
+   },
+   {
+    "t": "12:34",
+    "name": "Diciembre de mil novecientos cincuenta y ocho y el primero de enero"
+   },
+   {
+    "t": "14:17",
+    "name": "Lo que nos dejaron esos siete años"
+   },
+   {
+    "t": "14:56",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-19",
+  "file": "ventanita-semanal-2026-12-19.mp3",
+  "length": 18718124,
+  "duration": "00:15:36",
+  "guid": "ventanita-semanal-2026-12-19",
+  "pubDate": "Sat, 19 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-18",
   "kind": "diario",
   "title": "Viernes 18 de diciembre: los planes militares según CNN, la Asamblea y Las Tunas revive la final",
@@ -3682,7 +3857,8 @@
   "duration": "00:13:28",
   "guid": "ventanita-2026-12-04",
   "pubDate": "Fri, 04 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-04.mp3"
  },
  {
   "date": "2026-12-03",
