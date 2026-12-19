@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-19",
+  "key": "2026-12-19",
+  "file": "x-briefing-2026-12-19.mp3",
+  "title": "X Briefing \u2014 Dec 19, 2026",
+  "description": "A quieter Friday of reflection on how quickly life can change, frustration with political fights online, and warnings about what 2028 may bring. Plus housing math for growing families, business cycles, a debate over which tech giant is most vulnerable, and a stock market that kept climbing. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8390924,
+  "duration": "00:07:00",
+  "guid": "x-briefing-2026-12-19",
+  "pubDate": "Sat, 19 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-18",
   "key": "2026-12-18",
   "file": "x-briefing-2026-12-18.mp3",
@@ -93,10 +104,11 @@
   "file": "x-briefing-2026-12-04.mp3",
   "title": "X Briefing \u2014 Dec 4, 2026",
   "description": "The morning after a cryptography scare: a tech executive's deleted post becomes the villain of the day, calls for a securities investigation, and a dip-buying spree with a pizza tradition. Also: whether banks or Bitcoin are the real target of code-breaking, a year-end tax tip, a day of faith and redemption, a strong-dollar explainer, and a bruising Senate hearing for a chip CEO. Four new forecasts go on the tracker. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8341004,
+  "length": 2502404,
   "duration": "00:06:57",
   "guid": "x-briefing-2026-12-04",
-  "pubDate": "Fri, 04 Dec 2026 06:00:00 -0700"
+  "pubDate": "Fri, 04 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-03",
@@ -108,7 +120,8 @@
   "duration": "00:06:41",
   "guid": "x-briefing-2026-12-03",
   "pubDate": "Thu, 03 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-03.mp3"
  },
  {
   "date": "2026-12-02",

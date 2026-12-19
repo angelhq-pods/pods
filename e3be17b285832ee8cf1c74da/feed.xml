@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:35:10 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:26:58 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 19, 2026</title>
+      <description>A quieter Friday of reflection on how quickly life can change, frustration with political fights online, and warnings about what 2028 may bring. Plus housing math for growing families, business cycles, a debate over which tech giant is most vulnerable, and a stock market that kept climbing. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A quieter Friday of reflection on how quickly life can change, frustration with political fights online, and warnings about what 2028 may bring. Plus housing math for growing families, business cycles, a debate over which tech giant is most vulnerable, and a stock market that kept climbing. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-19.mp3" length="8390924" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:07:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 18, 2026</title>
       <description>Congress overrides a presidential veto on an Epstein files transparency bill, and reactions split over what the new law will actually release. New York passes a delivery-worker protection bill aimed at Amazon, prompting warnings about lost jobs and predictions about robot delivery. A strong stock market rally, a cancer-vaccine surge, and a running debate over whether big online voices are paid round out the day. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -107,7 +118,7 @@
       <title>X Briefing — Dec 4, 2026</title>
       <description>The morning after a cryptography scare: a tech executive's deleted post becomes the villain of the day, calls for a securities investigation, and a dip-buying spree with a pizza tradition. Also: whether banks or Bitcoin are the real target of code-breaking, a year-end tax tip, a day of faith and redemption, a strong-dollar explainer, and a bruising Senate hearing for a chip CEO. Four new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>The morning after a cryptography scare: a tech executive's deleted post becomes the villain of the day, calls for a securities investigation, and a dip-buying spree with a pizza tradition. Also: whether banks or Bitcoin are the real target of code-breaking, a year-end tax tip, a day of faith and redemption, a strong-dollar explainer, and a bruising Senate hearing for a chip CEO. Four new forecasts go on the tracker. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-04.mp3" length="8341004" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-04.mp3" length="2502404" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:57</itunes:duration>
