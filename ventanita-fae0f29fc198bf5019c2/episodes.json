@@ -163,6 +163,160 @@
   "pubDate": "Sun, 20 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-20",
+  "kind": "semanal",
+  "topic": "Economía",
+  "title": "Economía: el año en que la economía cayó un 12%, el plan de 2027, el IVA y la nueva ley de inversión extranjera",
+  "summary": "Especial de economía del domingo: el Gobierno reconoce una caída del PIB de alrededor del 12% en 2026 y proyecta un crecimiento del 2% para 2027, mientras la CEPAL prevé otra caída del 5,2% (14ymedio, Diario de Cuba); el plan de 2027, el salario y la inflación; el presupuesto y el déficit de divisas; el dólar a 968 pesos en el mercado informal (CiberCuba) y las remesas, que caerían casi un 80% desde 2019 según el Havana Consulting Group (Diario de Cuba); la aprobación del IVA y las advertencias del economista Pedro Monreal (14ymedio); la nueva Ley de Inversión Extranjera (Cubadebate, CiberCuba); la asistencia social de 4.000 pesos y lo que alcanza a comprar (CiberCuba); los apagones, el combustible y el gas en dólares; la versión oficial y el nombramiento de Eloy Álvarez Martínez como viceprimer ministro (Cubadebate, 14ymedio).",
+  "unconfirmed": [
+   "Estimación de remesas de 750 millones de dólares en 2026: cálculo del Havana Consulting Group (Emilio Morales), no una cifra oficial.",
+   "Beneficiarios y financiamiento del aumento de la asistencia social: la Presidencia habla de unas 900.000 personas y 20.000 millones de pesos; Cubadebate, de 300.000 personas y 20 millones de pesos.",
+   "Precios de la balita de gas en dólares: reportes de distintas fechas entre noviembre y diciembre, pueden variar."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El régimen admite una caída del PIB del 12% en 2026",
+    "url": "https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Derrumbe de más del 11% del PIB en Cuba al cierre de 2026",
+    "url": "https://diariodecuba.com/economia/1797535913_70308.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Sin lograr un crecimiento del 1% del PIB en 2026, el régimen de Cuba proyecta uno del 2%",
+    "url": "https://diariodecuba.com/economia/1797616414_70327.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Así cierra el mercado informal en Cuba: el dólar finaliza estable y el euro gana terreno",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348722-asi-cierra-mercado-informal-cuba-dolar-finaliza"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Las remesas a Cuba se hunden un 80% en siete años y el régimen pierde el control",
+    "url": "https://diariodecuba.com/economia/1797511333_70302.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Los diputados aprueban la creación del IVA",
+    "url": "https://www.14ymedio.com/cuba/diputados-aprueban-creacion-iva-pese_1_1134703.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Legisladores cubanos aprueban nueva Ley de Inversión Extranjera, que amplía garantías y flexibiliza los negocios",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/18/legisladores-cubanos-aprueban-nueva-ley-de-inversion-extranjera-que-amplia-garantias-y-flexibiliza-los-negocios/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Puede un emigrado invertir en Cuba con la nueva ley? La oferta, sus riesgos y el veto del embargo si vives en EE.UU.",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e43231-s27061-nid348735-puede-emigrado-invertir-cuba-nueva-ley-oferta-sus"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cuba dará 4 mil pesos de asistencia social en 2027: ¿Quiénes podrán cobrarlos y qué podrán comprar?",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e135253-s27061-nid348738-cuba-dara-4-mil-pesos-asistencia-social-2027-quienes"
+   },
+   {
+    "outlet": "Cubadebate (oficial), nota de la Unión Eléctrica",
+    "title": "Unión Eléctrica estima 1726 MW de afectación para la máxima demanda de hoy",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/20/union-electrica-estima-1726-mw-de-afectacion-para-la-maxima-demanda-de-hoy"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Díaz-Canel amenaza con 'el infierno en la tierra' si EEUU invade Cuba",
+    "url": "https://diariodecuba.com/cuba/1797766220_70357.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Balita de gas en dólares en Cuba: cuánto cuesta en cada provincia, cómo se paga y las opciones de quien compra desde el exterior",
+    "url": "https://www.cibercuba.com/noticias/2026-12-19-u1-e43231-s27061-nid348643-balita-gas-dolares-cuba-cuanto-cuesta-cada-provincia"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel en la Asamblea Nacional: “Aquí nacimos, aquí crecimos y aquí moriremos”",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/19/diaz-canel-en-la-asamblea-nacional-aqui-nacimos-aqui-crecimos-y-aqui-moriremos/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El hombre de Moscú en la industria asume el cargo de Valdés",
+    "url": "https://www.14ymedio.com/cuba/hombre-moscu-industria-cubana-asume_1_1134679.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por el gobierno de EE. UU.)",
+    "title": "Expertos cuestionan impacto real de las leyes aprobadas por la Asamblea Nacional en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/488174.html"
+   }
+  ],
+  "humor_note": "Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "01:03",
+    "name": "El año en que la economía cayó un doce por ciento"
+   },
+   {
+    "t": "03:16",
+    "name": "El plan para dos mil veintisiete: promesas de crecer"
+   },
+   {
+    "t": "05:30",
+    "name": "El dólar y las remesas"
+   },
+   {
+    "t": "06:56",
+    "name": "Los impuestos que vienen: el IVA"
+   },
+   {
+    "t": "08:15",
+    "name": "La nueva ley de inversión extranjera"
+   },
+   {
+    "t": "09:43",
+    "name": "La ayuda social y lo que alcanza a comprar"
+   },
+   {
+    "t": "10:59",
+    "name": "La luz y el combustible"
+   },
+   {
+    "t": "12:09",
+    "name": "La versión oficial y los cambios en el gobierno"
+   },
+   {
+    "t": "13:02",
+    "name": "Qué mirar en las próximas semanas"
+   },
+   {
+    "t": "14:21",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-20",
+  "file": "ventanita-semanal-2026-12-20.mp3",
+  "length": 18053324,
+  "duration": "00:15:03",
+  "guid": "ventanita-semanal-2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-19",
   "kind": "diario",
   "title": "Sábado 19 de diciembre: Trump y lo \"muy dramático\", nuevas sanciones y la final de la pelota empatada",
@@ -3706,7 +3860,8 @@
   "duration": "00:13:33",
   "guid": "ventanita-2026-12-05",
   "pubDate": "Sat, 05 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-05.mp3"
  },
  {
   "date": "2026-12-05",
@@ -3881,7 +4036,8 @@
   "duration": "00:15:53",
   "guid": "ventanita-semanal-2026-12-05",
   "pubDate": "Sat, 05 Dec 2026 08:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-semanal-2026-12-05.mp3"
  },
  {
   "date": "2026-12-04",
