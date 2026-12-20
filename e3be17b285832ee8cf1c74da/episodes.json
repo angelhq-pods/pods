@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-20",
+  "key": "2026-12-20",
+  "file": "x-briefing-2026-12-20.mp3",
+  "title": "X Briefing \u2014 Dec 20, 2026",
+  "description": "A quieter Saturday across the feeds, shaped by faith, fatherhood, and a sudden political flare-up over a Phoenix conference speech and foreign lobbying. We also cover a major stablecoin burn tied to Iran, newly minted tech millionaires reshaping California's coastal real estate market, a high-profile Oregon acquittal, and a reversal in Minnesota's holiday calendar fight. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 9323084,
+  "duration": "00:07:46",
+  "guid": "x-briefing-2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-19",
   "key": "2026-12-19",
   "file": "x-briefing-2026-12-19.mp3",
@@ -93,10 +104,11 @@
   "file": "x-briefing-2026-12-05.mp3",
   "title": "X Briefing \u2014 Dec 5, 2026",
   "description": "Day three of a cryptography scare: an unsourced claim about a code-breaking breakthrough spreads, gets denied, and lands on a market that was already sliding toward its lowest level in nearly three years. Also: going all in versus buying on a schedule, a fight over what to do with Bitcoin's oldest coins, a deadly subway attack in Brooklyn, a cancer-vaccine stock rally, and warnings about surveillance and political persecution. Four new forecasts go on the tracker. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8372204,
+  "length": 2511908,
   "duration": "00:06:59",
   "guid": "x-briefing-2026-12-05",
-  "pubDate": "Sat, 05 Dec 2026 06:00:00 -0700"
+  "pubDate": "Sat, 05 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-04",
@@ -108,7 +120,8 @@
   "duration": "00:06:57",
   "guid": "x-briefing-2026-12-04",
   "pubDate": "Fri, 04 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-04.mp3"
  },
  {
   "date": "2026-12-03",
