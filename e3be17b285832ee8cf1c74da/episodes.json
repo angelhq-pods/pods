@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-20",
+  "key": "weekly-2026-12-20",
+  "file": "x-briefing-weekly-2026-12-20.mp3",
+  "title": "Weekly X Recap \u2014 Dec 20, 2026",
+  "description": "A week told as a story, from \"betrayal\" to Christmas: a rare veto override that split old friends, anger that turned on its own side, and a step back from politics. Plus a market slide that turned into a rally, a famous investor's will, and a running thread on faith, family and health. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 9516044,
+  "duration": "00:07:56",
+  "guid": "x-briefing-weekly-2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 07:30:00 -0700"
+ },
+ {
+  "date": "2026-12-20",
   "key": "2026-12-20",
   "file": "x-briefing-2026-12-20.mp3",
   "title": "X Briefing \u2014 Dec 20, 2026",
@@ -108,7 +119,8 @@
   "duration": "00:06:59",
   "guid": "x-briefing-2026-12-05",
   "pubDate": "Sat, 05 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-05.mp3"
  },
  {
   "date": "2026-12-04",

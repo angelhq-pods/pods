@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:32:45 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:33:07 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Weekly X Recap — Dec 20, 2026</title>
+      <description>A week told as a story, from "betrayal" to Christmas: a rare veto override that split old friends, anger that turned on its own side, and a step back from politics. Plus a market slide that turned into a rally, a famous investor's will, and a running thread on faith, family and health. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A week told as a story, from "betrayal" to Christmas: a rare veto override that split old friends, anger that turned on its own side, and a step back from politics. Plus a market slide that turned into a rally, a famous investor's will, and a running thread on faith, family and health. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-20.mp3" length="9516044" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-weekly-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 07:30:00 -0700</pubDate>
+      <itunes:duration>00:07:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 20, 2026</title>
       <description>A quieter Saturday across the feeds, shaped by faith, fatherhood, and a sudden political flare-up over a Phoenix conference speech and foreign lobbying. We also cover a major stablecoin burn tied to Iran, newly minted tech millionaires reshaping California's coastal real estate market, a high-profile Oregon acquittal, and a reversal in Minnesota's holiday calendar fight. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
