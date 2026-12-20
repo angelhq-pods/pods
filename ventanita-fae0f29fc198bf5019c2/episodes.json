@@ -1,5 +1,168 @@
 [
  {
+  "date": "2026-12-20",
+  "kind": "diario",
+  "title": "Domingo 20 de diciembre: el \"infierno en la tierra\" de Díaz-Canel, Rubio y el temblor del Oriente",
+  "summary": "Titulares: Díaz-Canel dice al cerrar la Asamblea Nacional que cualquier invasor encontrará \"el infierno en la tierra\", pero mantiene abierta la puerta al diálogo (CiberCuba, Diario de Cuba, Cubadebate); Marco Rubio dice que Cuba es un \"Estado fallido\" y que Washington hará todo lo posible para acelerar el cambio (Martí Noticias, CiberCuba); DeSantis duda de una intervención militar (CiberCuba); Silvio Rodríguez firma la carta de los cineastas por el estudiante de la EICTV (Diario de Cuba); la Asamblea aprueba la creación del IVA (14ymedio) y expertos cuestionan las leyes aprobadas (Martí Noticias); el pronóstico de apagones de hoy (Cubadebate). En Oriente: un sismo de magnitud 4,8 cerca de Chivirico que se sintió también en Holguín (CiberCuba, Cubadebate) y los 104 años de la FEU en Holguín (¡Ahora!). Después, el chisme de la cocina (Industriales gana 5-4 y queda a un triunfo del título, Davisleydi Velazco fuera de la lista del INDER, el Papá Noel de Belascoaín, las candidatas a palabra del año, el lanzamiento de Starship, Aly Sánchez, el balance de salud de Holguín), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Declaraciones de Ron DeSantis en PBS dudando del éxito de una intervención militar en Cuba: según CiberCuba; una sola fuente consultada.",
+   "Parámetros del sismo de magnitud 4,8 del sábado por la noche: preliminares, porque solo lo registraron dos estaciones sismológicas (CENAIS).",
+   "Que el sismo se sintiera también en Guantánamo: según testimonios en redes recogidos por Cubadebate."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Díaz-Canel promete «el infierno en la tierra» ante posible agresión de EE.UU.",
+    "url": "https://www.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Díaz-Canel amenaza con 'el infierno en la tierra' si EEUU invade Cuba",
+    "url": "https://diariodecuba.com/cuba/1797766220_70357.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel en la Asamblea Nacional: “Aquí nacimos, aquí crecimos y aquí moriremos”",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/19/diaz-canel-en-la-asamblea-nacional-aqui-nacimos-aqui-crecimos-y-aqui-moriremos/"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por el gobierno de EE. UU.)",
+    "title": "Rubio: EEUU hará todo lo posible para acelerar el cambio en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/rubio-eeuu-har%C3%A1-todo-lo-posible-para-acelerar-el-cambio-en-cuba/488179.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Marco Rubio dice que Cuba tiene que cambiar: «Nuestra esperanza es que lo haga ahora»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348727-marco-rubio-dice-cuba-tiene-cambiar-nuestra"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Ron DeSantis pone en duda el éxito de una intervención militar en Cuba y plantea una alternativa",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e129488-s27061-nid348744-ron-desantis-duda-intervencion-militar-eeuu-tenga"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Silvio Rodríguez suscribe la carta de los cineastas contra la represión en la EICTV",
+    "url": "https://diariodecuba.com/cultura/1797762472_70356.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Los diputados aprueban la creación del IVA",
+    "url": "https://www.14ymedio.com/cuba/diputados-aprueban-creacion-iva-pese_1_1134703.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiada por el gobierno de EE. UU.)",
+    "title": "Expertos cuestionan impacto real de las leyes aprobadas por la Asamblea Nacional en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/488174.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial), nota de la Unión Eléctrica",
+    "title": "Unión Eléctrica estima 1726 MW de afectación para la máxima demanda de hoy",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/20/union-electrica-estima-1726-mw-de-afectacion-para-la-maxima-demanda-de-hoy"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El sismo de este sábado tuvo magnitud de 4.8 y epicentro en Guamá, Santiago de Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348726-sismo-este-sabado-tuvo-magnitud-48-epicentro-guama"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Reportan sismo perceptible en varias provincias del oriente cubano",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/19/reportan-sismo-perceptible-en-varias-provincias-del-oriente-cubano"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín celebra aniversario 104 de la FEU",
+    "url": "https://www.ahora.cu/es/holguin/27912-holguin-celebra-aniversario-104-de-la-feu"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Industriales a un paso de la corona: Vencieron 5-4 al equipo de Las Tunas",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/19/industriales-a-un-paso-de-la-corona-vencieron-5-4-al-equipo-de-las-tunas/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Tercera del mundo y fuera de la lista de atletas del año en Cuba: Davisleydi Velazco responde al INDER",
+    "url": "https://www.cibercuba.com/noticias/2026-12-19-u1-e74-s27061-nid348670-tercera-mundo-fuera-lista-atletas-ano-cuba-davisleydi"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "A Papá Noel se le atragantó la Navidad cubana",
+    "url": "https://www.14ymedio.com/cuba/papa-noel-le-atraganto-navidad_1_1134699.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Cuál será la palabra del año 2026 en Cuba? Estas son las 12 candidatas",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e135253-s27061-nid348742-cual-sera-palabra-ano-2026-cuba-estas-son-12"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Starship despega este domingo: a qué hora mirar al cielo desde Cuba y en qué provincias podría verse el cohete",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e129488-s27061-nid348739-starship-despega-este-domingo-hora-mirar-al-cielo"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Aly Sánchez y Roberto Balmaseda enamoran con su antes y después",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u208487-e208487-s27065-nid348719-perdiendo-nuestras-caras-bebes-juntos-aly"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«La de la rodilla partida para la tercera planta»: Cubana hace reír a todos al comparar una radiografía en Cuba y España",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u208487-e208487-s27065-nid348716-rodilla-partida-tercera-planta-cubana-hace-reir"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Para las batas blancas no hay rendición",
+    "url": "https://www.ahora.cu/es/holguin/27909-para-las-batas-blancas-no-hay-rendicion"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:47",
+    "name": "Titulares: el infierno en la tierra, Rubio y el temblor del Oriente"
+   },
+   {
+    "t": "05:01",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:31",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:24",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:38",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-20",
+  "file": "ventanita-2026-12-20.mp3",
+  "length": 16036844,
+  "duration": "00:13:22",
+  "guid": "ventanita-2026-12-20",
+  "pubDate": "Sun, 20 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-19",
   "kind": "diario",
   "title": "Sábado 19 de diciembre: Trump y lo \"muy dramático\", nuevas sanciones y la final de la pelota empatada",
@@ -3539,10 +3702,11 @@
   ],
   "key": "2026-12-05",
   "file": "ventanita-2026-12-05.mp3",
-  "length": 16254284,
+  "length": 4876460,
   "duration": "00:13:33",
   "guid": "ventanita-2026-12-05",
-  "pubDate": "Sat, 05 Dec 2026 08:45:00 -0700"
+  "pubDate": "Sat, 05 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-05",
@@ -3713,10 +3877,11 @@
   ],
   "key": "semanal-2026-12-05",
   "file": "ventanita-semanal-2026-12-05.mp3",
-  "length": 19056524,
+  "length": 5717132,
   "duration": "00:15:53",
   "guid": "ventanita-semanal-2026-12-05",
-  "pubDate": "Sat, 05 Dec 2026 08:00:00 -0700"
+  "pubDate": "Sat, 05 Dec 2026 08:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-04",
