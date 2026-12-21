@@ -1,5 +1,189 @@
 [
  {
+  "date": "2026-12-21",
+  "kind": "diario",
+  "title": "Lunes 21 de diciembre: Cuba dice estar lista para dialogar, el Congreso y el hambre, e Industriales busca hoy el título",
+  "summary": "Titulares: el embajador cubano ante la ONU, Ernesto Soberón, dice que La Habana está lista para un diálogo en igualdad de condiciones y niega que dirigentes piensen huir (Diario de Cuba, Al Jazeera); el senador Jack Reed dice que Trump necesita autorización del Congreso para una acción militar en Cuba (Diario de Cuba, CNN, Washington Post), congresistas demócratas rechazan un ataque (Cubadebate) y Rick Scott advierte sobre Raúl Castro (CiberCuba, una sola fuente); el plan del Programa Mundial de Alimentos para Cuba solo tiene el 27,9 % de su presupuesto (Diario de Cuba, CiberCuba); el huevo a 250 pesos (14ymedio); apagones: 1 620 MW previstos en el pico (Unión Eléctrica vía CiberCuba y Directorio Cubano) y corte de gas manufacturado en cinco municipios de La Habana (CiberCuba, Cubadebate). En Oriente: Florida Straits Express planea escalas que incluyen la región de Holguín (14ymedio). Después, el chisme de la cocina (Industriales busca hoy el título en Las Tunas, cubanos varados en Cancún, Liuba María Hevia recuerda a Teresita Fernández, Milenita, un libro sobre Fidel Castro, y en Holguín el Gran Premio de canto lírico y el Encuentro de la Décima Escrita), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Declaraciones de Rick Scott de que Raúl Castro será arrestado y de que EE. UU. actuará en un plazo de 12 meses: según CiberCuba; una sola fuente consultada.",
+   "Número de pasajeros cubanos varados en Cancún: unos 70 según CiberCuba y el testimonio de Otto Ortiz; 68 según medios mexicanos.",
+   "Público de entre 17 y 20 personas en la presentación del libro sobre Fidel Castro: estimación de CiberCuba a partir de las fotos del acto; una sola fuente.",
+   "Escalas previstas por Florida Straits Express, incluida la región de Holguín: en planificación; los puertos se están confirmando con las autoridades marítimas cubanas (14ymedio)."
+  ],
+  "sources": [
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Bajo presión máxima, La Habana reitera que está abierta al diálogo con EEUU",
+    "url": "https://diariodecuba.com/cuba/1797807627_70359.html"
+   },
+   {
+    "outlet": "Al Jazeera (internacional)",
+    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+    "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Puede Trump intervenir en Cuba sin aval del Congreso? Esto dicen senadores",
+    "url": "https://diariodecuba.com/cuba/1797835717_70362.html"
+   },
+   {
+    "outlet": "CNN (internacional)",
+    "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+    "url": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba"
+   },
+   {
+    "outlet": "The Washington Post (internacional)",
+    "title": "Top Democrat says Trump needs Congress’s approval for any military action in Cuba",
+    "url": "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Varios congresistas estadounidenses rechazan un ataque contra Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/varios-congresistas-estadounidenses-rechazan-un-ataque-contra-cuba/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Rick Scott advierte que Raúl Castro será arrestado en los próximos 12 meses si no deja Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348822-rick-scott-advierte-raul-castro-sera-arrestado"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La ONU no cuenta ni con el 30% de los fondos que requiere su plan para mitigar el hambre en Cuba",
+    "url": "https://diariodecuba.com/cuba/1797863319_70367.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Ayuda alimentaria a Cuba: quién la reparte, a quién le llega y cuánto dinero falta",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199370-s27061-nid348818-ayuda-alimentaria-cuba-quien-reparte-quien-le-llega"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Una Navidad sin ensalada fría y un cumpleaños sin cake",
+    "url": "https://www.14ymedio.com/cuba/navidad-ensalada-fria-cumpleanos-cake_1_1134727.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Parte del SEN: prevé 1.620 MW de afectación en el pico | 21 dic 2026",
+    "url": "https://www.cibercuba.com/apagones/sen/partes/2026/12/21/"
+   },
+   {
+    "outlet": "Directorio Cubano (independiente)",
+    "title": "Apagones en Cuba: prevén 1 620 MW de afectación en el pico del 21 de diciembre",
+    "url": "https://www.directoriocubano.info/noticias/apagones-cuba-21-diciembre-2026-actualizacion-20261221/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Corte total del gas manufacturado dejará sin servicio a cinco municipios de La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348789-corte-total-gas-manufacturado-dejara-servicio-cinco"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Parada de la planta de Gas Manufacturado interrumpirá el servicio en cinco municipios de La Habana",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/20/parada-de-la-planta-de-gas-manufacturado-interrumpira-el-servicio-en-cinco-municipios-de-la-habana/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Florida Straits Express anuncia un servicio a varios puertos de Cuba",
+    "url": "https://www.14ymedio.com/cuba/anuncian-servicio-envio-combustible-cuba_1_1134733.html"
+   },
+   {
+    "outlet": "JIT (oficial, deportes)",
+    "title": "Leones a un rugido y Leñadores por el hachazo de la remontada",
+    "url": "https://www.jit.cu/leones-a-un-rugido-y-lenadores-por-el-hachazo-de-la-remontada/"
+   },
+   {
+    "outlet": "OnCubaNews (independiente)",
+    "title": "Industriales, a un paso del título en la Serie Nacional",
+    "url": "https://oncubanews.com/deportes/beisbol/industriales-a-un-paso-del-titulo-en-la-serie-nacional/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Industriales va por la corona del béisbol cubano",
+    "url": "https://www.prensa-latina.cu/2026/12/21/industriales-va-por-la-corona-del-beisbol-cubano/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Embajada de Cuba en México se pronuncia sobre los pasajeros cubanos varados en Cancún",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e74-s27061-nid348828-embajada-cuba-mexico-pronuncia-pasajeros-cubanos-varados"
+   },
+   {
+    "outlet": "SDP Noticias (México)",
+    "title": "Embajada de Cuba interviene por 68 pasajeros varados de Viva Aerobus en Cancún",
+    "url": "https://www.sdpnoticias.com/internacional/embajada-de-cuba-interviene-por-68-pasajeros-varados-de-viva-aerobus-en-cancun/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Liuba María Hevia recuerda a Teresita Fernández a 96 años de su nacimiento: «Nadie como ella»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208512-s27061-nid348805-liuba-maria-hevia-recuerda-teresita-fernandez-96"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«¿Ahora ser feliz es ser ridícula?»: Milenita planta cara a quienes la insultan en redes",
+    "url": "https://www.cibercuba.com/noticias/2026-12-20-u208487-e208487-s27065-nid348723-ahora-ser-feliz-ser-ridicula-milenita-planta"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Un libro más sobre Fidel Castro en una isla casi sin comida ni papel",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e209395-s27061-nid348813-cuba-hay-papel-propaganda-detiene-reeditan-libro"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Joven talento se alza con Gran Premio de canto lírico en Holguín",
+    "url": "https://www.ahora.cu/es/cultura/27919-joven-talento-se-alza-con-gran-premio-de-canto-lirico-en-holguin"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín celebra segunda edición del Encuentro de la Décima Escrita",
+    "url": "https://www.ahora.cu/es/cultura/27917-holguin-celebra-segunda-edicion-del-encuentro-de-la-decima-escrita"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:52",
+    "name": "Titulares: diálogo, el Congreso y el hambre"
+   },
+   {
+    "t": "05:25",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:33",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:31",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:43",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-21",
+  "file": "ventanita-2026-12-21.mp3",
+  "length": 16102124,
+  "duration": "00:13:25",
+  "guid": "ventanita-2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-20",
   "kind": "diario",
   "title": "Domingo 20 de diciembre: el \"infierno en la tierra\" de Díaz-Canel, Rubio y el temblor del Oriente",
@@ -3503,10 +3687,11 @@
   ],
   "key": "2026-12-06",
   "file": "ventanita-2026-12-06.mp3",
-  "length": 16664684,
+  "length": 4999580,
   "duration": "00:13:53",
   "guid": "ventanita-2026-12-06",
-  "pubDate": "Sun, 06 Dec 2026 08:45:00 -0700"
+  "pubDate": "Sun, 06 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-06",
@@ -3675,10 +3860,11 @@
   ],
   "key": "semanal-2026-12-06",
   "file": "ventanita-semanal-2026-12-06.mp3",
-  "length": 19490444,
-  "duration": "00:16:14",
+  "length": 5847380,
+  "duration": "00:16:15",
   "guid": "ventanita-semanal-2026-12-06",
-  "pubDate": "Sun, 06 Dec 2026 08:00:00 -0700"
+  "pubDate": "Sun, 06 Dec 2026 08:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-05",
