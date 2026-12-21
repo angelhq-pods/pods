@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-21",
+  "key": "2026-12-21",
+  "file": "x-briefing-2026-12-21.mp3",
+  "title": "X Briefing \u2014 Dec 21, 2026",
+  "description": "A quieter pre-Christmas Sunday broke open after a Saturday Night Live closing plea for AI guardrails was quickly echoed by Senate Democrats, right on the heels of an overnight AI chip export vote and the end of Congress's 65-year defense bill streak. We also unpack a childhood cancer survivor using AI to beat an infertility verdict, a new $99 open-source mobile OS, the multibillion-dollar boom in virtual trading card pack rips, and fresh debate over whether Satoshi Nakamoto's early Bitcoin will ever move. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 9521804,
+  "duration": "00:07:56",
+  "guid": "x-briefing-2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-20",
   "key": "weekly-2026-12-20",
   "file": "x-briefing-weekly-2026-12-20.mp3",
@@ -93,10 +104,11 @@
   "file": "x-briefing-weekly-2026-12-06.mp3",
   "title": "Weekly X Recap \u2014 Dec 6, 2026",
   "description": "A week told as a story: a government warning about encryption that turned into a four-day crypto crash, the hunt for someone to blame, and two very different ways of buying the panic. Then a famous investor's death and a week of thinking about legacy and giving, plus a darker political mood answered with faith. Plus which tracked predictions resolved and what to watch next week. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 9190604,
+  "length": 2757500,
   "duration": "00:07:40",
   "guid": "x-briefing-weekly-2026-12-06",
-  "pubDate": "Sun, 06 Dec 2026 07:30:00 -0700"
+  "pubDate": "Sun, 06 Dec 2026 07:30:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-06",
@@ -104,10 +116,11 @@
   "file": "x-briefing-2026-12-06.mp3",
   "title": "X Briefing \u2014 Dec 6, 2026",
   "description": "Day four of the crypto-cryptography scare: Bitcoin sets a new low, AI labs confirm weaknesses in some encryption, a famous author sells out, and bulls call it the bottom. Also: a firing-squad execution reignites a due-process debate, a subway killing and media coverage, holiday giving versus charity fraud, and a tracked prediction that just failed. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8079884,
+  "length": 2424212,
   "duration": "00:06:44",
   "guid": "x-briefing-2026-12-06",
-  "pubDate": "Sun, 06 Dec 2026 06:00:00 -0700"
+  "pubDate": "Sun, 06 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-05",

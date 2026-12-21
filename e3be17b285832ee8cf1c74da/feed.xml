@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:33:07 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:35:19 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 21, 2026</title>
+      <description>A quieter pre-Christmas Sunday broke open after a Saturday Night Live closing plea for AI guardrails was quickly echoed by Senate Democrats, right on the heels of an overnight AI chip export vote and the end of Congress's 65-year defense bill streak. We also unpack a childhood cancer survivor using AI to beat an infertility verdict, a new $99 open-source mobile OS, the multibillion-dollar boom in virtual trading card pack rips, and fresh debate over whether Satoshi Nakamoto's early Bitcoin will ever move. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A quieter pre-Christmas Sunday broke open after a Saturday Night Live closing plea for AI guardrails was quickly echoed by Senate Democrats, right on the heels of an overnight AI chip export vote and the end of Congress's 65-year defense bill streak. We also unpack a childhood cancer survivor using AI to beat an infertility verdict, a new $99 open-source mobile OS, the multibillion-dollar boom in virtual trading card pack rips, and fresh debate over whether Satoshi Nakamoto's early Bitcoin will ever move. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-21.mp3" length="9521804" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:07:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Weekly X Recap — Dec 20, 2026</title>
       <description>A week told as a story, from "betrayal" to Christmas: a rare veto override that split old friends, anger that turned on its own side, and a step back from politics. Plus a market slide that turned into a rally, a famous investor's will, and a running thread on faith, family and health. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -107,7 +118,7 @@
       <title>Weekly X Recap — Dec 6, 2026</title>
       <description>A week told as a story: a government warning about encryption that turned into a four-day crypto crash, the hunt for someone to blame, and two very different ways of buying the panic. Then a famous investor's death and a week of thinking about legacy and giving, plus a darker political mood answered with faith. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A week told as a story: a government warning about encryption that turned into a four-day crypto crash, the hunt for someone to blame, and two very different ways of buying the panic. Then a famous investor's death and a week of thinking about legacy and giving, plus a darker political mood answered with faith. Plus which tracked predictions resolved and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-06.mp3" length="9190604" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-06.mp3" length="2757500" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-weekly-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 07:30:00 -0700</pubDate>
       <itunes:duration>00:07:40</itunes:duration>
@@ -118,7 +129,7 @@
       <title>X Briefing — Dec 6, 2026</title>
       <description>Day four of the crypto-cryptography scare: Bitcoin sets a new low, AI labs confirm weaknesses in some encryption, a famous author sells out, and bulls call it the bottom. Also: a firing-squad execution reignites a due-process debate, a subway killing and media coverage, holiday giving versus charity fraud, and a tracked prediction that just failed. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>Day four of the crypto-cryptography scare: Bitcoin sets a new low, AI labs confirm weaknesses in some encryption, a famous author sells out, and bulls call it the bottom. Also: a firing-squad execution reignites a due-process debate, a subway killing and media coverage, holiday giving versus charity fraud, and a tracked prediction that just failed. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-06.mp3" length="8079884" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-06.mp3" length="2424212" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:44</itunes:duration>
