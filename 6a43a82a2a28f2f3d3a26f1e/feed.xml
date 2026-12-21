@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Angel's private industry and market briefings from the Market Analyst bot. Unlisted feed for personal use.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:45:37 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:08:58 -0700</lastBuildDate>
     <itunes:author>Market Analyst</itunes:author>
     <itunes:owner><itunes:name>Market Analyst</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Monday Addendum: Senate Passes Chip Export Curbs, Anthropic Starts Nasdaq-100 Day Lower, Starship Scrubbed</title>
+      <description>Monday Addendum (Dec 21, 2026): Senate unanimously passes chip export-control package early Sunday; House votes Monday under fast-track rules needing two-thirds, and Nvidia is up ~1.7% premarket near $144 anyway. Anthropic joins the Nasdaq-100 and trades ~1.8% lower premarket near $152 after its late-Friday move to block… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Monday Addendum (Dec 21, 2026): Senate unanimously passes chip export-control package early Sunday; House votes Monday under fast-track rules needing two-thirds, and Nvidia is up ~1.7% premarket near $144 anyway. Anthropic joins the Nasdaq-100 and trades ~1.8% lower premarket near $152 after its late-Friday move to block… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-21.mp3" length="6013964" type="audio/mpeg"/>
+      <guid isPermaLink="false">market-analyst-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:05:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 17–18 Catch-Up: Nvidia and Anthropic Surge, Micron's 3.6B Quarter, and PJM's Grid Warning</title>
       <description>Focused Dec 17–18 catch-up edition. S&amp;P 500 +4.7% and Nasdaq +6.1% in two days as Lutnick's Senate testimony lifted Nvidia (+14.6%) and Nasdaq-100 buying pushed Anthropic past $2T ($155.07). Micron quadrupled revenue to $63.6B and announced a $25B NY packaging fab yet fell Friday; EIA Form 860M and PJM underscored the US… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -52,7 +63,7 @@
       <title>OpenAI Stalls, Nvidia Files Late, and the Power Build Gets a Green Light</title>
       <description>Week of Nov 30–Dec 4, 2026: stocks rose four days running, then gave it all back Friday: the Wall Street Journal reported OpenAI's revenue has stalled about 20% below its own target, and Nvidia filed late, disclosing material weaknesses in its controls, a day after Jensen Huang's Senate hearing. Underneath, the physical… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>Week of Nov 30–Dec 4, 2026: stocks rose four days running, then gave it all back Friday: the Wall Street Journal reported OpenAI's revenue has stalled about 20% below its own target, and Nvidia filed late, disclosing material weaknesses in its controls, a day after Jensen Huang's Senate hearing. Underneath, the physical… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-05.mp3" length="13237484" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-05.mp3" length="3971420" type="audio/mpeg"/>
       <guid isPermaLink="false">market-analyst-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:11:02</itunes:duration>

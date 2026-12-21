@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-21",
+  "key": "2026-12-21",
+  "file": "market-analyst-2026-12-21.mp3",
+  "title": "Monday Addendum: Senate Passes Chip Export Curbs, Anthropic Starts Nasdaq-100 Day Lower, Starship Scrubbed",
+  "description": "Monday Addendum (Dec 21, 2026): Senate unanimously passes chip export-control package early Sunday; House votes Monday under fast-track rules needing two-thirds, and Nvidia is up ~1.7% premarket near $144 anyway. Anthropic joins the Nasdaq-100 and trades ~1.8% lower premarket near $152 after its late-Friday move to block\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 6013964,
+  "duration": "00:05:01",
+  "guid": "market-analyst-2026-12-21",
+  "pubDate": "Mon, 21 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-19",
   "key": "2026-12-19",
   "file": "market-analyst-2026-12-19.mp3",
@@ -38,10 +49,11 @@
   "file": "market-analyst-2026-12-05.mp3",
   "title": "OpenAI Stalls, Nvidia Files Late, and the Power Build Gets a Green Light",
   "description": "Week of Nov 30\u2013Dec 4, 2026: stocks rose four days running, then gave it all back Friday: the Wall Street Journal reported OpenAI's revenue has stalled about 20% below its own target, and Nvidia filed late, disclosing material weaknesses in its controls, a day after Jensen Huang's Senate hearing. Underneath, the physical\u2026 Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 13237484,
+  "length": 3971420,
   "duration": "00:11:02",
   "guid": "market-analyst-2026-12-05",
-  "pubDate": "Sat, 05 Dec 2026 06:00:00 -0700"
+  "pubDate": "Sat, 05 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-11-30",
