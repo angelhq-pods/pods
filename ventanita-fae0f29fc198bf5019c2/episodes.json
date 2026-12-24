@@ -194,6 +194,137 @@
   "pubDate": "Thu, 24 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-22",
+  "kind": "diario",
+  "title": "Martes 22 de diciembre: ejercicios militares de EE. UU. cerca de Cuba, apagones y un séptimo juego en Las Tunas",
+  "summary": "Titulares: el Comando Sur confirma ejercicios militares marítimos y anfibios cerca de Cuba y de Guantánamo (CiberCuba, Diario de Cuba, citando a Reuters y CNN), y el envío de cientos de soldados, la mayoría marines, a Guantánamo (Diario de Cuba, citando a ABC News); el congresista Gregory Meeks califica de ilegal e innecesaria una operación militar contra Cuba (Prensa Latina, Diario de Cuba); México pide evitar una intervención militar (Cubadebate) y China rechaza nuevas sanciones (Cubadebate); apagones: 1 490 MW previstos en el pico de hoy (Unión Eléctrica vía ClickCuba y CiberCuba); un padre de un preso del 11J dice que el indulto ha sido un insulto (Diario de Cuba, OCDH); 65 años del fin de la Campaña de Alfabetización (Prensa Latina, Granma). En Oriente: Las Tunas gana 13-9 y fuerza el séptimo juego de la final (Cubadebate). Después, el chisme de la cocina (el séptimo juego de esta noche, Omara Portuondo quiere volver a Japón, Arturo O'Farrill en la UNEAC, los 40 años de la editorial Betania en Miami, e inundaciones en Baracoa), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Que el envío de cientos de soldados a Guantánamo forme parte de la campaña de presión para sacar del poder a los dirigentes cubanos: dicho por una de las fuentes citadas por ABC News, según Diario de Cuba; un funcionario del Departamento de Defensa lo calificó de rutina."
+  ],
+  "sources": [
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Comando Sur confirma ejercicios militares marítimos y anfibios cerca de Cuba y Guantánamo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348910-comando-sur-confirma-ejercicios-militares-maritimos"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "EEUU manda cientos de marines a Guantánamo. ¿Rutina o más presión sobre La Habana?",
+    "url": "https://diariodecuba.com/cuba/1797922700_70377.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'Más que un indulto, un insulto': ¿Acabaron las excarcelaciones de presos políticos cubanos?",
+    "url": "https://diariodecuba.com/derechos-humanos/1797943079_70381.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Síntesis de Cuba, martes 22 de diciembre de 2026",
+    "url": "https://www.prensa-latina.cu/2026/12/22/sintesis-de-cuba-630/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "México llama a evitar intervención militar en Cuba y exige el fin del bloqueo energético",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/mexico-llama-a-evitar-intervencion-militar-en-cuba-y-exige-el-fin-del-bloqueo-energetico/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "China rechaza nuevas sanciones de EE.UU. contra empresas y personas vinculadas a Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/china-rechaza-nuevas-sanciones-de-ee-uu-contra-empresas-y-personas-vinculadas-a-cuba/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Las Tunas resucita en su Bosque Encantado y fuerza el séptimo juego",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/las-tunas-resucita-en-su-bosque-encantado-y-fuerza-el-septimo-juego/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Arturo O'Farrill compartirá en la UNEAC sobre jazz latino y afrocubano",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/arturo-ofarrill-compartira-en-la-uneac-sobre-jazz-latino-y-afrocubano/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Inundaciones en zonas bajas de Baracoa por intensas lluvias",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/inundaciones-en-zonas-bajas-de-baracoa-por-intensas-lluvias/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Permanecerá encendida la llama de la Educación",
+    "url": "http://www.granma.cu/cuba/2026-12-22/permanecera-encendida-la-llama-de-la-educacion"
+   },
+   {
+    "outlet": "ClickCuba (independiente)",
+    "title": "La UNE prevé 1.490 MW de afectación por apagones este martes en Cuba",
+    "url": "https://click-cuba.com/2026/12/22/la-une-preve-1-490-mw-de-afectacion-por-apagones-este-martes-en-cuba/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "SEN previó una afectación de 1.490 MW en el pico, 22 dic 2026",
+    "url": "https://www.cibercuba.com/apagones/2026/12/22/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Omara Portuondo quiere regresar a Japón a sus 96 años: «Su segunda patria»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199291-s27315-nid348859-omara-portuondo-quiere-regresar-japon-sus-96-anos"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Cafecito informativo del martes 22 de diciembre de 2026",
+    "url": "https://www.14ymedio.com/blogs/cafecito-informativo/cuba-inseguridad-militarizacion-visados-sulmira-martinez_132_1134822.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Editorial Betania celebra en Miami 40 años al servicio de la literatura cubana e hispanoamericana",
+    "url": "https://www.14ymedio.com/cartelera/editorial-betania-40-aniversario-miami_1_1134725.html"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:52",
+    "name": "Titulares: ejercicios cerca de Cuba, apagones e indultos"
+   },
+   {
+    "t": "05:17",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:22",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:07",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "11:10",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-22",
+  "file": "ventanita-2026-12-22.mp3",
+  "length": 14238764,
+  "duration": "00:11:52",
+  "guid": "ventanita-2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-21",
   "kind": "diario",
   "title": "Lunes 21 de diciembre: Cuba dice estar lista para dialogar, el Congreso y el hambre, e Industriales busca hoy el título",
@@ -3379,7 +3510,8 @@
   "duration": "00:13:28",
   "guid": "ventanita-2026-12-09",
   "pubDate": "Wed, 09 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-09.mp3"
  },
  {
   "date": "2026-12-08",
@@ -3545,7 +3677,8 @@
   "duration": "00:13:36",
   "guid": "ventanita-2026-12-08",
   "pubDate": "Tue, 08 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-08.mp3"
  },
  {
   "date": "2026-12-07",
@@ -3722,7 +3855,8 @@
   "duration": "00:13:44",
   "guid": "ventanita-2026-12-07",
   "pubDate": "Mon, 07 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-07.mp3"
  },
  {
   "date": "2026-12-06",
