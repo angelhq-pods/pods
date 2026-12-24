@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:40:55 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:44:59 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Thu Dec 24, 2026: "Emotion over actions"</title>
+      <description>A quieter pre-Christmas Eve brought a surge of 2.3 million Trump Accounts claimed in 48 hours, sharp debate after news that Warren Buffett declined to anchor the program, and federal court rulings blocking New York City's delivery-driver law and Somali refugee deportations. We also cover a prominent DeFi founder's reported leverage wipeout, San Francisco's record $2.21 million median home price, and two major year-end stock and chipmaker predictions graded on Christmas Eve's official close. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A quieter pre-Christmas Eve brought a surge of 2.3 million Trump Accounts claimed in 48 hours, sharp debate after news that Warren Buffett declined to anchor the program, and federal court rulings blocking New York City's delivery-driver law and Somali refugee deportations. We also cover a prominent DeFi founder's reported leverage wipeout, San Francisco's record $2.21 million median home price, and two major year-end stock and chipmaker predictions graded on Christmas Eve's official close. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-24.mp3" length="6852524" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:05:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Wed Dec 23, 2026: "SpaceX and forget it"</title>
       <description>A historic Starship double catch and Anthropic's release of 222 Claude cryptography notes sent space and crypto timelines surging, pushing Bitcoin back above $48,000 as quantum-hack fears cooled. We also cover Fannie Mae and Freddie Mac joining the Trump Accounts employer match, a disputed deal over the Red Cross's Washington headquarters, a $188 million crypto-treasury pay package, and tributes following the passing of Clint Eastwood. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
