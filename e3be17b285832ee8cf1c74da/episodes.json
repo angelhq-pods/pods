@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-22",
+  "key": "2026-12-22",
+  "file": "x-briefing-2026-12-22.mp3",
+  "title": "Tue Dec 22, 2026: \"Thank you, Santa Musk\"",
+  "description": "A pre-Christmas Monday united X around a single headline as SpaceX shares began hitting millions of children's Trump Accounts ahead of schedule. We also unpack the conservative brawl over proposed federal childcare rules for stay-at-home parents, an Oregon retrial acquittal, a Wall Street Journal test where AI stock-trading agents lost a third of their stake, why enterprise fears of AI vendor lock-in may be delaying white-collar layoffs, and a fresh prediction grade on the S&P 500. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8006444,
+  "duration": "00:06:40",
+  "guid": "x-briefing-2026-12-22",
+  "pubDate": "Tue, 22 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-21",
   "key": "2026-12-21",
   "file": "x-briefing-2026-12-21.mp3",
@@ -71,10 +82,11 @@
   "file": "x-briefing-2026-12-09.mp3",
   "title": "X Briefing \u2014 Dec 9, 2026",
   "description": "New York's mayor rallies for an $8 billion tax-the-rich plan, and the debate turns to who really pays and whether wealth leaves the city. A Cloudflare outage rumor spreads a day after its CEO questioned Bitcoin's security, while Apple suffers a real outage. Also: a $730 million health-insurance fraud case, faith and parenting reflections, a graded metals-and-Bitcoin bottom call, and the Fed decision due today. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8213804,
+  "length": 2464388,
   "duration": "00:06:51",
   "guid": "x-briefing-2026-12-09",
-  "pubDate": "Wed, 09 Dec 2026 06:00:00 -0700"
+  "pubDate": "Wed, 09 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-08",
@@ -82,10 +94,11 @@
   "file": "x-briefing-2026-12-08.mp3",
   "title": "X Briefing \u2014 Dec 8, 2026",
   "description": "A collapsed megamerger between two rocket and car companies, and a debate over how much money is \"enough\" by forty and what wealth does to kids. Also: a court pausing the release of government aid files, outrage over a teen suspect's sentence limit in a subway killing, the first prediction-market insider trading trial, a hacked government payment system, and a planned pilgrimage to Mount Athos. Plus the latest on tracked predictions. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8047244,
+  "length": 2414276,
   "duration": "00:06:42",
   "guid": "x-briefing-2026-12-08",
-  "pubDate": "Tue, 08 Dec 2026 06:00:00 -0700"
+  "pubDate": "Tue, 08 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-07",
@@ -93,10 +106,11 @@
   "file": "x-briefing-2026-12-07.mp3",
   "title": "X Briefing \u2014 Dec 7, 2026",
   "description": "A quiet Sunday after a week of crypto panic: a saint's lesson about courage, a fight over whether New York's subway is safe for families, and why a famous acquitted Marine keeps coming up in politics talk. Also: U.S. stocks start trading nearly around the clock, a forecast that the Trump-style outsider era is over, and an unexpected argument about health and sleep. Plus the latest on tracked predictions. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 8367884,
+  "length": 2510612,
   "duration": "00:06:58",
   "guid": "x-briefing-2026-12-07",
-  "pubDate": "Mon, 07 Dec 2026 06:00:00 -0700"
+  "pubDate": "Mon, 07 Dec 2026 06:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-06",
@@ -108,7 +122,8 @@
   "duration": "00:07:40",
   "guid": "x-briefing-weekly-2026-12-06",
   "pubDate": "Sun, 06 Dec 2026 07:30:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-06.mp3"
  },
  {
   "date": "2026-12-06",
@@ -120,7 +135,8 @@
   "duration": "00:06:44",
   "guid": "x-briefing-2026-12-06",
   "pubDate": "Sun, 06 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-06.mp3"
  },
  {
   "date": "2026-12-05",
