@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:37:30 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:40:55 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Wed Dec 23, 2026: "SpaceX and forget it"</title>
+      <description>A historic Starship double catch and Anthropic's release of 222 Claude cryptography notes sent space and crypto timelines surging, pushing Bitcoin back above $48,000 as quantum-hack fears cooled. We also cover Fannie Mae and Freddie Mac joining the Trump Accounts employer match, a disputed deal over the Red Cross's Washington headquarters, a $188 million crypto-treasury pay package, and tributes following the passing of Clint Eastwood. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A historic Starship double catch and Anthropic's release of 222 Claude cryptography notes sent space and crypto timelines surging, pushing Bitcoin back above $48,000 as quantum-hack fears cooled. We also cover Fannie Mae and Freddie Mac joining the Trump Accounts employer match, a disputed deal over the Red Cross's Washington headquarters, a $188 million crypto-treasury pay package, and tributes following the passing of Clint Eastwood. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-23.mp3" length="6944684" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:05:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tue Dec 22, 2026: "Thank you, Santa Musk"</title>
       <description>A pre-Christmas Monday united X around a single headline as SpaceX shares began hitting millions of children's Trump Accounts ahead of schedule. We also unpack the conservative brawl over proposed federal childcare rules for stay-at-home parents, an Oregon retrial acquittal, a Wall Street Journal test where AI stock-trading agents lost a third of their stake, why enterprise fears of AI vendor lock-in may be delaying white-collar layoffs, and a fresh prediction grade on the S&amp;P 500. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>

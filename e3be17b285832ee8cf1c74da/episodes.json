@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-23",
+  "key": "2026-12-23",
+  "file": "x-briefing-2026-12-23.mp3",
+  "title": "Wed Dec 23, 2026: \"SpaceX and forget it\"",
+  "description": "A historic Starship double catch and Anthropic's release of 222 Claude cryptography notes sent space and crypto timelines surging, pushing Bitcoin back above $48,000 as quantum-hack fears cooled. We also cover Fannie Mae and Freddie Mac joining the Trump Accounts employer match, a disputed deal over the Red Cross's Washington headquarters, a $188 million crypto-treasury pay package, and tributes following the passing of Clint Eastwood. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 6944684,
+  "duration": "00:05:47",
+  "guid": "x-briefing-2026-12-23",
+  "pubDate": "Wed, 23 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-22",
   "key": "2026-12-22",
   "file": "x-briefing-2026-12-22.mp3",
@@ -86,7 +97,8 @@
   "duration": "00:06:51",
   "guid": "x-briefing-2026-12-09",
   "pubDate": "Wed, 09 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-09.mp3"
  },
  {
   "date": "2026-12-08",
@@ -98,7 +110,8 @@
   "duration": "00:06:42",
   "guid": "x-briefing-2026-12-08",
   "pubDate": "Tue, 08 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-08.mp3"
  },
  {
   "date": "2026-12-07",
@@ -110,7 +123,8 @@
   "duration": "00:06:58",
   "guid": "x-briefing-2026-12-07",
   "pubDate": "Mon, 07 Dec 2026 06:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-07.mp3"
  },
  {
   "date": "2026-12-06",
