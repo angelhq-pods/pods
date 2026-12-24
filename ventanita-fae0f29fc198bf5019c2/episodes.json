@@ -1,5 +1,199 @@
 [
  {
+  "date": "2026-12-24",
+  "kind": "diario",
+  "title": "Jueves 24 de diciembre, Nochebuena: Washington estudia opciones contra la cúpula cubana, la cena cara y los Leones campeones",
+  "summary": "Titulares: The Wall Street Journal informa que funcionarios de EE. UU. elaboran propuestas que van desde matar o capturar a altos dirigentes cubanos hasta destruir armas, en una fase inicial (Diario de Cuba, CiberCuba, OnCuba), y Hillary Clinton dice que Washington actuará contra Cuba en dos a cuatro semanas (Diario de Cuba, 14ymedio); legisladores de ambos partidos rechazan una acción militar (Diario de Cuba); Riabkov advierte a Washington contra medidas precipitadas (Cubadebate, CiberCuba) y Brasil repudia las declaraciones estadounidenses (Cubadebate); un buque de combate de EE. UU. al norte del oriente cubano (CiberCuba, una sola fuente). Nochebuena: la libra de puerco a unos 2 500 pesos (Diario de Cuba) y a 3 000 en Santiago de Cuba (CiberCuba); no hay ron para todos los núcleos en Sancti Spíritus y Villa Clara (14ymedio); familias que eligen entre Navidad y fin de año (EFE vía OnCuba); apagones: 1 020 MW previstos en el pico (Unión Eléctrica vía CiberCuba y Cubadebate); la Unión Rusa de la Industria de Turismo no ve razón para viajar a Cuba (Diario de Cuba). En Oriente: Holguín prepara su feria de fin de año del 27 de diciembre (¡Ahora!) y la empresa Victoria Plus dona insumos al hospital Lenin (¡Ahora!). Después, el chisme de la cocina (Industriales campeón de la 65 Serie Nacional tras 16 años, la caravana prevista en La Habana, Yasmani Tomás responde a sus críticos, La Diosa y Srta Dayana cantan juntas, liberaciones en Krome antes de Navidad, y Holguín gana la Copa Nacional de Boxeo escolar), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Presencia del buque de combate USS Minneapolis-Saint Paul al norte del oriente cubano: según CiberCuba, a partir de la cuenta GeoAntillas; una sola fuente consultada, y las autoridades de EE. UU. no han confirmado el propósito.",
+   "Propuestas de matar o capturar a altos dirigentes cubanos: según The Wall Street Journal, citado por Diario de Cuba, CiberCuba y OnCuba, con fuentes anónimas; las conversaciones estarían en fase inicial.",
+   "Plazo de dos a cuatro semanas para una acción de EE. UU. contra Cuba: pronóstico de Hillary Clinton (Diario de Cuba, 14ymedio); no precisó si se refería a una acción militar.",
+   "Caravana de Industriales por La Habana el 23 de diciembre: itinerario anunciado previamente (CiberCuba); no se confirmó su realización en los medios consultados."
+  ],
+  "sources": [
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Matar o capturar a altos funcionarios del régimen, entre las opciones que estudia EEUU sobre Cuba",
+    "url": "https://diariodecuba.com/cuba/1798109040_70412.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La peor Nochemala en Cuba, a no ser que…",
+    "url": "https://diariodecuba.com/cuba/1798113618_70414.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Unión Rusa de la Industria de Turismo: 'No vemos razón para que los turistas rusos vayan a Cuba ahora'",
+    "url": "https://diariodecuba.com/economia/1798121896_70416.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Qué podrá hacer Industriales en el béisbol internacional tras ganar la Serie Nacional de Cuba?",
+    "url": "https://diariodecuba.com/deportes/1798046236_70399.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Washington explora una salida al castrismo “desde dentro” del régimen",
+    "url": "https://www.14ymedio.com/cuba/washington-explora-salida-castrismo-regimen_1_1134926.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "No habrá ron para todos los cubanos este fin de año",
+    "url": "https://www.14ymedio.com/cuba/no-habra-ron-cubanos-ano_1_1134923.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. estudia «matar o capturar» a altos dirigentes del régimen cubano, según The Wall Street Journal",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e208933-s27061-nid349057-eeuu-estudia-matar-capturar-altos-dirigentes-regimen"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "¿Defendería Rusia a Cuba si EE.UU. interviene militarmente?: esto dice el acuerdo entre Moscú y La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e129488-s27061-nid349070-defenderia-rusia-cuba-eeuu-interviene-militarmente"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reportan la presencia de un buque de combate de Estados Unidos al norte de Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349074-reportan-presencia-buque-combate-estados-unidos-al"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Parte del SEN: prevé 1.020 MW de afectación en el pico | 24 dic 2026",
+    "url": "https://www.cibercuba.com/apagones/sen/partes/2026/12/24/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cuánto cuesta la cena de fin de año en Cuba y cuántos dólares de remesa hacen falta para pagarla",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e43231-s27061-nid349069-cuanto-cuesta-cena-fin-ano-cuba-cuantos-dolares"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Dan a conocer cuál será el recorrido del equipo Industriales por La Habana para celebrar su triunfo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-23-u1-e129488-s27066-nid349003-dan-conocer-cual-sera-recorrido-equipo-industriales"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Yasmany Tomás responde a sus críticos: «Juego en Cuba porque me da la gana»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-23-u1-e74-s27061-nid349031-yasmany-tomas-responde-sus-criticos-juego-cuba-porque-me"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«Dos reinas, una sola canción»: La Diosa y Srta Dayana anuncian una de las colaboraciones más esperadas",
+    "url": "https://www.cibercuba.com/noticias/2026-12-22-u208487-e208487-s27065-nid348935-dos-reinas-sola-cancion-diosa-srta-dayana"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Liberan antes de Navidad a cubanos de Krome que protestaron con un «SOS» tras la queja ante el DHS",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e208933-s27061-nid349052-liberan-navidad-cubanos-krome-protestaron-sos-tras"
+   },
+   {
+    "outlet": "OnCuba (independiente)",
+    "title": "Trump pide opciones para forzar un cambio político en Cuba: “Podría ser a más largo plazo”",
+    "url": "https://oncubanews.com/cuba-ee-uu/trump-pide-opciones-para-forzar-un-cambio-politico-en-cuba-podria-ser-a-mas-largo-plazo/"
+   },
+   {
+    "outlet": "EFE (internacional, vía OnCuba)",
+    "title": "Un sueldo por un turrón: los cubanos eligen entre Navidad o Fin de Año por la crisis",
+    "url": "https://oncubanews.com/cuba/un-sueldo-por-un-turron-los-cubanos-eligen-entre-navidad-o-fin-de-ano-por-la-crisis/"
+   },
+   {
+    "outlet": "AFP (internacional, vía RNZ)",
+    "title": "Trump's threats, spiralling economic crisis deepen Christmas misery for Cubans",
+    "url": "https://www.rnz.co.nz/news/world/3341476/trump-s-threats-spiralling-economic-crisis-deepen-christmas-misery-for-cubans"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Derrumbe parcial en una pared del Cerro pone en alerta a vecinos",
+    "url": "https://www.martinoticias.com/a/488397.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Rusia alerta a EEUU sobre Cuba: “El bloqueo debe levantarse, no multiplicar las amenazas”",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/23/rusia-alerta-a-eeuu-sobre-cuba-el-bloqueo-debe-levantarse-no-multiplicar-las-amenazas/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Brasil rechaza declaraciones de Estados Unidos contra Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/24/brasil-rechaza-declaraciones-de-estados-unidos-contra-cuba/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Unión Eléctrica pronostica 1 020 MW de afectación para la máxima demanda de hoy",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/24/union-electrica-pronostica-1-020-mw-de-afectacion-para-la-maxima-demanda-de-hoy/"
+   },
+   {
+    "outlet": "JIT (oficial, deporte)",
+    "title": "Leones de Industriales y su añorado título 13",
+    "url": "https://www.jit.cu/leones-de-industriales-y-su-anorado-titulo-13/"
+   },
+   {
+    "outlet": "JIT (oficial, deporte)",
+    "title": "La 65 Serie Nacional se llamó Henry Quintero",
+    "url": "https://www.jit.cu/la-65-serie-nacional-se-llamo-henry-quintero/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín cerrará el año con Feria especial",
+    "url": "https://www.ahora.cu/es/holguin/27932-holguin-cerrara-el-ano-con-feria-especial"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "VictoriaPLUS: Ninguna ayuda es pequeña",
+    "url": "https://www.ahora.cu/es/holguin/27937-victoriaplus-ninguna-ayuda-es-pequena"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín conquista la Copa Nacional de Boxeo escolar",
+    "url": "https://www.ahora.cu/es/deportes/27930-holguin-conquista-la-copa-nacional-de-boxeo-escolar"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:53",
+    "name": "Titulares: la Nochebuena bajo presión"
+   },
+   {
+    "t": "05:39",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:21",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:06",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:19",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-24",
+  "file": "ventanita-2026-12-24.mp3",
+  "length": 15645644,
+  "duration": "00:13:02",
+  "guid": "ventanita-2026-12-24",
+  "pubDate": "Thu, 24 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-21",
   "kind": "diario",
   "title": "Lunes 21 de diciembre: Cuba dice estar lista para dialogar, el Congreso y el hambre, e Industriales busca hoy el título",
@@ -3181,10 +3375,11 @@
   ],
   "key": "2026-12-09",
   "file": "ventanita-2026-12-09.mp3",
-  "length": 16160684,
+  "length": 4848380,
   "duration": "00:13:28",
   "guid": "ventanita-2026-12-09",
-  "pubDate": "Wed, 09 Dec 2026 08:45:00 -0700"
+  "pubDate": "Wed, 09 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-08",
@@ -3346,10 +3541,11 @@
   ],
   "key": "2026-12-08",
   "file": "ventanita-2026-12-08.mp3",
-  "length": 16324844,
+  "length": 4897628,
   "duration": "00:13:36",
   "guid": "ventanita-2026-12-08",
-  "pubDate": "Tue, 08 Dec 2026 08:45:00 -0700"
+  "pubDate": "Tue, 08 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-07",
@@ -3522,10 +3718,11 @@
   ],
   "key": "2026-12-07",
   "file": "ventanita-2026-12-07.mp3",
-  "length": 16477484,
+  "length": 4943420,
   "duration": "00:13:44",
   "guid": "ventanita-2026-12-07",
-  "pubDate": "Mon, 07 Dec 2026 08:45:00 -0700"
+  "pubDate": "Mon, 07 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-06",
@@ -3691,7 +3888,8 @@
   "duration": "00:13:53",
   "guid": "ventanita-2026-12-06",
   "pubDate": "Sun, 06 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-06.mp3"
  },
  {
   "date": "2026-12-06",
@@ -3864,7 +4062,8 @@
   "duration": "00:16:15",
   "guid": "ventanita-semanal-2026-12-06",
   "pubDate": "Sun, 06 Dec 2026 08:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-semanal-2026-12-06.mp3"
  },
  {
   "date": "2026-12-05",
