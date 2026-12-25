@@ -1,5 +1,184 @@
 [
  {
+  "date": "2026-12-25",
+  "kind": "diario",
+  "title": "Viernes 25 de diciembre, Navidad: Trinidad y Tobago retira a sus diplomáticos de La Habana, Trump dice que Rubio habla mucho con Cuba y adiós a Pedro Chávez",
+  "summary": "Titulares: Trinidad y Tobago reduce sus relaciones diplomáticas con Cuba y retira a su personal de La Habana, manteniendo los vínculos consulares, y La Habana responde con dureza (Martí Noticias, 14ymedio, Diario de Cuba, CiberCuba, Infobae, Granma); Trump dice en Nochebuena que Marco Rubio ha estado hablando mucho con Cuba y llama a la isla una nación fallida (Al Jazeera, CiberCuba, el Nuevo Herald), tras decir a NBC que decidiría en unas dos semanas sobre una operación militar (Diario de Cuba, 14ymedio); buques de la Marina de EE. UU. divisados frente a la costa norte de Cuba, según cuentas de seguimiento (Diario de Cuba, CiberCuba); China pide a Washington cesar sus amenazas contra Cuba (Granma/Prensa Latina, Diario de Cuba); Díaz-Canel llama a evitar cualquier sorpresa en los días feriados (Granma, 14ymedio); apagones: 1 400 MW de afectación previstos en el pico de hoy (Unión Eléctrica vía Granma). En Oriente: Holguín celebra el Día Nacional de la Defensa (¡Ahora!); cambios en los vuelos de Cubana de Aviación a Holguín y Santiago de Cuba (CiberCuba, una sola fuente); denuncia de un padre sobre la dieta de niños autistas en Holguín (CiberCuba, una sola fuente). Después, el chisme de la cocina (fallece a los 90 años Pedro Chávez, la caravana de Industriales por La Habana, dos balonmanistas que dejaron la selección en Montreal, el mensaje navideño de Haila Mompié y el dólar en 968 pesos), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Presencia de la base expedicionaria USS Hershel Woody Williams y del buque USS Minneapolis-Saint Paul frente a la costa norte de Cuba: según Diario de Cuba y CiberCuba, a partir de plataformas de seguimiento como GeoAntillas; sin confirmación oficial de las autoridades de EE. UU.",
+   "Cambios en los vuelos de Cubana de Aviación a Holguín (25 de diciembre) y Santiago de Cuba (aplazados al 28): según CiberCuba, citando canales oficiales de la aerolínea; una sola fuente consultada.",
+   "Denuncia de que niños con autismo en Holguín reciben picadillo de tenca en lugar de pescado de mar: publicación en Facebook recogida por CiberCuba; una sola fuente consultada.",
+   "Conversaciones de Marco Rubio con Cuba: dicho por Trump a periodistas en Mar-a-Lago (Al Jazeera, CiberCuba, el Nuevo Herald); no se dieron detalles sobre su contenido ni resultados."
+  ],
+  "sources": [
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trinidad y Tobago anuncia la retirada de su personal diplomático de La Habana",
+    "url": "https://www.radiotelevisionmarti.com/a/trinidad-y-tobago-anuncia-retirada-de-su-personal-diplom%C3%A1tico-de-la-habana/488521.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El cierre de la Embajada de Trinidad y Tobago en La Habana desata la furia del régimen cubano",
+    "url": "https://www.14ymedio.com/cuba/cierre-embajada-trinidad-tobago-habana_1_1134960.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Habana patalea ante la decisión de Trinidad y Tobago de retirar a sus diplomáticos: 'sumisión a EEUU'",
+    "url": "https://diariodecuba.com/cuba/1798195411_70419.html"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "El Gobierno de Trinidad y Tobago reduce sus relaciones diplomáticas con Cuba y retira personal de La Habana",
+    "url": "https://www.infobae.com/cuba/2026/12/25/el-gobierno-de-trinidad-y-tobago-reduce-sus-relaciones-diplomaticas-con-cuba-y-retira-personal-de-la-habana/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Cuba rechaza la total sumisión del gobierno trinitario a la política imperialista de agresión y bloqueo",
+    "url": "https://www.granma.cu/cuba/2026-12-24/cuba-rechaza-la-total-sumision-del-gobierno-trinitario-a-la-politica-imperialista-de-agresion-y-bloqueo-24-12-2026-20-12-43"
+   },
+   {
+    "outlet": "Al Jazeera (internacional)",
+    "title": "Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'",
+    "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump y su peculiar elogio a Marco Rubio en medio de las tensiones con Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e135253-s27061-nid349125-trump-peculiar-elogio-marco-rubio-medio-tensiones"
+   },
+   {
+    "outlet": "el Nuevo Herald (prensa de Miami)",
+    "title": "Trump afirma que Rubio negocia con Cuba y advierte que no tolerará amenazas contra EEUU",
+    "url": "https://www.elnuevoherald.com/noticias/america-latina/cuba-es/article318728529.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Buques militares de EEUU navegan frente a las costas de Cuba mientras Trump sopesa una operación",
+    "url": "https://diariodecuba.com/cuba/1798200946_70420.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reportan una base militar flotante de EE.UU. con helicópteros frente a las costas de Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349087-reportan-base-militar-flotante-eeuu-helicopteros"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Díaz-Canel llama a no bajar la guardia: “Debemos evitar cualquier tipo de sorpresa en estos días feriados\"",
+    "url": "https://www.14ymedio.com/cuba/diaz-canel-llama-no-bajar_1_1134959.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "En la defensa, seguirse preparando para evitar cualquier tipo de sorpresa",
+    "url": "https://www.granma.cu/cuba/2026-12-24/en-la-defensa-seguirse-preparando-para-evitar-cualquier-tipo-de-sorpresa"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "China, Rusia e Irán salen en apoyo del régimen de Cuba ante la presión de EEUU",
+    "url": "https://diariodecuba.com/cuba/1798208195_70423.html"
+   },
+   {
+    "outlet": "Granma / Prensa Latina (oficial)",
+    "title": "China condena amenazas de EE. UU. contra Cuba y subraya apoyo a la isla",
+    "url": "https://www.granma.cu/mundo/2026-12-25/china-condena-amenazas-de-ee-uu-contra-cuba-y-subraya-apoyo-a-la-isla-25-12-2026-08-12-28"
+   },
+   {
+    "outlet": "Granma (oficial, parte de la Unión Eléctrica)",
+    "title": "Afectaciones al servicio eléctrico para hoy viernes",
+    "url": "https://www.granma.cu/cuba/2026-12-25/afectaciones-al-servicio-electrico-para-hoy-viernes-25-12-2026-08-12-00"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguineros participan en el Día Nacional de la Defensa",
+    "url": "https://www.ahora.cu/es/holguin/27946-holguineros-participan-en-el-dia-nacional-de-la-defensa"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cubana de Aviación anuncia cambios en sus vuelos de La Habana a Holguín y Santiago de Cuba en Navidad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199291-s27061-nid349097-cubana-aviacion-anuncia-cambios-sus-vuelos-habana"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Ni pescado de mar ni pollo: denuncian que niños autistas de Holguín reciben picadillo de tenca desde hace más de un año",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e209363-s27061-nid349142-ni-pescado-mar-ni-pollo-denuncian-ninos-autistas"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Fallece el legendario pelotero y director cubano Pedro Chávez",
+    "url": "https://www.prensa-latina.cu/2026/12/25/fallece-el-legendario-pelotero-y-director-cubano-pedro-chavez/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Los Industriales desfilan por La Habana para celebrar su triunfo",
+    "url": "https://www.14ymedio.com/deportes/industriales-desfilan-habana-celebrar-triunfo_1_1134940.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Dos balonmanistas cubanas se fugan durante el Premundial femenino en Canadá",
+    "url": "https://www.14ymedio.com/deportes/balonmanistas-cubanas-fugan-durante-premundial_1_1134952.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La selección femenina de balonmano regresó a Cuba con dos bajas tras quedar fuera del Mundial",
+    "url": "https://diariodecuba.com/deportes/1798205237_70421.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Con el corazón dividido, Haila Mompié expresa un deseo en Navidad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e135253-s27061-nid349127-corazon-dividido-haila-mompie-expresa-deseo-navidad"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Las divisas en Cuba también tienen su sorpresa de Nochebuena",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e135253-s27061-nid349129-divisas-cuba-tambien-tienen-sorpresa-nochebuena"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "01:01",
+    "name": "Titulares: Navidad entre la tensión y la esperanza"
+   },
+   {
+    "t": "05:39",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:51",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:35",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "11:46",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-25",
+  "file": "ventanita-2026-12-25.mp3",
+  "length": 14966444,
+  "duration": "00:12:28",
+  "guid": "ventanita-2026-12-25",
+  "pubDate": "Fri, 25 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-24",
   "kind": "diario",
   "title": "Jueves 24 de diciembre, Nochebuena: Washington estudia opciones contra la cúpula cubana, la cena cara y los Leones campeones",
@@ -3473,10 +3652,11 @@
   ],
   "key": "2026-12-10",
   "file": "ventanita-2026-12-10.mp3",
-  "length": 16412684,
+  "length": 4923980,
   "duration": "00:13:41",
   "guid": "ventanita-2026-12-10",
-  "pubDate": "Thu, 10 Dec 2026 08:45:00 -0700"
+  "pubDate": "Thu, 10 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-09",
