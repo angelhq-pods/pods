@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:44:59 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:35:24 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 25, 2026</title>
+      <description>A Christmas Eve roundup spanning reflections on faith, family traditions, and a lively debate over Pascal's Wager. We also cover a new one-million-dollar holiday matching campaign for children's investment accounts, China's proposed expansion of its crypto mining ban to hardware manufacturing, prime coastal real estate outperformance, and a critique of recycled staged viral videos. Plus, Christmas Day settles two major year-end geopolitical and trade forecasts. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A Christmas Eve roundup spanning reflections on faith, family traditions, and a lively debate over Pascal's Wager. We also cover a new one-million-dollar holiday matching campaign for children's investment accounts, China's proposed expansion of its crypto mining ban to hardware manufacturing, prime coastal real estate outperformance, and a critique of recycled staged viral videos. Plus, Christmas Day settles two major year-end geopolitical and trade forecasts. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-25.mp3" length="13037324" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:10:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thu Dec 24, 2026: "Emotion over actions"</title>
       <description>A quieter pre-Christmas Eve brought a surge of 2.3 million Trump Accounts claimed in 48 hours, sharp debate after news that Warren Buffett declined to anchor the program, and federal court rulings blocking New York City's delivery-driver law and Somali refugee deportations. We also cover a prominent DeFi founder's reported leverage wipeout, San Francisco's record $2.21 million median home price, and two major year-end stock and chipmaker predictions graded on Christmas Eve's official close. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -661,17 +672,6 @@
       <guid isPermaLink="false">x-briefing-2026-10-26</guid>
       <pubDate>Mon, 26 Oct 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:04:17</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>X Briefing — Oct 25, 2026 (first edition)</title>
-      <description>The first edition of the daily X briefing. Today: a viral backlash against Airbnb after its new host checkout rules, and the fight over a second candidate with the same name on Alaska's Senate ballot, plus the Justice Department lawsuit behind it. Also: why a Tom Cruise film flopped at the box office, an energy-based currency idea, and the case for just trying things in business. Ends with labeled analysis on which posts drew real agreement and which only drew reach.</description>
-      <itunes:summary>The first edition of the daily X briefing. Today: a viral backlash against Airbnb after its new host checkout rules, and the fight over a second candidate with the same name on Alaska's Senate ballot, plus the Justice Department lawsuit behind it. Also: why a Tom Cruise film flopped at the box office, an energy-based currency idea, and the case for just trying things in business. Ends with labeled analysis on which posts drew real agreement and which only drew reach.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-25.mp3" length="1625660" type="audio/mpeg"/>
-      <guid isPermaLink="false">x-briefing-2026-10-25</guid>
-      <pubDate>Sun, 25 Oct 2026 06:00:00 -0700</pubDate>
-      <itunes:duration>00:04:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

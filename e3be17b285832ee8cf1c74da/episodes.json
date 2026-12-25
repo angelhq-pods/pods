@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-25",
+  "key": "2026-12-25",
+  "file": "x-briefing-2026-12-25.mp3",
+  "title": "X Briefing \u2014 Dec 25, 2026",
+  "description": "A Christmas Eve roundup spanning reflections on faith, family traditions, and a lively debate over Pascal's Wager. We also cover a new one-million-dollar holiday matching campaign for children's investment accounts, China's proposed expansion of its crypto mining ban to hardware manufacturing, prime coastal real estate outperformance, and a critique of recycled staged viral videos. Plus, Christmas Day settles two major year-end geopolitical and trade forecasts. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 13037324,
+  "duration": "00:10:52",
+  "guid": "x-briefing-2026-12-25",
+  "pubDate": "Fri, 25 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-24",
   "key": "2026-12-24",
   "file": "x-briefing-2026-12-24.mp3",
@@ -740,17 +751,5 @@
   "pubDate": "Mon, 26 Oct 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-26.mp3"
- },
- {
-  "date": "2026-10-25",
-  "file": "x-briefing-2026-10-25.mp3",
-  "title": "X Briefing \u2014 Oct 25, 2026 (first edition)",
-  "description": "The first edition of the daily X briefing. Today: a viral backlash against Airbnb after its new host checkout rules, and the fight over a second candidate with the same name on Alaska's Senate ballot, plus the Justice Department lawsuit behind it. Also: why a Tom Cruise film flopped at the box office, an energy-based currency idea, and the case for just trying things in business. Ends with labeled analysis on which posts drew real agreement and which only drew reach.",
-  "length": 1625660,
-  "duration": "00:04:31",
-  "guid": "x-briefing-2026-10-25",
-  "pubDate": "Sun, 25 Oct 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-25.mp3"
  }
 ]
