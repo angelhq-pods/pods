@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:35:24 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:28:50 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 26, 2026</title>
+      <description>A Christmas Day roundup of faith, family, and a sharp argument over holiday messages from public figures. We look at a king's warning about technology and humanity, a debate over the Pope and South Africa, a home food pantry strained by food-stamp cuts, and a renewed complaint about coordinated accounts recycling an old subway clip. Plus a hopeful note that 2027 will bring better opportunities. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A Christmas Day roundup of faith, family, and a sharp argument over holiday messages from public figures. We look at a king's warning about technology and humanity, a debate over the Pope and South Africa, a home food pantry strained by food-stamp cuts, and a renewed complaint about coordinated accounts recycling an old subway clip. Plus a hopeful note that 2027 will bring better opportunities. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-26.mp3" length="8272844" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 25, 2026</title>
       <description>A Christmas Eve roundup spanning reflections on faith, family traditions, and a lively debate over Pascal's Wager. We also cover a new one-million-dollar holiday matching campaign for children's investment accounts, China's proposed expansion of its crypto mining ban to hardware manufacturing, prime coastal real estate outperformance, and a critique of recycled staged viral videos. Plus, Christmas Day settles two major year-end geopolitical and trade forecasts. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -661,17 +672,6 @@
       <guid isPermaLink="false">x-briefing-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:06:08</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>X Briefing — Oct 26, 2026</title>
-      <description>Doom posting goes mainstream: the "Black October" AI-found security flaws and what's actually verified, Britain's three-day home-preparedness campaign, and the prepper-lite debate. Also: Brazil's runoff result and the rigged-election claims, a disputed Green Beret story from Afghanistan, and pushback that fear headlines are moving markets as AI borrowing costs rise. Ends with labeled analysis on reach versus agreement.</description>
-      <itunes:summary>Doom posting goes mainstream: the "Black October" AI-found security flaws and what's actually verified, Britain's three-day home-preparedness campaign, and the prepper-lite debate. Also: Brazil's runoff result and the rigged-election claims, a disputed Green Beret story from Afghanistan, and pushback that fear headlines are moving markets as AI borrowing costs rise. Ends with labeled analysis on reach versus agreement.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-26.mp3" length="1542284" type="audio/mpeg"/>
-      <guid isPermaLink="false">x-briefing-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 06:00:00 -0700</pubDate>
-      <itunes:duration>00:04:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

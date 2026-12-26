@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-26",
+  "key": "2026-12-26",
+  "file": "x-briefing-2026-12-26.mp3",
+  "title": "X Briefing \u2014 Dec 26, 2026",
+  "description": "A Christmas Day roundup of faith, family, and a sharp argument over holiday messages from public figures. We look at a king's warning about technology and humanity, a debate over the Pope and South Africa, a home food pantry strained by food-stamp cuts, and a renewed complaint about coordinated accounts recycling an old subway clip. Plus a hopeful note that 2027 will bring better opportunities. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8272844,
+  "duration": "00:06:54",
+  "guid": "x-briefing-2026-12-26",
+  "pubDate": "Sat, 26 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-25",
   "key": "2026-12-25",
   "file": "x-briefing-2026-12-25.mp3",
@@ -739,17 +750,5 @@
   "pubDate": "Tue, 27 Oct 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-27.mp3"
- },
- {
-  "date": "2026-10-26",
-  "file": "x-briefing-2026-10-26.mp3",
-  "title": "X Briefing \u2014 Oct 26, 2026",
-  "description": "Doom posting goes mainstream: the \"Black October\" AI-found security flaws and what's actually verified, Britain's three-day home-preparedness campaign, and the prepper-lite debate. Also: Brazil's runoff result and the rigged-election claims, a disputed Green Beret story from Afghanistan, and pushback that fear headlines are moving markets as AI borrowing costs rise. Ends with labeled analysis on reach versus agreement.",
-  "length": 1542284,
-  "duration": "00:04:17",
-  "guid": "x-briefing-2026-10-26",
-  "pubDate": "Mon, 26 Oct 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-26.mp3"
  }
 ]
