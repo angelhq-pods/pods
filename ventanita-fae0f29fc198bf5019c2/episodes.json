@@ -138,6 +138,112 @@
   "pubDate": "Sat, 26 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-26",
+  "kind": "semanal",
+  "topic": "Historia",
+  "title": "Historia: del primero de enero a la Crisis de Octubre — el giro al socialismo, Girón y los misiles (1959–1962)",
+  "summary": "Especial de historia: Cuba de enero de 1959 a octubre de 1962. La Caravana de la Libertad y la llegada de Fidel Castro a La Habana; el gobierno provisional de Manuel Urrutia y José Miró Cardona; los tribunales revolucionarios en La Cabaña y la Operación Verdad; el viaje a EE. UU. y la reunión con Nixon; la Ley de Reforma Agraria de mayo de 1959 y la creación del INRA; la salida de Urrutia, la detención de Huber Matos y la desaparición de Camilo Cienfuegos el 28 de octubre; el acuerdo comercial con la URSS de Mikoyán, la explosión de La Coubre y la foto de Korda; las refinerías, el recorte de la cuota azucarera, las nacionalizaciones de 1960, los CDR, el primer embargo y la Operación Pedro Pan; la ruptura diplomática, el carácter socialista de la Revolución y Playa Girón (Bahía de Cochinos) en abril de 1961; la Campaña de Alfabetización y la lucha en el Escambray; y los trece días de la Crisis de los Misiles de octubre de 1962, del Sábado Negro y Vasili Arjípov al acuerdo Kennedy–Jruschov y los cinco puntos de Fidel.",
+  "unconfirmed": [
+   "Cifra exacta de fusilamientos de los tribunales revolucionarios en 1959: las estimaciones más citadas entre historiadores hablan de unas 550 a 600 ejecuciones ese año, aunque existen estimaciones más altas en estudios del exilio y distintas delimitaciones temporales.",
+   "Causa de la desaparición de la avioneta de Camilo Cienfuegos (28 de octubre de 1959) y origen de la explosión del vapor francés La Coubre (4 de marzo de 1960): siguen siendo objeto de debate histórico entre la hipótesis de accidente y la de sabotaje, sin pruebas documentales definitivas que cierren la controversia."
+  ],
+  "sources": [
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Revolución cubana",
+    "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Primera Ley de Reforma Agraria de Cuba (1959)",
+    "url": "https://es.wikipedia.org/wiki/Primera_Ley_de_Reforma_Agraria_de_Cuba"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Camilo Cienfuegos",
+    "url": "https://es.wikipedia.org/wiki/Camilo_Cienfuegos"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Operación Pedro Pan",
+    "url": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Pedro_Pan"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Invasión de bahía de Cochinos (Playa Girón, abril de 1961)",
+    "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_de_bah%C3%ADa_de_Cochinos"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Crisis de los misiles de Cuba (Crisis de Octubre, 1962)",
+    "url": "https://es.wikipedia.org/wiki/Crisis_de_los_misiles_de_Cuba"
+   },
+   {
+    "outlet": "Office of the Historian, U.S. Department of State",
+    "title": "The Cuban Missile Crisis, October 1962",
+    "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+   },
+   {
+    "outlet": "Wikipedia (es)",
+    "title": "Hugh Thomas (historiador, autor de Cuba: The Pursuit of Freedom)",
+    "url": "https://es.wikipedia.org/wiki/Hugh_Thomas"
+   }
+  ],
+  "humor_note": "Episodio de historia sin segmentos de humor. Resumen propio a partir de las fuentes citadas; cifras y detalles discutidos señalados como tales. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:54",
+    "name": "La Caravana de la Libertad y los primeros meses (enero–abril de 1959)"
+   },
+   {
+    "t": "03:13",
+    "name": "La Reforma Agraria y las primeras grietas (mayo–noviembre de 1959)"
+   },
+   {
+    "t": "05:48",
+    "name": "El petróleo, las nacionalizaciones y la ruptura (1960)"
+   },
+   {
+    "t": "08:14",
+    "name": "Playa Girón y el carácter socialista (1961)"
+   },
+   {
+    "t": "10:45",
+    "name": "La Crisis de los Misiles: trece días al borde del abismo (octubre de 1962)"
+   },
+   {
+    "t": "13:32",
+    "name": "Lo que nos dejaron esos cuatro años"
+   },
+   {
+    "t": "14:08",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-26",
+  "file": "ventanita-semanal-2026-12-26.mp3",
+  "length": 17827724,
+  "duration": "00:14:51",
+  "guid": "ventanita-semanal-2026-12-26",
+  "pubDate": "Sat, 26 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-25",
   "kind": "diario",
   "title": "Viernes 25 de diciembre, Navidad: Trinidad y Tobago retira a sus diplomáticos de La Habana, Trump dice que Rubio habla mucho con Cuba y adiós a Pedro Chávez",
@@ -3624,7 +3730,8 @@
   "duration": "00:13:15",
   "guid": "ventanita-2026-12-11",
   "pubDate": "Fri, 11 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-11.mp3"
  },
  {
   "date": "2026-12-10",
