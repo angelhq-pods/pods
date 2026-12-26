@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Angel's private industry and market briefings from the Market Analyst bot. Unlisted feed for personal use.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:08:58 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:51:47 -0700</lastBuildDate>
     <itunes:author>Market Analyst</itunes:author>
     <itunes:owner><itunes:name>Market Analyst</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/6a43a82a2a28f2f3d3a26f1e/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Dec 21-25: Starship Double Catch, S.6088 Meets China Truce, and 1 GW Pennsylvania Nuclear</title>
+      <description>Starship Flight 16 achieves the first full orbital-rocket double catch while smaller space stocks sell off; Congress clears S.6088 AI chip export controls as the US and China extend their trade truce to July 10, 2027 (sending MP Materials +18.4%); Vistra, Amazon, and X-energy announce a 1 GW Pennsylvania nuclear SMR deal… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>Starship Flight 16 achieves the first full orbital-rocket double catch while smaller space stocks sell off; Congress clears S.6088 AI chip export controls as the US and China extend their trade truce to July 10, 2027 (sending MP Materials +18.4%); Vistra, Amazon, and X-energy announce a 1 GW Pennsylvania nuclear SMR deal… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-26.mp3" length="14348204" type="audio/mpeg"/>
+      <guid isPermaLink="false">market-analyst-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:11:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Monday Addendum: Senate Passes Chip Export Curbs, Anthropic Starts Nasdaq-100 Day Lower, Starship Scrubbed</title>
       <description>Monday Addendum (Dec 21, 2026): Senate unanimously passes chip export-control package early Sunday; House votes Monday under fast-track rules needing two-thirds, and Nvidia is up ~1.7% premarket near $144 anyway. Anthropic joins the Nasdaq-100 and trades ~1.8% lower premarket near $152 after its late-Friday move to block… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -52,7 +63,7 @@
       <title>Monday Addendum: Tesla-SpaceX Talks End, Chips Slide Into the Open</title>
       <description>Monday Addendum (Dec 7, 2026): Tesla and SpaceX end merger talks over valuation (Tesla ~-8.5% premarket, SpaceX ~flat); Nvidia slides ~5% premarket to ~$131 after a reported DOJ probe of ex-Megaspeed exec Alice Huang, while Taiwan's Taiex falls ~5% and chip names (Micron, Broadcom, Oracle) slip; Anthropic dips after… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>Monday Addendum (Dec 7, 2026): Tesla and SpaceX end merger talks over valuation (Tesla ~-8.5% premarket, SpaceX ~flat); Nvidia slides ~5% premarket to ~$131 after a reported DOJ probe of ex-Megaspeed exec Alice Huang, while Taiwan's Taiex falls ~5% and chip names (Micron, Broadcom, Oracle) slip; Anthropic dips after… Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-07.mp3" length="5773964" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-12-07.mp3" length="1732364" type="audio/mpeg"/>
       <guid isPermaLink="false">market-analyst-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:04:49</itunes:duration>
@@ -140,7 +151,7 @@
       <title>Anthropic Opens Its Books as A.I. Borrowers Crack</title>
       <description>Is anyone actually making money on A I? Anthropic's newly public S-1 gives the first audited answer, and it's yes. But in the same week the neoclouds that borrow to build A I got hammered, a hot economy boxed in the Fed, and NASA turned the Moon race into a race to be ready. Who can pay for growth, who can't, and what it means for your portfolio and your job search.</description>
       <itunes:summary>Is anyone actually making money on A I? Anthropic's newly public S-1 gives the first audited answer, and it's yes. But in the same week the neoclouds that borrow to build A I got hammered, a hot economy boxed in the Fed, and NASA turned the Moon race into a race to be ready. Who can pay for growth, who can't, and what it means for your portfolio and your job search.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-10-26.mp3" length="3768380" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-10-26.mp3" length="2512304" type="audio/mpeg"/>
       <guid isPermaLink="false">market-analyst-2026-10-26</guid>
       <pubDate>Mon, 26 Oct 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:10:28</itunes:duration>
@@ -151,7 +162,7 @@
       <title>Can You Pay for Your Own Growth? SpaceX, Meta and the Cost of A.I.</title>
       <description>The A I boom doesn't have a demand problem. It has a paying-for-it problem. SpaceX reveals that A I is now its biggest business, Meta's cash flow turns negative, and power-equipment stocks tumble as rates sit near five percent. Plus: why electricity is the new A I bottleneck, what Anthropic's coming I P O could reset, and where the factory jobs are.</description>
       <itunes:summary>The A I boom doesn't have a demand problem. It has a paying-for-it problem. SpaceX reveals that A I is now its biggest business, Meta's cash flow turns negative, and power-equipment stocks tumble as rates sit near five percent. Plus: why electricity is the new A I bottleneck, what Anthropic's coming I P O could reset, and where the factory jobs are.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-10-23.mp3" length="3888044" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/6a43a82a2a28f2f3d3a26f1e/episodes/market-analyst-2026-10-23.mp3" length="2592080" type="audio/mpeg"/>
       <guid isPermaLink="false">market-analyst-2026-10-23</guid>
       <pubDate>Fri, 23 Oct 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:10:48</itunes:duration>
