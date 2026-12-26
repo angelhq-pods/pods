@@ -1,5 +1,143 @@
 [
  {
+  "date": "2026-12-26",
+  "kind": "diario",
+  "title": "Sábado 26 de diciembre: FAA desvía vuelos hacia Miami, marejadas en el Malecón y ferias de fin de año sin topes en Holguín y Guantánamo",
+  "summary": "Titulares: la FAA desvía vuelos internacionales hacia Miami y el sur de Florida por 'operaciones especiales' hasta las 9 p. m. de hoy y emite NOTAM al norte de La Habana, mientras la CTC y la UJC publican declaraciones de rechazo (Infobae, 14ymedio, Diario de Cuba, CiberCuba, Granma); Díaz-Canel participa en la Asamblea Municipal de Santa Clara tras recorrer unidades de las FAR y el MININT (Cubadebate, Granma); apagones: 1 260 MW de afectación previstos en el pico de hoy, y sincroniza parque solar de 2,2 MWp en Imías, Guantánamo (UNE vía Granma y Cubadebate); frente frío provoca marejadas e inundaciones costeras en el Malecón habanero (CiberCuba, una sola fuente); 33 católicos piden al papa León XIV interceder por las visitas familiares del periodista Henry Constantín en Kilo 7 (14ymedio, una sola fuente). En Oriente: Holguín celebra hoy el acto provincial por el 68 aniversario de la Revolución y alista mañana su feria especial de fin de año, sin topes de precios al igual que Guantánamo (¡Ahora!, CiberCuba). Después, el chisme de la cocina (el Santa Claus a la cubana de Chequera, los peloteros cubanos en Navidad, Ruly Herrera en Nave Oficio de Isla y el dólar en 970 pesos), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Relación entre los desvíos de la FAA en el sur de Florida / NOTAM al norte de La Habana y el despliegue naval frente a Cuba: los avisos públicos de la FAA no mencionan a Cuba y ninguna autoridad estadounidense ha confirmado un vínculo oficial (Infobae, 14ymedio, Diario de Cuba, CiberCuba).",
+   "Marejadas e inundaciones costeras en el Malecón de La Habana el 25 de diciembre: reportes e imágenes de redes sociales y de la página Radar del Tiempo recogidos por CiberCuba; una sola fuente consultada.",
+   "Carta de 33 católicos al papa León XIV sobre las visitas familiares al periodista Henry Constantín en la prisión de Kilo 7, Camagüey: reportado por 14ymedio; una sola fuente consultada."
+  ],
+  "sources": [
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "La FAA ordenó el desvío de vuelos internacionales con destino a Miami y el sur de Florida por 'operaciones especiales'",
+    "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-faa-desvio-vuelos-hacia-miami-y-fort-lauderdale-por-operaciones-especiales-sin-explicar-cuales/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Vuelos desviados sobre Miami, despliegue militar en el Caribe: EE UU pone la presión máxima sobre el régimen",
+    "url": "https://www.14ymedio.com/cuba/vuelos-desviados-miami-despliegue-militar_1_1134974.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Aviación de EEUU desvía vuelos a Miami por 'operaciones especiales'",
+    "url": "https://diariodecuba.com/cuba/1798279540_70426.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. emite nuevos NOTAM al norte de La Habana por posibles operaciones militares",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349196-eeuu-emite-nuevos-notam-al-norte-habana-posibles"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Declaraciones de la CTC y la UJC; recorrido de Díaz-Canel por instituciones de las FAR y el Minint; parque solar de Imías",
+    "url": "https://www.granma.cu/cuba"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel participa en sesión de la Asamblea Municipal del Poder Popular de Santa Clara",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/26/diaz-canel-participa-en-sesion-de-la-asamblea-municipal-del-poder-popular-de-santa-clara/"
+   },
+   {
+    "outlet": "Cubadebate (oficial, parte de la UNE)",
+    "title": "UNE pronostica 1 260 MW de déficit en el horario pico para este sábado",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/26/une-pronostica-1-260-mw-de-deficit-en-el-horario-pico-para-este-sabado/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Fuertes marejadas e inundaciones costeras en el Malecón de La Habana en plena Navidad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199291-s27061-nid349175-fuertes-marejadas-inundaciones-costeras-malecon"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Católicos destacados piden al Papa su ayuda para 'restaurar las visitas familiares' al periodista Henry Constantín",
+    "url": "https://www.14ymedio.com/cuba/catolicos-destacados-piden-papa-ayuda-visitas-familiares-henry-constantin_1_1134983.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Hoy, acto provincial por el aniversario 68 de la Revolución",
+    "url": "https://www.ahora.cu/es/holguin/27953-hoy-acto-provincial-por-el-aniversario-68-de-la-revolucion"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín cerrará el año con Feria especial",
+    "url": "https://www.ahora.cu/es/holguin/27932-holguin-cerrara-el-ano-con-feria-especial"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cuba prepara ferias de fin de año entre la escasez de combustible y los altos precios de los alimentos",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e199894-s27061-nid349171-cuba-prepara-ferias-fin-ano-escasez-combustible"
+   },
+   {
+    "outlet": "CiberCuba (independiente, entretenimiento)",
+    "title": "Un Santa Claus a la cubana: la última ocurrencia de Chequera",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27065-nid349173-santa-claus-cubana-ultima-ocurrencia-chequera"
+   },
+   {
+    "outlet": "Swing Completo (deportes)",
+    "title": "De Varadero a Monterrey: Así celebraron la Navidad 2026 los peloteros cubanos junto a sus familias",
+    "url": "https://swingcompleto.com/cubanos-grandes-ligas/asi-celebraron-la-navidad-2026-los-peloteros-cubanos-junto-a-sus-familias-20261225-0001.html"
+   },
+   {
+    "outlet": "14ymedio (independiente, cartelera)",
+    "title": "Ruly Herrera y Real Project despiden el año con un concierto en Nave Oficio de Isla",
+    "url": "https://www.14ymedio.com/cartelera/ruly-herrera-real-project-despiden_1_1134839.html"
+   },
+   {
+    "outlet": "elTOQUE (tasa representativa informal)",
+    "title": "Tasas de cambio en Cuba hoy — 26 de diciembre de 2026 (USD 970 CUP, EUR 1 010 CUP)",
+    "url": "https://eltoque.com/tasas-de-cambio-cuba"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:31",
+    "name": "Titulares: Vuelos desviados en Miami, marejadas en el Malecón y ferias sin tope de precios"
+   },
+   {
+    "t": "04:45",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "07:05",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "09:08",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "10:11",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-26",
+  "file": "ventanita-2026-12-26.mp3",
+  "length": 13109804,
+  "duration": "00:10:55",
+  "guid": "ventanita-2026-12-26",
+  "pubDate": "Sat, 26 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-25",
   "kind": "diario",
   "title": "Viernes 25 de diciembre, Navidad: Trinidad y Tobago retira a sus diplomáticos de La Habana, Trump dice que Rubio habla mucho con Cuba y adiós a Pedro Chávez",
@@ -3482,10 +3620,11 @@
   ],
   "key": "2026-12-11",
   "file": "ventanita-2026-12-11.mp3",
-  "length": 15910124,
+  "length": 4773212,
   "duration": "00:13:15",
   "guid": "ventanita-2026-12-11",
-  "pubDate": "Fri, 11 Dec 2026 08:45:00 -0700"
+  "pubDate": "Fri, 11 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-10",
@@ -3656,7 +3795,8 @@
   "duration": "00:13:41",
   "guid": "ventanita-2026-12-10",
   "pubDate": "Thu, 10 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-10.mp3"
  },
  {
   "date": "2026-12-09",
