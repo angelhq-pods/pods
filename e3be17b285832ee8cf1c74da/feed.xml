@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:35:01 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:27:02 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>Weekly X Recap — Dec 27, 2026</title>
+      <description>A holiday week told as a story, from a shared celebration of company shares landing in children's investment accounts to a warning about government overreach. Along the way: Christmas Eve reflections on faith and family, homemade holiday baking, arguments over bishops and religious institutions, claims about fraud in medical research, and a look ahead to small-business roll-ups and self-driving cars. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A holiday week told as a story, from a shared celebration of company shares landing in children's investment accounts to a warning about government overreach. Along the way: Christmas Eve reflections on faith and family, homemade holiday baking, arguments over bishops and religious institutions, claims about fraud in medical research, and a look ahead to small-business roll-ups and self-driving cars. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-27.mp3" length="9551084" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-weekly-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 07:30:00 -0700</pubDate>
+      <itunes:duration>00:07:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 27, 2026</title>
       <description>A day-after-Christmas roundup of arguments over institutions, faith, and technology. Topics include a dispute over a state legislature's holiday calendar and the bishops, claims that AI screening has exposed fraud in medical research, a small-business roll-up idea for 2027, self-driving cars and the future of driving, and a long-running fight over imported organic baby formula. Plus a few lighter New York memories of holiday markets, record stores, and radio. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -661,17 +672,6 @@
       <guid isPermaLink="false">x-briefing-2026-10-29</guid>
       <pubDate>Thu, 29 Oct 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:05:33</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>X Briefing — Oct 28, 2026</title>
-      <description>Brazil's post-election fallout becomes an American story as the runoff's losing candidate leaves the country with U.S. visas. Also: the push to rename AI "Super Intelligence," a fight over prediction-market gambling and sponsor money, dating and church culture, midterm turnout worries, and the mobility and W-2 vs business math. Ends with labeled analysis, two new forecasts, and speculative business angles.</description>
-      <itunes:summary>Brazil's post-election fallout becomes an American story as the runoff's losing candidate leaves the country with U.S. visas. Also: the push to rename AI "Super Intelligence," a fight over prediction-market gambling and sponsor money, dating and church culture, midterm turnout worries, and the mobility and W-2 vs business math. Ends with labeled analysis, two new forecasts, and speculative business angles.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-28.mp3" length="2098484" type="audio/mpeg"/>
-      <guid isPermaLink="false">x-briefing-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 06:00:00 -0700</pubDate>
-      <itunes:duration>00:05:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

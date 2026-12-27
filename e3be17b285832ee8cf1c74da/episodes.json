@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-27",
+  "key": "weekly-2026-12-27",
+  "file": "x-briefing-weekly-2026-12-27.mp3",
+  "title": "Weekly X Recap \u2014 Dec 27, 2026",
+  "description": "A holiday week told as a story, from a shared celebration of company shares landing in children's investment accounts to a warning about government overreach. Along the way: Christmas Eve reflections on faith and family, homemade holiday baking, arguments over bishops and religious institutions, claims about fraud in medical research, and a look ahead to small-business roll-ups and self-driving cars. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 9551084,
+  "duration": "00:07:58",
+  "guid": "x-briefing-weekly-2026-12-27",
+  "pubDate": "Sun, 27 Dec 2026 07:30:00 -0700"
+ },
+ {
+  "date": "2026-12-27",
   "key": "2026-12-27",
   "file": "x-briefing-2026-12-27.mp3",
   "title": "X Briefing \u2014 Dec 27, 2026",
@@ -737,17 +748,5 @@
   "pubDate": "Thu, 29 Oct 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-29.mp3"
- },
- {
-  "date": "2026-10-28",
-  "file": "x-briefing-2026-10-28.mp3",
-  "title": "X Briefing \u2014 Oct 28, 2026",
-  "description": "Brazil's post-election fallout becomes an American story as the runoff's losing candidate leaves the country with U.S. visas. Also: the push to rename AI \"Super Intelligence,\" a fight over prediction-market gambling and sponsor money, dating and church culture, midterm turnout worries, and the mobility and W-2 vs business math. Ends with labeled analysis, two new forecasts, and speculative business angles.",
-  "length": 2098484,
-  "duration": "00:05:50",
-  "guid": "x-briefing-2026-10-28",
-  "pubDate": "Wed, 28 Oct 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-28.mp3"
  }
 ]
