@@ -1,5 +1,198 @@
 [
  {
+  "date": "2026-12-27",
+  "kind": "diario",
+  "title": "Domingo 27 de diciembre: diésel decomisado en República Dominicana, «no habrá rendición» y la feria de fin de año en Holguín",
+  "summary": "Titulares: República Dominicana decomisa 70 200 galones de diésel con destino declarado a Cuba, con apoyo de agencias de EE. UU. (14ymedio, Diario de Cuba, CiberCuba); Díaz-Canel dice que «aquí no va a haber rendición ni sorpresas» (Granma, dpa, El Cronista), mientras reportes no confirmados hablan de movimiento militar en Cayo Hueso y el exilio prepara planes de transición (Diario de Cuba, CiberCuba); Hakeem Jeffries rechaza una acción militar contra Cuba (Cubadebate, Granma); apagones: 1 400 MW de afectación previstos en el pico de hoy, con la unidad 2 de Felton, en Holguín, averiada (UNE vía Granma y Cubadebate); huevos a 2 400 pesos el cartón y colas en La Habana (CiberCuba, 14ymedio) y cerdo a 2 600 pesos la libra en el Vedado (CiberCuba, una sola fuente). En Oriente: Holguín celebró ayer el acto provincial por el 68 aniversario, hoy tiene su feria especial de fin de año, el central Fernando de Dios está en zafra y ETECSA reporta 71 robos y vandalismos en el año (¡Ahora!, Radio Angulo); la Conga de los Hoyos recorrió Santiago entre fuerte presencia policial (CiberCuba, Diario de Cuba). Después, el chisme de la cocina (Bebeshito en el Kaseya Center, el cine cubano y Gibara, el boxeo escolar de Holguín y el dólar en 970 pesos), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Movimiento de helicópteros MH-60M y otras aeronaves en la estación aeronaval de Cayo Hueso el 26 de diciembre: reportado por analistas de fuentes abiertas (OSINTdefender) y recogido por CiberCuba y Diario de Cuba; ni el Pentágono ni el Comando Sur lo han confirmado.",
+   "Libra de cerdo con hueso a 2 600 pesos en una feria popular del parque John Lennon, Vedado: video recogido por CiberCuba; una sola fuente consultada.",
+   "Expectativa de algunos sectores del exilio de que un cambio político en Cuba llegue en semanas: según The Washington Post, recogido por CiberCuba; es una expectativa, no un hecho."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Combustible: República Dominicana decomisa 70.200 galones de diésel destinados a Cuba",
+    "url": "https://www.14ymedio.com/cuba/republica-dominicana-decomisa-diesel-contrabando-destinado-cuba_1_1135006.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "República Dominicana decomisa 70.200 galones de diésel de contrabando con destino a Cuba",
+    "url": "https://diariodecuba.com/cuba/1798323898_70433.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "República Dominicana decomisa con apoyo de EE.UU. embarcación que trasladaba 70.200 galones de diésel a Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349236-republica-dominicana-decomisa-apoyo-eeuu-embarcacion"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Aquí no va a haber rendición, ni sorpresas",
+    "url": "https://www.granma.cu/cuba/2026-12-26/aqui-no-va-a-haber-rendicion-ni-sorpresas-26-12-2026-13-12-46"
+   },
+   {
+    "outlet": "dpa international (internacional)",
+    "title": "Cuba rules out surrender to US as warship sighted off coast",
+    "url": "https://www.dpa-international.com/politics/urn:newsml:dpa.com:20090101:261227-930-203663"
+   },
+   {
+    "outlet": "El Cronista (internacional)",
+    "title": "Cuba desafía a Trump: “No habrá rendición...”",
+    "url": "https://www.cronista.com/internacionales/cuba-desafia-a-trump-no-habra-rendicion/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cubano exhibe apoyos y delata su nerviosismo ante movimientos militares de EEUU",
+    "url": "https://diariodecuba.com/cuba/1798368428_70434.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reportan movimiento en base de Key West de helicópteros similares a los que extrajeron a Maduro",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349251-reportan-movimiento-base-key-west-helicopteros"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Empresarios y líderes del exilio cubano aceleran los planes para una transición en la isla",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e207888-s27061-nid349258-empresarios-lideres-exilio-cubano-aceleran-planes"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Líder demócrata estadounidense se suma al rechazo a una agresión militar contra Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/27/lider-democrata-estadounidense-se-suma-al-rechazo-a-una-agresion-militar-contra-cuba/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Líder en Congreso de EEUU: No a una acción militar contra Cuba",
+    "url": "https://www.granma.cu/mundo/2026-12-27/lider-en-congreso-de-eeuu-no-a-una-accion-militar-contra-cuba"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "PT en Cámara de Diputados de Brasil reafirma respaldo a Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/27/pt-en-camara-de-diputados-de-brasil-reafirma-respaldo-a-cuba-2/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Afectaciones al servicio eléctrico para hoy domingo",
+    "url": "https://www.granma.cu/cuba/2026-12-27/afectaciones-al-servicio-electrico-para-hoy-domingo-27-12-2026-09-12-05"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "UNE prevé déficit de 1400 MW durante pico nocturno",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/27/une-preve-deficit-de-1400-mw-durante-pico-nocturno/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cartones de huevos a 2,400 CUP en ferias de La Habana desatan colas de horas en vísperas de fin de año",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e209363-s27061-nid349256-cartones-huevos-2400-cup-ferias-habana-desatan-colas"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "En Guanabacoa, la batalla es por los huevos",
+    "url": "https://www.14ymedio.com/cuba/guanabacoa-batalla-huevos_1_1134997.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Comer carne de cerdo en Cuba cuesta cada vez más: 2,600 pesos por libra en una feria “popular” del Vedado",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e209363-s27061-nid349257-comer-carne-cerdo-cuba-cuesta-cada-vez-2600-pesos"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín celebró acto por el aniversario 68 del Triunfo de la Revolución",
+    "url": "https://www.ahora.cu/es/holguin/27960-holguin-celebro-acto-por-el-aniversario-68-del-triunfo-de-la-revolucion"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín cerrará el año con Feria especial",
+    "url": "https://www.ahora.cu/es/holguin/27932-holguin-cerrara-el-ano-con-feria-especial"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "La empresa azucarera Fernando de Dios está nuevamente en zafra",
+    "url": "https://www.ahora.cu/es/holguin/27956-la-empresa-azucarera-fernando-de-dios-esta-nuevamente-en-zafra"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, provincia de Holguín)",
+    "title": "Enfrenta ETECSA en Holguín escalada de robos y vandalismo en 2026",
+    "url": "https://www.radioangulo.cu/2026/12/27/enfrenta-etecsa-en-holguin-escalada-de-robos-y-vandalismo-en-2026/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«Conmigo no, con los americanos»: la conga de los Hoyos arrolla en Santiago de Cuba entre fuerte presencia policial",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349246-conmigo-americanos-conga-hoyos-arrolla-santiago-cuba"
+   },
+   {
+    "outlet": "CiberCuba (independiente, entretenimiento)",
+    "title": "Bebeshito llena de reparto el Kaseya Center este sábado: hora, entradas y lo que se sabe de su «El Comboy Tour» en Miami",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27065-nid349217-bebeshito-llena-reparto-kaseya-center-este-sabado"
+   },
+   {
+    "outlet": "14ymedio (independiente, cultura)",
+    "title": "El cine cubano, celebrado en los festivales internacionales y casi invisible en la Isla",
+    "url": "https://www.14ymedio.com/cultura/cine-cubano-celebrado-festivales-internacionales-invisible-isla_1_1134883.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín conquista la Copa Nacional de Boxeo escolar",
+    "url": "https://www.ahora.cu/es/deportes/27930-holguin-conquista-la-copa-nacional-de-boxeo-escolar"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Los mejores momentos del deporte holguinero en 2026",
+    "url": "https://www.ahora.cu/es/deportes/27954-los-mejores-momentos-del-deporte-holguinero-en-2026"
+   },
+   {
+    "outlet": "Dólar Cuba (tasa informal, basada en elTOQUE)",
+    "title": "Precio del dólar en Cuba hoy — 27 de diciembre de 2026 (USD 970 CUP, EUR 1 010 CUP)",
+    "url": "https://dolarcuba.com/"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:34",
+    "name": "Titulares: Diésel decomisado en República Dominicana, «no habrá rendición» y la feria de fin de año en Holguín"
+   },
+   {
+    "t": "06:07",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:44",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:03",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:09",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-27",
+  "file": "ventanita-2026-12-27.mp3",
+  "length": 15483884,
+  "duration": "00:12:54",
+  "guid": "ventanita-2026-12-27",
+  "pubDate": "Sun, 27 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-26",
   "kind": "diario",
   "title": "Sábado 26 de diciembre: FAA desvía vuelos hacia Miami, marejadas en el Malecón y ferias de fin de año sin topes en Holguín y Guantánamo",
@@ -3368,10 +3561,11 @@
   ],
   "key": "2026-12-12",
   "file": "ventanita-2026-12-12.mp3",
-  "length": 16634924,
+  "length": 4990724,
   "duration": "00:13:52",
   "guid": "ventanita-2026-12-12",
-  "pubDate": "Sat, 12 Dec 2026 08:45:00 -0700"
+  "pubDate": "Sat, 12 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-12",
@@ -3536,10 +3730,11 @@
   ],
   "key": "semanal-2026-12-12",
   "file": "ventanita-semanal-2026-12-12.mp3",
-  "length": 19000844,
+  "length": 5700500,
   "duration": "00:15:50",
   "guid": "ventanita-semanal-2026-12-12",
-  "pubDate": "Sat, 12 Dec 2026 08:00:00 -0700"
+  "pubDate": "Sat, 12 Dec 2026 08:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-11",
