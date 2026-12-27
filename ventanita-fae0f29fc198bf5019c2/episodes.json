@@ -193,6 +193,453 @@
   "pubDate": "Sun, 27 Dec 2026 08:45:00 -0700"
  },
  {
+  "date": "2026-12-27",
+  "kind": "semanal",
+  "topic": "Política",
+  "title": "Política: la semana de la presión máxima, del diálogo ofrecido al «no habrá rendición»",
+  "summary": "Especial de política del domingo. La semana en orden: el lunes, La Habana dice estar lista para dialogar y el senador Jack Reed sostiene que Trump necesita al Congreso para una acción militar (Diario de Cuba, Al Jazeera, CNN, Washington Post); el martes, el Comando Sur confirma ejercicios cerca de Cuba y Guantánamo (CiberCuba, DW); el miércoles, Trump dice que actuaría si Cuba fabrica armas (Diario de Cuba) y se publican reportes de planificación militar con fuentes anónimas (CiberCuba); el jueves, The Wall Street Journal informa de opciones que incluyen matar o capturar a altos dirigentes (Diario de Cuba, CiberCuba, OnCuba); el viernes, Trinidad y Tobago retira a sus diplomáticos (Martí Noticias, 14ymedio, Infobae, Granma) y Trump dice que Rubio habla mucho con Cuba (Al Jazeera, el Nuevo Herald); el sábado, la FAA desvía vuelos hacia Miami (Infobae, 14ymedio, Diario de Cuba) y Díaz-Canel dice que «aquí no va a haber rendición ni sorpresas» (Granma, dpa, El Cronista); el domingo, Hakeem Jeffries rechaza una acción militar (Cubadebate, Granma). Derechos humanos: la carta por Henry Constantín (14ymedio). Holguín y Oriente: Día Nacional de la Defensa, el acto provincial y la feria de fin de año (¡Ahora!), apagones en Moa y Gibara (ClickCuba), y la Conga de los Hoyos en Santiago (CiberCuba).",
+  "unconfirmed": [
+   "Que el envío de cientos de soldados a Guantánamo forme parte de la presión para sacar del poder a los dirigentes cubanos: dicho por una fuente citada por ABC News, según Diario de Cuba; un funcionario lo calificó de rutina.",
+   "Declaraciones de Rick Scott sobre el arresto de Raúl Castro: según CiberCuba; una sola fuente consultada.",
+   "Planificación de posibles ataques y reuniones en Mar-a-Lago: según The New York Times y The Intercept, vía CiberCuba, con fuentes anónimas.",
+   "Opciones de matar o capturar a altos dirigentes cubanos: según The Wall Street Journal, con fuentes anónimas, en fase inicial.",
+   "Plazo de dos a cuatro semanas de Hillary Clinton: pronóstico, sin precisar si se refería a una acción militar.",
+   "Buques de EE. UU. frente a la costa norte: reportes de seguimiento recogidos por Diario de Cuba y CiberCuba; sin confirmación oficial de su misión.",
+   "Relación entre los desvíos de la FAA y el despliegue naval: no confirmada por ninguna autoridad estadounidense.",
+   "Movimiento de helicópteros en Cayo Hueso: reportes de fuentes abiertas; no confirmado por el Pentágono ni el Comando Sur.",
+   "Fin de las conversaciones con «El Cangrejo»: según The Washington Post, vía CiberCuba, citando a una persona cercana a las negociaciones.",
+   "Carta de 33 católicos por Henry Constantín: reportada por 14ymedio; una sola fuente consultada.",
+   "Cambios en vuelos de Cubana a Holguín y Santiago, y denuncia sobre la dieta de niños autistas en Holguín: según CiberCuba; una sola fuente consultada cada una."
+  ],
+  "sources": [
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Bajo presión máxima, La Habana reitera que está abierta al diálogo con EEUU",
+    "url": "https://diariodecuba.com/cuba/1797807627_70359.html"
+   },
+   {
+    "outlet": "Al Jazeera (internacional)",
+    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+    "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Puede Trump intervenir en Cuba sin aval del Congreso? Esto dicen senadores",
+    "url": "https://diariodecuba.com/cuba/1797835717_70362.html"
+   },
+   {
+    "outlet": "CNN (internacional)",
+    "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+    "url": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba"
+   },
+   {
+    "outlet": "The Washington Post (internacional)",
+    "title": "Top Democrat says Trump needs Congress’s approval for any military action in Cuba",
+    "url": "https://www.washingtonpost.com/politics/2026/12/21/top-democrat-says-trump-needs-congresss-approval-any-military-action-cuba/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Varios congresistas estadounidenses rechazan un ataque contra Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/varios-congresistas-estadounidenses-rechazan-un-ataque-contra-cuba/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Rick Scott advierte que Raúl Castro será arrestado en los próximos 12 meses si no deja Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348822-rick-scott-advierte-raul-castro-sera-arrestado"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Comando Sur confirma ejercicios militares marítimos y anfibios cerca de Cuba y Guantánamo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348910-comando-sur-confirma-ejercicios-militares-maritimos"
+   },
+   {
+    "outlet": "Deutsche Welle (internacional)",
+    "title": "Estados Unidos realiza ejercicios militares cerca de Cuba",
+    "url": "https://www.dw.com/es/estados-unidos-realiza-ejercicios-militares-cerca-de-cuba/a-80281714"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Síntesis de Cuba, martes 22 de diciembre de 2026",
+    "url": "https://www.prensa-latina.cu/2026/12/22/sintesis-de-cuba-630/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "México llama a evitar intervención militar en Cuba y exige el fin del bloqueo energético",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/mexico-llama-a-evitar-intervencion-militar-en-cuba-y-exige-el-fin-del-bloqueo-energetico/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "China rechaza nuevas sanciones de EE.UU. contra empresas y personas vinculadas a Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/21/china-rechaza-nuevas-sanciones-de-ee-uu-contra-empresas-y-personas-vinculadas-a-cuba/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'Más que un indulto, un insulto': ¿Acabaron las excarcelaciones de presos políticos cubanos?",
+    "url": "https://diariodecuba.com/derechos-humanos/1797943079_70381.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Trump sobre una acción en Cuba: 'Si tienen armas, probablemente haríamos algo'",
+    "url": "https://diariodecuba.com/cuba/1798012640_70392.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. intensifica planificación de posibles ataques militares contra Cuba, según The New York Times",
+    "url": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348943-eeuu-intensifica-planificacion-posibles-ataques"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Altos funcionarios de EE.UU. se reunieron en secreto en Mar-a-Lago para planificar un cambio de régimen en Cuba, según The Intercept",
+    "url": "https://www.cibercuba.com/noticias/2026-12-23-u1-e199291-s27061-nid348970-altos-funcionarios-eeuu-reunieron-secreto-mar-lago"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El plan de Trump para que la cúpula cubana se exilie en Turquía tropieza con importantes obstáculos, según The New York Times",
+    "url": "https://www.cibercuba.com/noticias/2026-12-23-u1-e199291-s27061-nid348957-plan-trump-cupula-cubana-exilie-turquia-tropieza"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Rubio promete un cambio \"inevitable\" en Cuba en plena escalada militar de EE UU en el Caribe",
+    "url": "https://www.14ymedio.com/cuba/rubio-promete-cambio-inevitable-cuba-escalada-militar-ee-uu-caribe_1_1134861.html"
+   },
+   {
+    "outlet": "ClickCuba (independiente)",
+    "title": "Circuitos de Moa y Gibara superaron las 20 horas sin luz y uno de Santiago llegó a 19",
+    "url": "https://click-cuba.com/2026/12/23/circuitos-de-moa-y-gibara-superaron-las-20-horas-sin-luz-y-uno-de-santiago-llego-a-19/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Matar o capturar a altos funcionarios del régimen, entre las opciones que estudia EEUU sobre Cuba",
+    "url": "https://diariodecuba.com/cuba/1798109040_70412.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. estudia «matar o capturar» a altos dirigentes del régimen cubano, según The Wall Street Journal",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e208933-s27061-nid349057-eeuu-estudia-matar-capturar-altos-dirigentes-regimen"
+   },
+   {
+    "outlet": "OnCuba (independiente)",
+    "title": "Trump pide opciones para forzar un cambio político en Cuba: “Podría ser a más largo plazo”",
+    "url": "https://oncubanews.com/cuba-ee-uu/trump-pide-opciones-para-forzar-un-cambio-politico-en-cuba-podria-ser-a-mas-largo-plazo/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Washington explora una salida al castrismo “desde dentro” del régimen",
+    "url": "https://www.14ymedio.com/cuba/washington-explora-salida-castrismo-regimen_1_1134926.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reportan la presencia de un buque de combate de Estados Unidos al norte de Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349074-reportan-presencia-buque-combate-estados-unidos-al"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trinidad y Tobago anuncia la retirada de su personal diplomático de La Habana",
+    "url": "https://www.radiotelevisionmarti.com/a/trinidad-y-tobago-anuncia-retirada-de-su-personal-diplom%C3%A1tico-de-la-habana/488521.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El cierre de la Embajada de Trinidad y Tobago en La Habana desata la furia del régimen cubano",
+    "url": "https://www.14ymedio.com/cuba/cierre-embajada-trinidad-tobago-habana_1_1134960.html"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "El Gobierno de Trinidad y Tobago reduce sus relaciones diplomáticas con Cuba y retira personal de La Habana",
+    "url": "https://www.infobae.com/cuba/2026/12/25/el-gobierno-de-trinidad-y-tobago-reduce-sus-relaciones-diplomaticas-con-cuba-y-retira-personal-de-la-habana/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Cuba rechaza la total sumisión del gobierno trinitario a la política imperialista de agresión y bloqueo",
+    "url": "https://www.granma.cu/cuba/2026-12-24/cuba-rechaza-la-total-sumision-del-gobierno-trinitario-a-la-politica-imperialista-de-agresion-y-bloqueo-24-12-2026-20-12-43"
+   },
+   {
+    "outlet": "Al Jazeera (internacional)",
+    "title": "Trump says Rubio talks to Cuba 'a lot', calls island a 'failed nation'",
+    "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Trump y su peculiar elogio a Marco Rubio en medio de las tensiones con Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e135253-s27061-nid349125-trump-peculiar-elogio-marco-rubio-medio-tensiones"
+   },
+   {
+    "outlet": "el Nuevo Herald (prensa de Miami)",
+    "title": "Trump afirma que Rubio negocia con Cuba y advierte que no tolerará amenazas contra EEUU",
+    "url": "https://www.elnuevoherald.com/noticias/america-latina/cuba-es/article318728529.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Buques militares de EEUU navegan frente a las costas de Cuba mientras Trump sopesa una operación",
+    "url": "https://diariodecuba.com/cuba/1798200946_70420.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reportan una base militar flotante de EE.UU. con helicópteros frente a las costas de Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349087-reportan-base-militar-flotante-eeuu-helicopteros"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Díaz-Canel llama a no bajar la guardia: “Debemos evitar cualquier tipo de sorpresa en estos días feriados\"",
+    "url": "https://www.14ymedio.com/cuba/diaz-canel-llama-no-bajar_1_1134959.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "En la defensa, seguirse preparando para evitar cualquier tipo de sorpresa",
+    "url": "https://www.granma.cu/cuba/2026-12-24/en-la-defensa-seguirse-preparando-para-evitar-cualquier-tipo-de-sorpresa"
+   },
+   {
+    "outlet": "Granma / Prensa Latina (oficial)",
+    "title": "China condena amenazas de EE. UU. contra Cuba y subraya apoyo a la isla",
+    "url": "https://www.granma.cu/mundo/2026-12-25/china-condena-amenazas-de-ee-uu-contra-cuba-y-subraya-apoyo-a-la-isla-25-12-2026-08-12-28"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguineros participan en el Día Nacional de la Defensa",
+    "url": "https://www.ahora.cu/es/holguin/27946-holguineros-participan-en-el-dia-nacional-de-la-defensa"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cubana de Aviación anuncia cambios en sus vuelos de La Habana a Holguín y Santiago de Cuba en Navidad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199291-s27061-nid349097-cubana-aviacion-anuncia-cambios-sus-vuelos-habana"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Ni pescado de mar ni pollo: denuncian que niños autistas de Holguín reciben picadillo de tenca desde hace más de un año",
+    "url": "https://www.cibercuba.com/noticias/2026-12-25-u1-e209363-s27061-nid349142-ni-pescado-mar-ni-pollo-denuncian-ninos-autistas"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "La FAA ordenó el desvío de vuelos internacionales con destino a Miami y el sur de Florida por 'operaciones especiales'",
+    "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-faa-desvio-vuelos-hacia-miami-y-fort-lauderdale-por-operaciones-especiales-sin-explicar-cuales/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Vuelos desviados sobre Miami, despliegue militar en el Caribe: EE UU pone la presión máxima sobre el régimen",
+    "url": "https://www.14ymedio.com/cuba/vuelos-desviados-miami-despliegue-militar_1_1134974.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. emite nuevos NOTAM al norte de La Habana por posibles operaciones militares",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349196-eeuu-emite-nuevos-notam-al-norte-habana-posibles"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel participa en sesión de la Asamblea Municipal del Poder Popular de Santa Clara",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/26/diaz-canel-participa-en-sesion-de-la-asamblea-municipal-del-poder-popular-de-santa-clara/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Católicos destacados piden al Papa su ayuda para 'restaurar las visitas familiares' al periodista Henry Constantín",
+    "url": "https://www.14ymedio.com/cuba/catolicos-destacados-piden-papa-ayuda-visitas-familiares-henry-constantin_1_1134983.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Florida Straits Express anuncia un servicio a varios puertos de Cuba",
+    "url": "https://www.14ymedio.com/cuba/anuncian-servicio-envio-combustible-cuba_1_1134733.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Hoy, acto provincial por el aniversario 68 de la Revolución",
+    "url": "https://www.ahora.cu/es/holguin/27953-hoy-acto-provincial-por-el-aniversario-68-de-la-revolucion"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín cerrará el año con Feria especial",
+    "url": "https://www.ahora.cu/es/holguin/27932-holguin-cerrara-el-ano-con-feria-especial"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Combustible: República Dominicana decomisa 70.200 galones de diésel destinados a Cuba",
+    "url": "https://www.14ymedio.com/cuba/republica-dominicana-decomisa-diesel-contrabando-destinado-cuba_1_1135006.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "República Dominicana decomisa 70.200 galones de diésel de contrabando con destino a Cuba",
+    "url": "https://diariodecuba.com/cuba/1798323898_70433.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "República Dominicana decomisa con apoyo de EE.UU. embarcación que trasladaba 70.200 galones de diésel a Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349236-republica-dominicana-decomisa-apoyo-eeuu-embarcacion"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Aquí no va a haber rendición, ni sorpresas",
+    "url": "https://www.granma.cu/cuba/2026-12-26/aqui-no-va-a-haber-rendicion-ni-sorpresas-26-12-2026-13-12-46"
+   },
+   {
+    "outlet": "dpa international (internacional)",
+    "title": "Cuba rules out surrender to US as warship sighted off coast",
+    "url": "https://www.dpa-international.com/politics/urn:newsml:dpa.com:20090101:261227-930-203663"
+   },
+   {
+    "outlet": "El Cronista (internacional)",
+    "title": "Cuba desafía a Trump: “No habrá rendición...”",
+    "url": "https://www.cronista.com/internacionales/cuba-desafia-a-trump-no-habra-rendicion/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cubano exhibe apoyos y delata su nerviosismo ante movimientos militares de EEUU",
+    "url": "https://diariodecuba.com/cuba/1798368428_70434.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Reportan movimiento en base de Key West de helicópteros similares a los que extrajeron a Maduro",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349251-reportan-movimiento-base-key-west-helicopteros"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Empresarios y líderes del exilio cubano aceleran los planes para una transición en la isla",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e207888-s27061-nid349258-empresarios-lideres-exilio-cubano-aceleran-planes"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Líder demócrata estadounidense se suma al rechazo a una agresión militar contra Cuba",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/27/lider-democrata-estadounidense-se-suma-al-rechazo-a-una-agresion-militar-contra-cuba/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Líder en Congreso de EEUU: No a una acción militar contra Cuba",
+    "url": "https://www.granma.cu/mundo/2026-12-27/lider-en-congreso-de-eeuu-no-a-una-accion-militar-contra-cuba"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "PT en Cámara de Diputados de Brasil reafirma respaldo a Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/27/pt-en-camara-de-diputados-de-brasil-reafirma-respaldo-a-cuba-2/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Afectaciones al servicio eléctrico para hoy domingo",
+    "url": "https://www.granma.cu/cuba/2026-12-27/afectaciones-al-servicio-electrico-para-hoy-domingo-27-12-2026-09-12-05"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "UNE prevé déficit de 1400 MW durante pico nocturno",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/27/une-preve-deficit-de-1400-mw-durante-pico-nocturno/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Cartones de huevos a 2,400 CUP en ferias de La Habana desatan colas de horas en vísperas de fin de año",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e209363-s27061-nid349256-cartones-huevos-2400-cup-ferias-habana-desatan-colas"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "En Guanabacoa, la batalla es por los huevos",
+    "url": "https://www.14ymedio.com/cuba/guanabacoa-batalla-huevos_1_1134997.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Comer carne de cerdo en Cuba cuesta cada vez más: 2,600 pesos por libra en una feria “popular” del Vedado",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e209363-s27061-nid349257-comer-carne-cerdo-cuba-cuesta-cada-vez-2600-pesos"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Holguín celebró acto por el aniversario 68 del Triunfo de la Revolución",
+    "url": "https://www.ahora.cu/es/holguin/27960-holguin-celebro-acto-por-el-aniversario-68-del-triunfo-de-la-revolucion"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "La empresa azucarera Fernando de Dios está nuevamente en zafra",
+    "url": "https://www.ahora.cu/es/holguin/27956-la-empresa-azucarera-fernando-de-dios-esta-nuevamente-en-zafra"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, provincia de Holguín)",
+    "title": "Enfrenta ETECSA en Holguín escalada de robos y vandalismo en 2026",
+    "url": "https://www.radioangulo.cu/2026/12/27/enfrenta-etecsa-en-holguin-escalada-de-robos-y-vandalismo-en-2026/"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "«Conmigo no, con los americanos»: la conga de los Hoyos arrolla en Santiago de Cuba entre fuerte presencia policial",
+    "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349246-conmigo-americanos-conga-hoyos-arrolla-santiago-cuba"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "EEUU manda cientos de marines a Guantánamo. ¿Rutina o más presión sobre La Habana?",
+    "url": "https://diariodecuba.com/cuba/1797922700_70377.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Declaraciones de la CTC y la UJC; recorrido de Díaz-Canel por instituciones de las FAR y el Minint; parque solar de Imías",
+    "url": "https://www.granma.cu/cuba"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "EE.UU. dejó de negociar con «El Cangrejo» por su escaso poder dentro del régimen cubano, según The Washington Post",
+    "url": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Aislado en Kilo 7: el castigo a Henry Constantin no cesa",
+    "url": "https://diariodecuba.com/derechos-humanos/1798380389_70436.html"
+   }
+  ],
+  "humor_note": "Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "01:17",
+    "name": "Lunes: diálogo ofrecido, y el Congreso en debate"
+   },
+   {
+    "t": "02:56",
+    "name": "Martes: ejercicios militares cerca de Cuba"
+   },
+   {
+    "t": "04:20",
+    "name": "Miércoles: Trump, las armas y los planes"
+   },
+   {
+    "t": "05:43",
+    "name": "Jueves: opciones contra la cúpula"
+   },
+   {
+    "t": "07:09",
+    "name": "Viernes: Trinidad y Tobago, y Trump habla de Rubio"
+   },
+   {
+    "t": "09:25",
+    "name": "Sábado y domingo: vuelos desviados y «no habrá rendición»"
+   },
+   {
+    "t": "12:09",
+    "name": "Derechos humanos y la vida de la gente"
+   },
+   {
+    "t": "13:40",
+    "name": "Holguín y el Oriente en la semana política"
+   },
+   {
+    "t": "14:50",
+    "name": "Qué mirar en los próximos días"
+   },
+   {
+    "t": "16:12",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "semanal-2026-12-27",
+  "file": "ventanita-semanal-2026-12-27.mp3",
+  "length": 20272844,
+  "duration": "00:16:54",
+  "guid": "ventanita-semanal-2026-12-27",
+  "pubDate": "Sun, 27 Dec 2026 08:00:00 -0700"
+ },
+ {
   "date": "2026-12-26",
   "kind": "diario",
   "title": "Sábado 26 de diciembre: FAA desvía vuelos hacia Miami, marejadas en el Malecón y ferias de fin de año sin topes en Holguín y Guantánamo",
@@ -3565,7 +4012,8 @@
   "duration": "00:13:52",
   "guid": "ventanita-2026-12-12",
   "pubDate": "Sat, 12 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-12.mp3"
  },
  {
   "date": "2026-12-12",
@@ -3734,7 +4182,8 @@
   "duration": "00:15:50",
   "guid": "ventanita-semanal-2026-12-12",
   "pubDate": "Sat, 12 Dec 2026 08:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-semanal-2026-12-12.mp3"
  },
  {
   "date": "2026-12-11",
