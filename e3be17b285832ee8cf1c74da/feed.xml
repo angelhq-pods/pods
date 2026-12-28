@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:27:02 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:28:28 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 28, 2026</title>
+      <description>A Sunday conversation about research fraud widened from cancer papers to vaccine research, publishers, and universities. Faith showed up as a struggle in prayer, while a personal shopping story ended with a coat finally bought, and a business idea about buying older companies came back around. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A Sunday conversation about research fraud widened from cancer papers to vaccine research, publishers, and universities. Faith showed up as a struggle in prayer, while a personal shopping story ended with a coat finally bought, and a business idea about buying older companies came back around. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-28.mp3" length="8386604" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Weekly X Recap — Dec 27, 2026</title>
       <description>A holiday week told as a story, from a shared celebration of company shares landing in children's investment accounts to a warning about government overreach. Along the way: Christmas Eve reflections on faith and family, homemade holiday baking, arguments over bishops and religious institutions, claims about fraud in medical research, and a look ahead to small-business roll-ups and self-driving cars. Ends with which tracked predictions were graded, the new calls, and what to watch next week. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -661,17 +672,6 @@
       <guid isPermaLink="false">x-briefing-2026-10-30</guid>
       <pubDate>Fri, 30 Oct 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:05:57</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>X Briefing — Oct 29, 2026</title>
-      <description>A viral clip of a struggling worker becomes a flashpoint for working-class money stress, alongside a white-collar story about laid-off high earners in their 40s. Also: felony charges over hidden-camera election videos and the midterm turnout debate, a fact check on a federal judge's misconduct case, AI eating back-office jobs, and the buy-borrow-die wealth strategy. Ends with labeled analysis, two new forecasts, and speculative business angles.</description>
-      <itunes:summary>A viral clip of a struggling worker becomes a flashpoint for working-class money stress, alongside a white-collar story about laid-off high earners in their 40s. Also: felony charges over hidden-camera election videos and the midterm turnout debate, a fact check on a federal judge's misconduct case, AI eating back-office jobs, and the buy-borrow-die wealth strategy. Ends with labeled analysis, two new forecasts, and speculative business angles.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-29.mp3" length="1997612" type="audio/mpeg"/>
-      <guid isPermaLink="false">x-briefing-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 06:00:00 -0700</pubDate>
-      <itunes:duration>00:05:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

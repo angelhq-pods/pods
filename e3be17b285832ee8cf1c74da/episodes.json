@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-28",
+  "key": "2026-12-28",
+  "file": "x-briefing-2026-12-28.mp3",
+  "title": "X Briefing \u2014 Dec 28, 2026",
+  "description": "A Sunday conversation about research fraud widened from cancer papers to vaccine research, publishers, and universities. Faith showed up as a struggle in prayer, while a personal shopping story ended with a coat finally bought, and a business idea about buying older companies came back around. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8386604,
+  "duration": "00:06:59",
+  "guid": "x-briefing-2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-27",
   "key": "weekly-2026-12-27",
   "file": "x-briefing-weekly-2026-12-27.mp3",
@@ -736,17 +747,5 @@
   "pubDate": "Fri, 30 Oct 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-30.mp3"
- },
- {
-  "date": "2026-10-29",
-  "file": "x-briefing-2026-10-29.mp3",
-  "title": "X Briefing \u2014 Oct 29, 2026",
-  "description": "A viral clip of a struggling worker becomes a flashpoint for working-class money stress, alongside a white-collar story about laid-off high earners in their 40s. Also: felony charges over hidden-camera election videos and the midterm turnout debate, a fact check on a federal judge's misconduct case, AI eating back-office jobs, and the buy-borrow-die wealth strategy. Ends with labeled analysis, two new forecasts, and speculative business angles.",
-  "length": 1997612,
-  "duration": "00:05:33",
-  "guid": "x-briefing-2026-10-29",
-  "pubDate": "Thu, 29 Oct 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-29.mp3"
  }
 ]
