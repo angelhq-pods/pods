@@ -1,5 +1,174 @@
 [
  {
+  "date": "2026-12-28",
+  "kind": "diario",
+  "title": "Lunes 28 de diciembre: ataque de EE. UU. en el puerto de La Habana y ruptura de relaciones diplomáticas",
+  "summary": "Titulares: Trump anuncia un «ataque de precisión» de EE. UU. contra una instalación militar y un astillero naval en el puerto de La Habana (14ymedio, Martí Noticias, CiberCuba, Granma); el Gobierno cubano lo califica de «limitado, pero totalmente injustificado», reporta un herido y mantiene activados los consejos de defensa (Cubadebate, Granma); el canciller Bruno Rodríguez anuncia la ruptura de relaciones diplomáticas con EE. UU. y la suspensión de los vuelos de devolución de migrantes (Granma, Cubadebate, 14ymedio, Diario de Cuba, CiberCuba); versiones encontradas sobre contactos entre Washington y La Habana; alerta de seguridad de la Embajada de EE. UU. (CiberCuba, Martí Noticias); celebraciones del exilio en Miami (Martí Noticias); reacciones de Uruguay, Rusia, Brasil y Francia (Prensa Latina, Cubadebate, Radio Angulo); convocatoria a una concentración en la Tribuna Antimperialista; detención del opositor Manuel Cuesta Morúa (Diario de Cuba, una sola fuente). En Oriente: sistemas fotovoltaicos para la Educación Especial en Holguín (¡Ahora!) y la convocatoria provincial (Radio Angulo). Después, el chisme de la cocina (Miami, Yordenis Ugás, el concierto de Yomil en el Latinoamericano, el fallecimiento de Juan Gómez y el dólar en 970 pesos), El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Balance de un herido y daños materiales tras el ataque: cifra dada por el Gobierno cubano (Cubadebate, Granma); CiberCuba señala que no ha sido corroborada de forma independiente.",
+   "Contactos entre funcionarios de EE. UU. y autoridades cubanas antes o después del ataque: afirmados por Trump y por funcionarios citados por CBS News; negados categóricamente por el canciller Bruno Rodríguez. Sin confirmación independiente.",
+   "Detención del opositor Manuel Cuesta Morúa por la Seguridad del Estado el 28 de diciembre: reportada por Diario de Cuba citando a su organización; una sola fuente consultada.",
+   "Alerta de emergencia de la Embajada de Rusia en Cuba: según CiberCuba; una sola fuente consultada."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "EE UU bombardea instalaciones militares en el puerto de La Habana",
+    "url": "https://www.14ymedio.com/internacional/trump-anuncia-estados-unidos-lanzado_1_1135036.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Cuba rompe relaciones con EE UU y expulsa a su personal diplomático",
+    "url": "https://www.14ymedio.com/cuba/ee-uu-interviene-cuba_6_1135038.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Estados Unidos ataca objetivos militares en Cuba",
+    "url": "https://www.radiotelevisionmarti.com/a/estados-unidos-ataca-objetivos-militares-en-cuba/488648.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Exiliados cubanos celebran en Miami",
+    "url": "https://www.radiotelevisionmarti.com/a/exiliados-cubanos-celebran-en-miami/488657.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "El régimen cubano anuncia la ruptura de relaciones diplomáticas con Estados Unidos",
+    "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e129488-s27061-nid349359-regimen-cubano-anuncia-ruptura-relaciones"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Washington contactó con La Habana tras los bombardeos para explicar el alcance del ataque",
+    "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e207888-s27061-nid349318-washington-contacto-habana-tras-bombardeos-explicar"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Embajada de Estados Unidos en Cuba emite una alerta de seguridad",
+    "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e129488-s27061-nid349345-embajada-estados-unidos-cuba-emite-alerta-seguridad"
+   },
+   {
+    "outlet": "CiberCuba (independiente)",
+    "title": "Insólita petición de Díaz-Canel a cubanos en EE.UU. tras ataque aéreo al puerto de La Habana",
+    "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e199370-s27061-nid349343-insolita-peticion-diaz-canel-cubanos-eeuu-tras"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Habana rompe relaciones con EEUU y suspende vuelos de devolución de migrantes",
+    "url": "https://diariodecuba.com/cuba/1798468060_70457.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Trump asegura que Rubio habla con La Habana y que no habrá más ataques",
+    "url": "https://diariodecuba.com/cuba/1798457551_70452.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen cubano responde al ataque de EEUU con represión: detenido Manuel Cuesta Morúa",
+    "url": "https://diariodecuba.com/derechos-humanos/1798456829_70453.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Instalaciones del puerto de La Habana fueron atacadas esta madrugada por Estados Unidos (Cobertura Especial)",
+    "url": "https://www.granma.cu/cuba/2026-12-28/instalaciones-del-puerto-de-la-habana-fueron-atacadas-esta-madrugada-por-estados-unidos-28-12-2026-03-12-36"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Gobierno cubano denuncia ataque de aviones militares de EE.UU. contra instalación en La Habana y reporta un herido",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel: Cuba responderá a cualquier agresión y activa sus consejos de defensa",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/28/diaz-canel-cuba-respondera-a-cualquier-agresion-y-activa-sus-consejos-de-defensa/"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Fallece Juan Gómez, fundador del grupo Moncada y destacado promotor musical",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/27/fallece-juan-gomez-fundador-del-grupo-moncada-y-destacado-promotor-musical/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Presidente de Uruguay rechaza bombardeo de EEUU contra Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/28/presidente-de-uruguay-rechaza-bombardeo-de-eeuu-contra-cuba/"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, provincia de Holguín)",
+    "title": "Convocan en Cuba a movilización popular contra agresión de EE.UU.",
+    "url": "https://www.radioangulo.cu/2026/12/28/convocan-en-cuba-a-movilizacion-popular-contra-agresion-de-ee-uu/"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, provincia de Holguín)",
+    "title": "Cancillería rusa condena uso ilegal de la fuerza de EE.UU. contra Cuba",
+    "url": "https://www.radioangulo.cu/2026/12/28/cancilleria-rusa-condena-uso-ilegal-de-la-fuerza-de-ee-uu-contra-cuba/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, provincia de Holguín)",
+    "title": "Centros de Educación Especial se benefician con sistemas fotovoltaicos",
+    "url": "https://www.ahora.cu/es/holguin/27961-centros-de-educacion-especial-se-benefician-con-sistemas-fotovoltaicos"
+   },
+   {
+    "outlet": "CiberCuba (independiente, entretenimiento)",
+    "title": "Yomil celebra su concierto en el Latinoamericano y agradece al público",
+    "url": "https://www.cibercuba.com/noticias/2026-12-28-u1-e135253-s27065-nid349306-yomil-celebra-concierto-latinoamericano-agradece-al"
+   },
+   {
+    "outlet": "CiberCuba (independiente, entretenimiento)",
+    "title": "Yordenis Ugás rompe el silencio tras el ataque de EE.UU. a Cuba: «Este tiene que ser el principio del final»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-28-u65722-e65722-s27065-nid349357-yordenis-ugas-rompe-silencio-tras-ataque-eeuu"
+   },
+   {
+    "outlet": "Dólar Cuba (tasa informal)",
+    "title": "Precio del dólar en Cuba hoy — 28 de diciembre de 2026 (USD 970 CUP, EUR 1 005 CUP)",
+    "url": "https://dolarcuba.com/"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:35",
+    "name": "Titulares: Ataque de EE. UU. en el puerto de La Habana y ruptura de relaciones diplomáticas"
+   },
+   {
+    "t": "06:06",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:22",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:35",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "11:42",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-28",
+  "file": "ventanita-2026-12-28.mp3",
+  "length": 14903084,
+  "duration": "00:12:25",
+  "guid": "ventanita-2026-12-28",
+  "pubDate": "Mon, 28 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-27",
   "kind": "diario",
   "title": "Domingo 27 de diciembre: diésel decomisado en República Dominicana, «no habrá rendición» y la feria de fin de año en Holguín",
@@ -3508,10 +3677,11 @@
   ],
   "key": "2026-12-13",
   "file": "ventanita-2026-12-13.mp3",
-  "length": 16056524,
+  "length": 4817060,
   "duration": "00:13:23",
   "guid": "ventanita-2026-12-13",
-  "pubDate": "Sun, 13 Dec 2026 08:45:00 -0700"
+  "pubDate": "Sun, 13 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-13",
@@ -3848,10 +4018,11 @@
   ],
   "key": "semanal-2026-12-13",
   "file": "ventanita-semanal-2026-12-13.mp3",
-  "length": 20570444,
-  "duration": "00:17:08",
+  "length": 6171380,
+  "duration": "00:17:09",
   "guid": "ventanita-semanal-2026-12-13",
-  "pubDate": "Sun, 13 Dec 2026 08:00:00 -0700"
+  "pubDate": "Sun, 13 Dec 2026 08:00:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-12",
