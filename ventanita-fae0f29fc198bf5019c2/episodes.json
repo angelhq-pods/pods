@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-29",
+  "kind": "diario",
+  "title": "Martes 29 de diciembre: vuelos cancelados, diplomáticos a la espera y la crisis cubana llega a la ONU",
+  "summary": "Un día después del ataque estadounidense en el puerto de La Habana y la ruptura diplomática: estado del personal de la Embajada de EE. UU., cancelaciones de vuelos, reunión de emergencia del Consejo de Seguridad, la concentración del lunes en La Habana, denuncias de detenciones y el dólar informal. En Oriente: el acto en Holguín, cambios en la Base Naval de Guantánamo y viviendas en Gibara. En El chisme de la cocina, reacciones de artistas y deportistas y la gala deportiva de Holguín. Después, El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Posible evacuación de diplomáticos estadounidenses en tres o cuatro días mediante un vuelo militar: fuente anónima citada por Fox News y recogida por 14ymedio; sin plazo oficial.",
+   "Petición del senador Chris Coons para que Marco Rubio comparezca ante el Senado: según Diario de Cuba, una sola fuente consultada.",
+   "Cifras de asistencia a la concentración del 28 de diciembre en La Habana: miles según Cubadebate y Reuters; cientos según Diario de Cuba. Sin conteo independiente.",
+   "Detenciones y restricciones a opositores: denuncias recogidas por Diario de Cuba y 14ymedio; no se encontró respuesta oficial.",
+   "Tasa informal de esta mañana (968 pesos por dólar y 1.007 por euro): según CiberCuba, una sola fuente consultada; no es una tasa oficial.",
+   "Retraso del inicio de la jornada en la Base Naval de Guantánamo: según CiberCuba, una sola fuente consultada.",
+   "Visita de Manuel Marrero a Gibara y retrasos en las viviendas: según ¡Ahora!, sin confirmación independiente.",
+   "Mensaje público del actor Luis Alberto García: recogido solamente por CiberCuba entre los medios consultados.",
+   "Gala de atletas de Holguín del 26 de diciembre: según ¡Ahora!, una sola fuente consultada."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "La evacuación de la Embajada de EE UU en Cuba tomará entre tres y cuatro días",
+    "url": "https://www.14ymedio.com/cuba/evacuacion-embajada-ee-uu-cuba_1_1135092.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "EEUU asegura que su personal en la Embajada en La Habana está a salvo",
+    "url": "https://www.radiotelevisionmarti.com/a/eeuu-asegura-que-su-personal-en-la-embajada-en-la-habana-est%C3%A1-a-salvo/488713.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Cuba se queda sin vuelos comerciales tras una cascada de cancelaciones",
+    "url": "https://www.14ymedio.com/cuba/cuba-queda-vuelos-comerciales-cascada_1_1135089.html"
+   },
+   {
+    "outlet": "Reuters (internacional)",
+    "title": "EEUU prorroga la prohibición de vuelos en el espacio aéreo cubano debido a la actividad militar",
+    "url": "https://www.reuters.com/es/mundo/N4SOITTWGBNAPNJFBJEERAQM2Q-2026-12-29/"
+   },
+   {
+    "outlet": "Reuters (internacional)",
+    "title": "Aeropuerto de Miami advierte sobre interrupciones en viajes al Caribe tras ataques de EEUU contra Cuba",
+    "url": "https://www.reuters.com/es/economia/EEB64ZFXRVJMTANMKPJPXTNQ5Q-2026-12-29/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Lo que debes saber si vas a volar a Cuba por Fin de Año",
+    "url": "https://diariodecuba.com/cuba/1798488442_70467.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Consejo de Seguridad de la ONU, reunión de emergencia por Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/29/consejo-de-seguridad-de-la-onu-reunion-de-emergencia-por-cuba/"
+   },
+   {
+    "outlet": "Europa Press (internacional)",
+    "title": "El Consejo de Seguridad se reúne este martes en sesión de emergencia tras el bombardeo de EEUU sobre Cuba",
+    "url": "https://www.europapress.es/internacional/noticia-consejo-seguridad-reune-martes-sesion-emergencia-bombardeo-eeuu-cuba-20261228221139.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El futuro jefe de Exteriores del Senado de EEUU cita a Rubio por el ataque a instalaciones en Cuba",
+    "url": "https://diariodecuba.com/cuba/1798540600_70477.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Díaz-Canel en multitudinaria concentración en La Habana: \"Ninguna agresión nos divide. Cada agresión nos une más\"",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/28/diaz-canel-en-multitudinaria-concentracion-en-la-habana-ninguna-agresion-nos-divide-cada-agresion-nos-une-mas-fotos-y-video/"
+   },
+   {
+    "outlet": "Reuters (internacional)",
+    "title": "Miles de cubanos se manifiestan en La Habana para oponerse al ataque de EEUU",
+    "url": "https://www.reuters.com/es/mundo/C4BJ5CSPYNIYVAZ6B2UU6PPYUQ-2026-12-29/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El régimen reúne a cientos de cubanos en La Habana, pero no exhibe a Raúl Castro",
+    "url": "https://diariodecuba.com/cuba/1798490297_70469.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Detenciones, cercos y presos aislados en Cuba: la policía política amenaza con 'tiempos de guerra'",
+    "url": "https://diariodecuba.com/derechos-humanos/1798538440_70476.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "La represión interna, la primera respuesta del régimen cubano al bombardeo estadounidense",
+    "url": "https://www.14ymedio.com/cuba/represion-interna-primera-respuesta-regimen-cubano-bombardeo-ee-uu_1_1135068.html"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "El día después: así amanece el dólar en Cuba tras jornada de máxima tensión con EE.UU.",
+    "url": "https://www.cibercuba.com/noticias/2026-12-29-u1-e129488-s27061-nid349505-dia-despues-asi-amanece-dolar-cuba-tras-jornada"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "EEUU advierte sobre sanciones por navegar a Cuba sin autorización",
+    "url": "https://www.radiotelevisionmarti.com/a/eeuu-advierte-sobre-sanciones-por-viajar-a-cuba-por-mar-sin-autorizaci%C3%B3n/488671.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "¿Se puede navegar de Florida a Cuba? EEUU advierte que exige permiso",
+    "url": "https://diariodecuba.com/cuba/1798552313_70480.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Holguín condena ataque militar de EEUU contra Cuba y llama a unidad",
+    "url": "https://www.prensa-latina.cu/2026/12/28/holguin-condena-ataque-militar-de-eeuu-contra-cuba-y-llama-a-unidad/"
+   },
+   {
+    "outlet": "Radio Angulo (oficial provincial)",
+    "title": "Repudia Holguín agresión militar de EE.UU. y ratifica disposición de defender la Patria",
+    "url": "https://www.radioangulo.cu/2026/12/28/repudia-holguin-agresion-militar-de-ee-uu-y-ratifica-disposicion-de-defender-la-patria-fotos/"
+   },
+   {
+    "outlet": "¡Ahora! (oficial provincial, Holguín)",
+    "title": "Rechazo a agresión yanqui",
+    "url": "https://www.ahora.cu/es/holguin/27967-rechazo-a-agresion-yanqui"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Base Naval de Guantánamo anuncia cambios en su funcionamiento tras el ataque a Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349425-base-naval-guantanamo-anuncia-cambios-funcionamiento"
+   },
+   {
+    "outlet": "¡Ahora! (oficial provincial, Holguín)",
+    "title": "Primer Ministro participa en sesión de la Asamblea Municipal de Gibara",
+    "url": "https://www.ahora.cu/es/holguin/27968-primer-ministro-participa-en-sesion-de-la-asamblea-municipal-de-gibara"
+   },
+   {
+    "outlet": "CiberCuba (independiente, exilio)",
+    "title": "Luis Alberto García alza la voz tras el ataque de EE.UU. contra Cuba y confiesa su mayor temor: «Queremos vivir»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-29-u65722-e65722-s27065-nid349507-luis-alberto-garcia-alza-voz-tras-ataque-eeuu"
+   },
+   {
+    "outlet": "La Jornada (internacional)",
+    "title": "Artistas y figuras del espectáculo exigen el cese de agresiones a Cuba",
+    "url": "https://www.jornada.com.mx/2026/12/29/espectaculos/a07n1esp"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Declaración de la Unión de Escritores y Artistas de Cuba - UNEAC",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/29/"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Deportistas cubanos exiliados reaccionan a la acción militar de EEUU contra la dictadura",
+    "url": "https://www.radiotelevisionmarti.com/a/deportistas-cubanos-exiliados-reaccionan-a-la-acci%C3%B3n-militar-de-eeuu-contra-la-dictadura/488666.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial provincial, Holguín)",
+    "title": "Holguín reconoce a sus mejores atletas del año 2026",
+    "url": "https://www.ahora.cu/es/deportes/27969-holguin-reconoce-a-sus-mejores-atletas-del-ano-2026"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Oro, plata y bronce: DIARIO DE CUBA elige a los mejores atletas de un 2026 funesto para el deporte estatal",
+    "url": "https://diariodecuba.com/deportes/1798545913_70371.html"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:33",
+    "name": "Titulares: Embajada, vuelos cancelados y sesión de emergencia en la ONU"
+   },
+   {
+    "t": "06:14",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:36",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:13",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:36",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-29",
+  "file": "ventanita-2026-12-29.mp3",
+  "length": 15833804,
+  "duration": "00:13:12",
+  "guid": "ventanita-2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-28",
   "kind": "diario",
   "title": "Lunes 28 de diciembre: ataque de EE. UU. en el puerto de La Habana y ruptura de relaciones diplomáticas",
@@ -3506,10 +3710,11 @@
   ],
   "key": "2026-12-14",
   "file": "ventanita-2026-12-14.mp3",
-  "length": 16032044,
+  "length": 4809716,
   "duration": "00:13:22",
   "guid": "ventanita-2026-12-14",
-  "pubDate": "Mon, 14 Dec 2026 08:45:00 -0700"
+  "pubDate": "Mon, 14 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-13",
@@ -3681,7 +3886,8 @@
   "duration": "00:13:23",
   "guid": "ventanita-2026-12-13",
   "pubDate": "Sun, 13 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-13.mp3"
  },
  {
   "date": "2026-12-13",
@@ -4022,7 +4228,8 @@
   "duration": "00:17:09",
   "guid": "ventanita-semanal-2026-12-13",
   "pubDate": "Sun, 13 Dec 2026 08:00:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-semanal-2026-12-13.mp3"
  },
  {
   "date": "2026-12-12",
