@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-29",
+  "key": "2026-12-29",
+  "file": "x-briefing-2026-12-29.mp3",
+  "title": "X Briefing \u2014 Dec 29, 2026",
+  "description": "The US strike on Cuba overshadowed a continuing debate over alleged research fraud, which drew an official response from federal health officials. Other topics included immigration, religious divisions, and distrust of doctors. A business thread examined how experienced operators could use artificial intelligence to run and acquire small companies. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 7687724,
+  "duration": "00:06:24",
+  "guid": "x-briefing-2026-12-29",
+  "pubDate": "Tue, 29 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-28",
   "key": "2026-12-28",
   "file": "x-briefing-2026-12-28.mp3",
@@ -735,17 +746,5 @@
   "pubDate": "Sat, 31 Oct 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-31.mp3"
- },
- {
-  "date": "2026-10-30",
-  "file": "x-briefing-2026-10-30.mp3",
-  "title": "X Briefing \u2014 Oct 30, 2026",
-  "description": "A record crypto-exchange theft, a hijacked web script that briefly froze a prediction market, and the worst day ever for a tech giant's stock. Also: talk of \"AI psychosis,\" war and midterm turnout, a backlash against gambling sponsorships, and what the tech selloff says about AI spending. Facts first, then clearly labeled analysis, forecasts and business angles.",
-  "length": 2139956,
-  "duration": "00:05:57",
-  "guid": "x-briefing-2026-10-30",
-  "pubDate": "Fri, 30 Oct 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-30.mp3"
  }
 ]
