@@ -1,5 +1,200 @@
 [
  {
+  "date": "2026-12-30",
+  "kind": "diario",
+  "title": "Miércoles 30 de diciembre: regresan algunos vuelos, el papa pide diálogo y el Oriente sigue con restricciones",
+  "summary": "Estados Unidos flexibiliza las restricciones aéreas sobre Cuba, pero mantiene límites en el Oriente; Copa Airlines reanuda sus vuelos. El Consejo de Seguridad de la ONU termina sin resolución, el papa León XIV pide diálogo y continúa el caso de Manuel Cuesta Morúa. En Holguín y el Oriente: pronóstico eléctrico y producción de néctares con socios privados. En El chisme de la cocina, opiniones de artistas, la programación de fin de año en Santiago de Cuba y la despedida a Olga Connor. Después, El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Restricción de las operaciones de Copa Airlines al horario diurno, aeropuertos afectados por la suspensión de American Airlines (incluidos Holguín y Santiago de Cuba) y extensión de las cancelaciones de Air Europa hasta el 4 de enero: detalles según CiberCuba.",
+   "Valoración de Donald Trump sobre las conversaciones de Marco Rubio con representantes cubanos: según Martí Noticias, una sola fuente consultada.",
+   "Acción urgente del Comité contra la Desaparición Forzada de la ONU por Manuel Cuesta Morúa: según Diario de Cuba, que cita al Consejo para la Transición Democrática en Cuba.",
+   "Pronóstico eléctrico y avería en la termoeléctrica de Felton: informe oficial publicado por Granma; sin contraste independiente.",
+   "Producción conjunta de néctares en la fábrica Turquino de Holguín: Radio Angulo y Directorio Cubano se basan en declaraciones del mismo director; las limitaciones por combustible e insumos, según Directorio Cubano.",
+   "Video de Yanet Friol (Alegría Cubana): según CiberCuba, una sola fuente consultada.",
+   "Mensajes de Gente de Zona, Yotuel y El Funky: según El Nacional, una sola fuente consultada.",
+   "Mensaje de Willy Chirino: según Martí Noticias, una sola fuente consultada.",
+   "Declaraciones de Fátima Patterson y programación cultural de fin de año en Santiago de Cuba: según Sierra Maestra, una sola fuente consultada.",
+   "Declaración del ICAIC: según Granma, una sola fuente consultada."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "EE UU flexibiliza las restricciones aéreas sobre Cuba, aunque mantiene límites en el este",
+    "url": "https://www.14ymedio.com/cuba/ee-uu-flexibiliza-restricciones-aereas_1_1135129.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "EEUU reabre casi todo el espacio aéreo de Cuba, pero mantiene vedadas estas zonas",
+    "url": "https://diariodecuba.com/cuba/1798589608_70497.html"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Vuelos a Cuba tras ataque militar de EE.UU: ¿qué aerolíneas reanudan sus operaciones y cuáles siguen suspendidas?",
+    "url": "https://www.cibercuba.com/noticias/2026-12-30-u1-e129488-s27061-nid349623-vuelos-cuba-tras-ataque-militar-eeuu-aerolineas"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla - Infobae",
+    "url": "https://www.infobae.com/estados-unidos/2026/12/30/estados-unidos-flexibilizo-las-restricciones-aereas-sobre-cuba-pero-mantiene-limitaciones-en-el-este-de-la-isla/"
+   },
+   {
+    "outlet": "Infobae (internacional)",
+    "title": "La ONU cerró su sesión de emergencia sobre Cuba sin aprobar resoluciones - Infobae",
+    "url": "https://www.infobae.com/cuba/2026/12/29/el-consejo-de-seguridad-de-la-onu-cerro-su-sesion-y-pidio-evitar-una-escalada-entre-estados-unidos-y-cuba/"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "El Consejo concluye una sesión áspera sin resolución",
+    "url": "https://www.14ymedio.com/internacional/consejo-seguridad-onu-concluye-sesion-aspera-sin-resolucion-sobre-cuba_1_1135117.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Amplio repudio desde el Consejo de Seguridad de la ONU a la agresión militar de Estados Unidos contra Cuba",
+    "url": "https://www.granma.cu/mundo/2026-12-29/amplio-repudio-desde-el-consejo-de-seguridad-de-la-onu-a-la-agresion-militar-de-estados-unidos-contra-cuba-29-12-2026-16-12-42"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Mike Waltz defiende ante la ONU el ataque de EEUU contra el régimen de La Habana",
+    "url": "https://www.radiotelevisionmarti.com/a/mike-waltz-defiende-ante-la-onu-el-ataque-de-eeuu-contra-el-r%C3%A9gimen-de-la-habana/488726.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El papa León XIV pide a Washington y La Habana evitar la 'espiral de violencia'",
+    "url": "https://diariodecuba.com/cuba/1798634264_70502.html"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "León XIV llama al diálogo y a respetar la soberanía de Cuba",
+    "url": "https://www.prensa-latina.cu/2026/12/30/leon-xiv-llama-al-dialogo-y-a-respetar-la-soberania-de-cuba/"
+   },
+   {
+    "outlet": "Prensa Latina (oficial)",
+    "title": "Síntesis de Cuba - Noticias Prensa Latina",
+    "url": "https://www.prensa-latina.cu/2026/12/30/sintesis-de-cuba-635/"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Trump y sus aliados firman una declaración conjunta sobre Cuba e instan al régimen a no aumentar la violencia contra su pueblo",
+    "url": "https://www.cibercuba.com/noticias/2026-12-30-u1-e13-s27061-nid349642-trump-sus-aliados-firman-declaracion-conjunta-cuba"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trump dice que conversaciones con Cuba son “extraordinariamente positivas” y suma respaldo regional",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-dice-que-conversaciones-con-cuba-son-extraordinariamente-positivas-y-suma-respaldo-regional/488788.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "El Comité contra la Desaparición Forzada activa una acción urgente por Manuel Cuesta Morúa",
+    "url": "https://diariodecuba.com/derechos-humanos/1798628864_70500.html"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Afectaciones al servicio eléctrico para hoy miércoles",
+    "url": "https://www.granma.cu/cuba/2026-12-30/afectaciones-al-servicio-electrico-para-hoy-miercoles-30-12-2026-09-12-13"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Favorece industria Turquino producciones cooperadas con privados en Holguín",
+    "url": "https://www.radioangulo.cu/2026/12/29/favorece-industria-turquino-producciones-cooperadas-con-privados-en-holguin/"
+   },
+   {
+    "outlet": "Directorio Cubano (independiente)",
+    "title": "Néctares en Holguín: los privados ponen el azúcar y Turquino los envasa",
+    "url": "https://www.directoriocubano.info/noticias/economia/nectares-holguin-turquino-privados/"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Alegría Cubana se sincera desde Italia tras el ataque de EE.UU. a Cuba: «No hay libertad sin sacrificio»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-30-u65722-e65722-s27065-nid349634-alegria-cubana-sincera-italia-tras-ataque-eeuu"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Emilio Estefan reacciona al ataque de EE.UU. a Cuba: «Qué emoción despertar con una noticia histórica»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-30-u1-e43231-s27061-nid349644-emilio-estefan-reacciona-al-ataque-eeuu-cuba-emocion"
+   },
+   {
+    "outlet": "El Nacional (internacional)",
+    "title": "Emilio Estefan y Gente de Zona entre artistas que esperan cambio en Cuba",
+    "url": "https://www.elnacional.com/2026/12/emilio-estefan-y-gente-de-zona-entre-los-artistas-que-esperan-un-cambio-en-cuba/"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Willy Chirino envía un mensaje a Cuba y hace un llamado a los militares",
+    "url": "https://www.radiotelevisionmarti.com/a/willy-chirino-env%C3%ADa-un-mensaje-a-cuba-y-hace-un-llamado-a-los-militares/488786.html"
+   },
+   {
+    "outlet": "Sierra Maestra (oficial, Santiago de Cuba)",
+    "title": "Fátima Patterson: \"Cuba quiere la paz, Cuba quiere vivir en paz\"",
+    "url": "https://sierramaestra.cu/index.php/cultura/item/16993-fatima-patterson-cuba-quiere-la-paz-cuba-quiere-vivir-en-paz"
+   },
+   {
+    "outlet": "Sierra Maestra (oficial, Santiago de Cuba)",
+    "title": "Santiago de Cuba despide el año con ferias y espectáculos artísticos - Periódico Sierra Maestra",
+    "url": "https://sierramaestra.cu/index.php/item/16992-santiago-de-cuba-despide-el-ano-con-ferias-y-espectaculos-artisticos"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "El ICAIC también condena la agresión militar contra Cuba",
+    "url": "https://www.granma.cu/cultura/2026-12-29/el-icaic-tambien-condena-la-agresion-militar-contra-cuba"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Fallece en Miami la periodista cubana Olga Connor, figura histórica del exilio | DIARIO DE CUBA",
+    "url": "https://diariodecuba.com/cultura/1798581960_70492.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Muere Olga Connor, cronista de la vida cultural del exilio cubano en Miami",
+    "url": "https://www.14ymedio.com/cuba/migracion/muere-olga-connor-cronista-vida-cultural-exilio-cubano-miami_1_1135137.html"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:32",
+    "name": "Titulares: Regresan vuelos, llamados al diálogo y noticias de Holguín"
+   },
+   {
+    "t": "05:00",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "08:55",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "10:38",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:17",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-30",
+  "file": "ventanita-2026-12-30.mp3",
+  "length": 15462284,
+  "duration": "00:12:53",
+  "guid": "ventanita-2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-29",
   "kind": "diario",
   "title": "Martes 29 de diciembre: vuelos cancelados, diplomáticos a la espera y la crisis cubana llega a la ONU",
@@ -3544,10 +3739,11 @@
   ],
   "key": "2026-12-15",
   "file": "ventanita-2026-12-15.mp3",
-  "length": 15740204,
+  "length": 4722236,
   "duration": "00:13:07",
   "guid": "ventanita-2026-12-15",
-  "pubDate": "Tue, 15 Dec 2026 08:45:00 -0700"
+  "pubDate": "Tue, 15 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-14",
@@ -3714,7 +3910,8 @@
   "duration": "00:13:22",
   "guid": "ventanita-2026-12-14",
   "pubDate": "Mon, 14 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-14.mp3"
  },
  {
   "date": "2026-12-13",
