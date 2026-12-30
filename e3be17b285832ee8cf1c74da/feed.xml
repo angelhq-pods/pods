@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:33:00 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:27:07 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Dec 30, 2026</title>
+      <description>A daily briefing on organ transplant arrangements for foreign patients, the continuing dispute over the US strike on Cuba, and allegations of research fraud. It also covers prayer, parenting and children's social media, plus a lighter look at luck and the luxury industry. The episode closes with tracked predictions and a business idea. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A daily briefing on organ transplant arrangements for foreign patients, the continuing dispute over the US strike on Cuba, and allegations of research fraud. It also covers prayer, parenting and children's social media, plus a lighter look at luck and the luxury industry. The episode closes with tracked predictions and a business idea. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-12-30.mp3" length="8067404" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 29, 2026</title>
       <description>The US strike on Cuba overshadowed a continuing debate over alleged research fraud, which drew an official response from federal health officials. Other topics included immigration, religious divisions, and distrust of doctors. A business thread examined how experienced operators could use artificial intelligence to run and acquire small companies. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -661,17 +672,6 @@
       <guid isPermaLink="false">x-briefing-2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:05:44</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>X Briefing — Oct 31, 2026</title>
-      <description>An undercover report on alleged no-show Medicaid home-care billing and the wider fraud crackdown, a constitutional-court standoff in Poland and how it's being framed ahead of the U.S. midterms, and a sharp tech-led market selloff met with buy-the-dip calls. Also: GLP-1 drugs and the rise of "functional food." Facts first, then clearly labeled analysis, forecasts and business angles.</description>
-      <itunes:summary>An undercover report on alleged no-show Medicaid home-care billing and the wider fraud crackdown, a constitutional-court standoff in Poland and how it's being framed ahead of the U.S. midterms, and a sharp tech-led market selloff met with buy-the-dip calls. Also: GLP-1 drugs and the rise of "functional food." Facts first, then clearly labeled analysis, forecasts and business angles.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-31.mp3" length="2028068" type="audio/mpeg"/>
-      <guid isPermaLink="false">x-briefing-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 06:00:00 -0700</pubDate>
-      <itunes:duration>00:05:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

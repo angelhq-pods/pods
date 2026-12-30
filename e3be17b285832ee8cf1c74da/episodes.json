@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-30",
+  "key": "2026-12-30",
+  "file": "x-briefing-2026-12-30.mp3",
+  "title": "X Briefing \u2014 Dec 30, 2026",
+  "description": "A daily briefing on organ transplant arrangements for foreign patients, the continuing dispute over the US strike on Cuba, and allegations of research fraud. It also covers prayer, parenting and children's social media, plus a lighter look at luck and the luxury industry. The episode closes with tracked predictions and a business idea. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8067404,
+  "duration": "00:06:43",
+  "guid": "x-briefing-2026-12-30",
+  "pubDate": "Wed, 30 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-29",
   "key": "2026-12-29",
   "file": "x-briefing-2026-12-29.mp3",
@@ -734,17 +745,5 @@
   "pubDate": "Sun, 01 Nov 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-01.mp3"
- },
- {
-  "date": "2026-10-31",
-  "file": "x-briefing-2026-10-31.mp3",
-  "title": "X Briefing \u2014 Oct 31, 2026",
-  "description": "An undercover report on alleged no-show Medicaid home-care billing and the wider fraud crackdown, a constitutional-court standoff in Poland and how it's being framed ahead of the U.S. midterms, and a sharp tech-led market selloff met with buy-the-dip calls. Also: GLP-1 drugs and the rise of \"functional food.\" Facts first, then clearly labeled analysis, forecasts and business angles.",
-  "length": 2028068,
-  "duration": "00:05:38",
-  "guid": "x-briefing-2026-10-31",
-  "pubDate": "Sat, 31 Oct 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-10-31.mp3"
  }
 ]
