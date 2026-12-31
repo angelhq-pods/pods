@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-31",
+  "kind": "diario",
+  "title": "Jueves 31 de diciembre: nueva alerta de Estados Unidos, gestiones diplomáticas y tensión en Holguín al cerrar el año",
+  "summary": "Estados Unidos recomienda a sus ciudadanos considerar salir de Cuba y continúan las cancelaciones de vuelos. Putin habla con Trump sobre la crisis, se conocen detalles de la evaluación de la CIA sobre los drones cubanos y Manuel Cuesta Morúa sale de prisión. En Holguín y el Oriente: preparación defensiva, reportes de vecinos, restricciones aéreas y planes agrícolas. Además, el pronóstico eléctrico para esta noche. En El chisme de la cocina, Yotuel, Susana Pérez, cultura y deporte santiaguero. Después, El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Al menos 104 vuelos cancelados entre Miami y Cuba: según CiberCuba, que cita a CBS News Miami.",
+   "Evaluación de la CIA sobre los drones cubanos: informes periodísticos basados en fuentes no identificadas, recogidos por Diario de Cuba y Cubadebate.",
+   "Condiciones de arresto domiciliario y multa de Manuel Cuesta Morúa: según Diario de Cuba, que cita a la organización del opositor.",
+   "Presencia policial con armas largas y posibles evacuaciones en Holguín: testimonios publicados por Diario de Cuba, que no pudo verificarlos de forma independiente; sin confirmación oficial.",
+   "Vigilancia policial en Holguín: testimonio recogido por Martí Noticias.",
+   "Planes agrícolas de Holguín para 2027: según Radio Angulo.",
+   "Pronóstico eléctrico: parte oficial de la Unión Eléctrica publicado por Granma y Directorio Cubano.",
+   "Mensajes de fin de año de Miguel Díaz-Canel: según Granma y Sierra Maestra.",
+   "Testimonios de habaneros: reportaje de la BBC.",
+   "Videos de Yotuel y Susana Pérez: según CiberCuba.",
+   "Feria Internacional del Libro: cifras oficiales publicadas por Granma.",
+   "Balance deportivo de Santiago de Cuba: según Sierra Maestra."
+  ],
+  "sources": [
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "EE UU recomienda a sus ciudadanos abandonar Cuba en una nueva alerta de seguridad",
+    "url": "https://www.14ymedio.com/cuba/ee-uu-recomienda-ciudadanos-abandonar-cuba-nueva-alerta-seguridad_1_1135167.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Aviones de EEUU operan al este de Cuba y la Embajada pide a sus ciudadanos salir de la Isla",
+    "url": "https://diariodecuba.com/cuba/1798710265_70525.html"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Crece la incertidumbre en el aeropuerto de Miami: ya son al menos 104 los vuelos cancelados con Cuba",
+    "url": "https://www.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349765-miami-suma-104-vuelos-hacia-cuba-visperas-ano-nuevo"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Putin llama a Trump para hablar de Cuba y actúa como intermediario de Díaz-Canel",
+    "url": "https://diariodecuba.com/cuba/1798661158_70513.html"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Putin aborda con Trump las propuestas de Díaz-Canel para superar la crisis entre Cuba y Estados Unidos",
+    "url": "https://www.cibercuba.com/noticias/2026-12-30-u1-e129488-s27061-nid349690-putin-aborda-trump-propuestas-diaz-canel-superar"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Putin y Trump discuten la cuestión de Cuba en su conversación telefónica",
+    "url": "https://www.radioangulo.cu/2026/12/30/putin-y-trump-discuten-la-cuestion-de-cuba-en-su-conversacion-telefonica/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "No hubo contactos con EEUU 'antes, durante ni después del ataque', dice La Habana",
+    "url": "https://diariodecuba.com/cuba/1798676575_70524.html"
+   },
+   {
+    "outlet": "BBC (internacional)",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help - BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La CIA concluye que los drones cubanos no llegaban a EEUU y la Casa Blanca invoca el paso de gas",
+    "url": "https://diariodecuba.com/cuba/1798712801_70526.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "CIA concluye que drones cubanos no representaban una amenaza directa para Estados Unidos",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/30/cia-concluye-que-drones-cubanos-no-representaban-una-amenaza-directa-para-estados-unidos/"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "'Instigación a delinquir': la acusación contra Cuesta Morúa tras 57 horas preso",
+    "url": "https://diariodecuba.com/derechos-humanos/1798715464_70527.html"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Salvador Valdés Mesa comprueba alistamiento del sistema defensivo territorial en Holguín",
+    "url": "https://www.ahora.cu/es/holguin/27978-salvador-valdes-mesa-comprueba-alistamiento-del-sistema-defensivo-territorial-en-holguin"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Crece la tensión en el oriente de Cuba: vecinos reportan evacuaciones y armas largas",
+    "url": "https://diariodecuba.com/cuba/1798723799_70529.html"
+   },
+   {
+    "outlet": "El Mundo (internacional)",
+    "title": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+    "url": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Tensión y vigilancia en el oriente de Cuba tras la operación militar de EEUU",
+    "url": "https://www.radiotelevisionmarti.com/a/tensi%C3%B3n-y-vigilancia-en-el-oriente-de-cuba-tras-la-operaci%C3%B3n-militar-de-eeuu/488819.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Los aviones cisterna de EE UU siguen dando vueltas frente a la costa oriental de Cuba",
+    "url": "https://www.14ymedio.com/cuba/aviones-cisterna-ee-uu-siguen-dando-vueltas-costa-oriental-cuba_1_1135170.html"
+   },
+   {
+    "outlet": "Radio Angulo (oficial, Holguín)",
+    "title": "Proyecta Holguín sembrar 80 mil hectáreas agrícolas durante 2027",
+    "url": "https://www.radioangulo.cu/2026/12/31/proyecta-holguin-sembrar-80-mil-hectareas-agricolas-durante-2027/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Afectaciones al servicio eléctrico para hoy jueves",
+    "url": "https://www.granma.cu/cuba/2026-12-31/afectaciones-al-servicio-electrico-para-hoy-jueves-31-12-2026-08-12-03"
+   },
+   {
+    "outlet": "Directorio Cubano (independiente)",
+    "title": "Apagones en Cuba: prevén 850 MW de afectación en el pico de Fin de Año",
+    "url": "https://www.directoriocubano.info/noticias/apagones-cuba-fin-de-ano-2026-actualizacion-20261231/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Felicita Díaz-Canel al «mil veces heroico pueblo de Cuba»",
+    "url": "https://www.granma.cu/cuba/2026-12-31/felicita-diaz-canel-al-mil-veces-heroico-pueblo-de-cuba-31-12-2026-08-12-12"
+   },
+   {
+    "outlet": "Sierra Maestra (oficial, Santiago de Cuba)",
+    "title": "Díaz-Canel: Cuba celebrará el 1.º de enero con dignidad",
+    "url": "https://sierramaestra.cu/index.php/titulares/item/16996-diaz-canel-cuba-celebrara-el-1-de-enero-con-dignidad"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Yotuel corrige a la prensa latinoamericana tras el ataque de EE.UU. a Cuba: «Cuba atraviesa el mejor momento de la historia»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-31-u65722-e65722-s27065-nid349775-yotuel-corrige-prensa-latinoamericana-tras-ataque"
+   },
+   {
+    "outlet": "CiberCuba (exilio)",
+    "title": "Susana Pérez revela lo que le hizo llorar en una agencia de envíos a Cuba y cuenta el drama de su tía de 95 años: «Díganme cuál es la solución»",
+    "url": "https://www.cibercuba.com/noticias/2026-12-31-u65722-e65722-s27065-nid349776-susana-perez-revela-le-hizo-llorar-agencia-envios"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "«Nuestra Patria merece que sigamos haciendo arte»",
+    "url": "https://www.granma.cu/cultura/2026-12-30/nuestra-patria-merece-que-sigamos-haciendo-arte-30-12-2026-15-12-53"
+   },
+   {
+    "outlet": "Sierra Maestra (oficial, Santiago de Cuba)",
+    "title": "Hitos del deporte santiaguero durante un complejo año 2026",
+    "url": "https://sierramaestra.cu/index.php/deportes/item/16994-hitos-del-deporte-santiaguero-durante-un-complejo-ano-2026"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:30",
+    "name": "Titulares: Nuevas alertas, diplomacia y tensión en el Oriente"
+   },
+   {
+    "t": "05:50",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:37",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:17",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:43",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2026-12-31",
+  "file": "ventanita-2026-12-31.mp3",
+  "length": 16109804,
+  "duration": "00:13:25",
+  "guid": "ventanita-2026-12-31",
+  "pubDate": "Thu, 31 Dec 2026 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-30",
   "kind": "diario",
   "title": "Miércoles 30 de diciembre: regresan algunos vuelos, el papa pide diálogo y el Oriente sigue con restricciones",
@@ -3544,10 +3736,11 @@
   ],
   "key": "2026-12-16",
   "file": "ventanita-2026-12-16.mp3",
-  "length": 16340684,
+  "length": 4902380,
   "duration": "00:13:37",
   "guid": "ventanita-2026-12-16",
-  "pubDate": "Wed, 16 Dec 2026 08:45:00 -0700"
+  "pubDate": "Wed, 16 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-15",
@@ -3743,7 +3936,8 @@
   "duration": "00:13:07",
   "guid": "ventanita-2026-12-15",
   "pubDate": "Tue, 15 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-15.mp3"
  },
  {
   "date": "2026-12-14",
