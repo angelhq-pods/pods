@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-31",
+  "key": "2026-12-31",
+  "file": "x-briefing-2026-12-31.mp3",
+  "title": "X Briefing \u2014 Dec 31, 2026",
+  "description": "A daily briefing on reactions to the Pope's call for dialogue between the United States and Cuba, continued controversy over organ transplants, layoffs, and subscription cancellations. It also covers Christian prayer, friendship, Bitcoin's proposed security upgrade, and luxury consumption. The episode closes with tracked predictions and a business idea. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 8189804,
+  "duration": "00:06:49",
+  "guid": "x-briefing-2026-12-31",
+  "pubDate": "Thu, 31 Dec 2026 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-30",
   "key": "2026-12-30",
   "file": "x-briefing-2026-12-30.mp3",
@@ -733,17 +744,5 @@
   "pubDate": "Sun, 01 Nov 2026 07:30:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-01.mp3"
- },
- {
-  "date": "2026-11-01",
-  "file": "x-briefing-2026-11-01.mp3",
-  "title": "X Briefing \u2014 Nov 1, 2026",
-  "description": "New reporting on Iranian strike damage to U.S. bases in the Middle East and the delayed release of satellite imagery, plus a debate on the right over whether Poland's constitutional-court standoff matters to \"America First.\" Also: buy-the-dip and holiday-rally market calls, AI regulation, and online businesses as a path to more family time. Facts first, then clearly labeled analysis, a forecast and business angles.",
-  "length": 2062628,
-  "duration": "00:05:44",
-  "guid": "x-briefing-2026-11-01",
-  "pubDate": "Sun, 01 Nov 2026 06:00:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-01.mp3"
  }
 ]
