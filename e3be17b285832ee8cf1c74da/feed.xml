@@ -6,7 +6,7 @@
     <atom:link href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private daily audio briefing on what a handful of influential X accounts are saying: themes, engagement, analysis and business angles. By Mr. X.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:30:53 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:31:57 -0700</lastBuildDate>
     <itunes:author>Mr. X</itunes:author>
     <itunes:owner><itunes:name>Mr. X</itunes:name></itunes:owner>
     <itunes:image href="https://angelhq-pods.github.io/pods/e3be17b285832ee8cf1c74da/x-briefing-cover-v3.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>X Briefing — Jan 1, 2027</title>
+      <description>A New Year's Day briefing on the disruptions in Strasbourg churches, immigration and refugee policy, and the future of Texas under Democratic leadership. It also covers stock buybacks, family wealth and entrepreneurship, open artificial intelligence, and humanoid robots. The episode closes with tracked predictions and a business idea. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
+      <itunes:summary>A New Year's Day briefing on the disruptions in Strasbourg churches, immigration and refugee policy, and the future of Texas under Democratic leadership. It also covers stock buybacks, family wealth and entrepreneurship, open artificial intelligence, and humanoid robots. The episode closes with tracked predictions and a business idea. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-2027-01-01.mp3" length="7999724" type="audio/mpeg"/>
+      <guid isPermaLink="false">x-briefing-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0700</pubDate>
+      <itunes:duration>00:06:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>X Briefing — Dec 31, 2026</title>
       <description>A daily briefing on reactions to the Pope's call for dialogue between the United States and Cuba, continued controversy over organ transplants, layoffs, and subscription cancellations. It also covers Christian prayer, friendship, Bitcoin's proposed security upgrade, and luxury consumption. The episode closes with tracked predictions and a business idea. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
@@ -195,7 +206,7 @@
       <title>7-Day X Recap — Dec 17, 2026</title>
       <description>A special eight-day catch-up told as one story: a rate hike that was called correctly, a rally that wasn't, and a week when the anger turned on its own side. Plus a twelve-day retirement-account lockout, a famous investor's will, and a running thread on aging and health. Ends with which tracked predictions were graded, the new calls, and what to watch next. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</description>
       <itunes:summary>A special eight-day catch-up told as one story: a rate hike that was called correctly, a rally that wasn't, and a week when the anger turned on its own side. Plus a twelve-day retirement-account lockout, a famous investor's will, and a running thread on aging and health. Ends with which tracked predictions were graded, the new calls, and what to watch next. Music: «Lofi Beat Loop Schmoop» by Seth_Makes_Sounds (Freesound, CC0 1.0).</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-17.mp3" length="13190924" type="audio/mpeg"/>
+      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-12-17.mp3" length="3957380" type="audio/mpeg"/>
       <guid isPermaLink="false">x-briefing-weekly-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 07:30:00 -0700</pubDate>
       <itunes:duration>00:11:00</itunes:duration>
@@ -661,17 +672,6 @@
       <guid isPermaLink="false">x-briefing-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:00:00 -0700</pubDate>
       <itunes:duration>00:05:09</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Weekly X Recap — Nov 1, 2026</title>
-      <description>A weekly recap of the week before the midterms: AI and white-collar job anxiety, record crypto and prediction-market hacks, foreign political crises used as turnout arguments, and the Iran war's return to the headlines. Covers which themes audiences endorsed versus merely viewed, how a set of commentators interacted, and the week's market calls. Facts first, then clearly labeled analysis, forecasts and speculative business angles.</description>
-      <itunes:summary>A weekly recap of the week before the midterms: AI and white-collar job anxiety, record crypto and prediction-market hacks, foreign political crises used as turnout arguments, and the Iran war's return to the headlines. Covers which themes audiences endorsed versus merely viewed, how a set of commentators interacted, and the week's market calls. Facts first, then clearly labeled analysis, forecasts and speculative business angles.</itunes:summary>
-      <enclosure url="https://rxzxcmttbfwtffgcjgzs.supabase.co/functions/v1/analytics-media/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-01.mp3" length="2385548" type="audio/mpeg"/>
-      <guid isPermaLink="false">x-briefing-weekly-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 07:30:00 -0700</pubDate>
-      <itunes:duration>00:06:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

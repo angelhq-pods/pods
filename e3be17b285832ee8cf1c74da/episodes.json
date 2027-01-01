@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-01",
+  "key": "2027-01-01",
+  "file": "x-briefing-2027-01-01.mp3",
+  "title": "X Briefing \u2014 Jan 1, 2027",
+  "description": "A New Year's Day briefing on the disruptions in Strasbourg churches, immigration and refugee policy, and the future of Texas under Democratic leadership. It also covers stock buybacks, family wealth and entrepreneurship, open artificial intelligence, and humanoid robots. The episode closes with tracked predictions and a business idea. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
+  "length": 7999724,
+  "duration": "00:06:40",
+  "guid": "x-briefing-2027-01-01",
+  "pubDate": "Fri, 01 Jan 2027 06:00:00 -0700"
+ },
+ {
   "date": "2026-12-31",
   "key": "2026-12-31",
   "file": "x-briefing-2026-12-31.mp3",
@@ -181,10 +192,11 @@
   "file": "x-briefing-weekly-2026-12-17.mp3",
   "title": "7-Day X Recap \u2014 Dec 17, 2026",
   "description": "A special eight-day catch-up told as one story: a rate hike that was called correctly, a rally that wasn't, and a week when the anger turned on its own side. Plus a twelve-day retirement-account lockout, a famous investor's will, and a running thread on aging and health. Ends with which tracked predictions were graded, the new calls, and what to watch next. Music: \u00abLofi Beat Loop Schmoop\u00bb by Seth_Makes_Sounds (Freesound, CC0 1.0).",
-  "length": 13190924,
+  "length": 3957380,
   "duration": "00:11:00",
   "guid": "x-briefing-weekly-2026-12-17",
-  "pubDate": "Thu, 17 Dec 2026 07:30:00 -0700"
+  "pubDate": "Thu, 17 Dec 2026 07:30:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-09",
@@ -731,18 +743,5 @@
   "pubDate": "Mon, 02 Nov 2026 06:00:00 -0700",
   "compact": true,
   "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-2026-11-02.mp3"
- },
- {
-  "date": "2026-11-01",
-  "key": "weekly-2026-11-01",
-  "file": "x-briefing-weekly-2026-11-01.mp3",
-  "title": "Weekly X Recap \u2014 Nov 1, 2026",
-  "description": "A weekly recap of the week before the midterms: AI and white-collar job anxiety, record crypto and prediction-market hacks, foreign political crises used as turnout arguments, and the Iran war's return to the headlines. Covers which themes audiences endorsed versus merely viewed, how a set of commentators interacted, and the week's market calls. Facts first, then clearly labeled analysis, forecasts and speculative business angles.",
-  "length": 2385548,
-  "duration": "00:06:38",
-  "guid": "x-briefing-weekly-2026-11-01",
-  "pubDate": "Sun, 01 Nov 2026 07:30:00 -0700",
-  "compact": true,
-  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/e3be17b285832ee8cf1c74da/episodes/x-briefing-weekly-2026-11-01.mp3"
  }
 ]
