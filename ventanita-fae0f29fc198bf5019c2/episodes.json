@@ -1,5 +1,181 @@
 [
  {
+  "date": "2027-01-01",
+  "kind": "diario",
+  "title": "Viernes 1 de enero: señales de diálogo, mensajes de Año Nuevo y noticias de Holguín al empezar 2027",
+  "summary": "Cuba comienza 2027 con señales de posible diálogo entre La Habana y Washington, mientras Donald Trump mantiene abiertas todas las opciones. Repasamos los mensajes de Año Nuevo, la situación en La Habana y, en Holguín y el Oriente, los datos de salud, la feria de fin de año y las restricciones aéreas. En El chisme de la cocina, la Letra del Año, la música cubana en México, las fiestas de Santiago de Cuba, el baloncesto holguinero y Pelusín del Monte. Después, El Juzgado de la Ventanita y el chiste del día.",
+  "unconfirmed": [
+   "Avances en los contactos entre Marco Rubio y Raúl Guillermo Rodríguez Castro: según El Nuevo Herald, que cita una única fuente anónima; recogido por CiberCuba y 14ymedio.",
+   "Precio de una bolsa de pan en una panadería privada de La Habana: según 14ymedio.",
+   "Cotización informal del dólar y del euro: según CiberCuba.",
+   "Nacimientos y mortalidad infantil en Holguín: cifras oficiales publicadas por ¡Ahora!.",
+   "Feria de fin de año en Los Chinos, Holguín: crónica de ¡Ahora!.",
+   "Restricciones aéreas: avisos aeronáuticos recogidos por Diario de Cuba y CiberCuba, con algunas fechas distintas.",
+   "Adelanto de la Letra del Año de la Comisión Miguel Febles Padrón: según 14ymedio.",
+   "Presentación del musical Buena Vista Social Club en Ciudad de México: según El Universal.",
+   "Programa cultural de Santiago de Cuba: según Sierra Maestra.",
+   "Baloncesto entre Holguín y Puerto Padre: según Tiempo21.",
+   "Celebración por los setenta años de Pelusín del Monte: según Granma."
+  ],
+  "sources": [
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Habana cambia el tono y se abre al diálogo con EEUU tras romper relaciones",
+    "url": "https://diariodecuba.com/cuba/1798808273_70539.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Díaz-Canel ofrece diálogo 'sin precondiciones' y Raúl Castro rompe el silencio",
+    "url": "https://diariodecuba.com/cuba/1798802627_70537.html"
+   },
+   {
+    "outlet": "CiberCuba (medio del exilio)",
+    "title": "Fernández de Cossío dice a AP que «existe la posibilidad de un encuentro presencial» con EE.UU. pese a la ruptura de relaciones",
+    "url": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349858-fernandez-cossio-dice-ap-existe-posibilidad"
+   },
+   {
+    "outlet": "CiberCuba (medio del exilio)",
+    "title": "El Nuevo Herald revela que una fuente habla de avances en las conversaciones entre Rubio y «El Cangrejo»",
+    "url": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349865-nuevo-herald-fuente-habla-avances-canal-rubio"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "“Los Castro preferirían morir antes que huir del país”",
+    "url": "https://www.14ymedio.com/cuba/castro-preferirian-morir-huir-pais_1_1135188.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Trump no descarta más ataques y cree que los Castro 'se acabarán yendo'",
+    "url": "https://diariodecuba.com/cuba/1798795740_70536.html"
+   },
+   {
+    "outlet": "Martí Noticias (financiado por EE. UU.)",
+    "title": "Trump sobre Cuba: \"Todas las opciones están abiertas\"",
+    "url": "https://www.radiotelevisionmarti.com/a/trump-sobre-cuba-todas-las-opciones-est%C3%A1n-abiertas/488937.html"
+   },
+   {
+    "outlet": "Cubadebate (oficial)",
+    "title": "Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la Revolución",
+    "url": "http://www.cubadebate.cu/noticias/2026/12/31/raul-castro-felicita-al-heroico-pueblo-cuba-por-aniversario-68-de-la-revolucion/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Felicita Díaz-Canel al «mil veces heroico pueblo de Cuba»",
+    "url": "https://www.granma.cu/cuba/2026-12-31/felicita-diaz-canel-al-mil-veces-heroico-pueblo-de-cuba-31-12-2026-08-12-12"
+   },
+   {
+    "outlet": "El País (internacional)",
+    "title": "Cuba marks 68 years of the Revolution under heavy security, with Trump’s threat looming and uncertainty running high",
+    "url": "https://english.elpais.com/international/2027-01-01/cuba-marks-68-years-of-the-revolution-under-heavy-security-with-trumps-threat-looming-and-uncertainty-running-high.html"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Despedir el año en una cola para comprar pan",
+    "url": "https://www.14ymedio.com/cuba/despedir-ano-cola-comprar-pan_1_1135179.html"
+   },
+   {
+    "outlet": "CiberCuba (medio del exilio)",
+    "title": "Sube el precio del dólar en el mercado negro en Cuba este 1 de enero de 2027",
+    "url": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199370-s27061-nid349899-sube-precio-dolar-mercado-negro-cuba-este-1-enero"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Holguín vuelve a repetir hazaña",
+    "url": "https://www.ahora.cu/es/holguin/27983-holguin-vuelve-a-repetir-hazana-2"
+   },
+   {
+    "outlet": "¡Ahora! (oficial, Holguín)",
+    "title": "Mucho ruido y pocas nueces en Feria de Fin de año",
+    "url": "https://www.ahora.cu/es/holguin/27979-mucho-ruido-y-pocas-nueces-en-feria-de-fin-de-ano"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "Cierres aéreos en Guantánamo y aviones cisternas cerca de Cuba: lo que se sabe",
+    "url": "https://diariodecuba.com/cuba/1798806438_70538.html"
+   },
+   {
+    "outlet": "CiberCuba (medio del exilio)",
+    "title": "EE.UU. amplía las restricciones aéreas en Guantánamo y Cuba mantiene activas zonas peligrosas",
+    "url": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349862-eeuu-amplia-restricciones-aereas-guantanamo-cuba"
+   },
+   {
+    "outlet": "14ymedio (independiente)",
+    "title": "Los yorubas oficialistas auguran prosperidad económica y los independientes, el vencimiento de los enemigos",
+    "url": "https://www.14ymedio.com/cuba/yorubas-oficialistas-auguran-prosperidad-economica_1_1135191.html"
+   },
+   {
+    "outlet": "Diario de Cuba (independiente)",
+    "title": "La Letra del Año de la Asociación Yoruba augura 'un crecimiento y desarrollo económico' para Cuba en 2027",
+    "url": "https://diariodecuba.com/cuba/1798812923_70541.html"
+   },
+   {
+    "outlet": "El Universal (internacional, México)",
+    "title": "“¡Cuba libre!” se escucha en Reforma al despedir el 2026; música cubana pone a bailar a los asistentes en festejos de Año Nuevo",
+    "url": "https://www.eluniversal.com.mx/espectaculos/cuba-libre-se-escucha-en-reforma-al-despedir-el-2026-musica-cubana-pone-a-bailar-a-los-asistentes-en-festejos-de-ano-nuevo/"
+   },
+   {
+    "outlet": "Sierra Maestra (oficial, Santiago de Cuba)",
+    "title": "Fiesta a la bandera y más en Santiago de Cuba para despedida y recibimiento de año",
+    "url": "https://www.sierramaestra.cu/index.php/item/17001-fiesta-a-la-bandera-y-mas-en-santiago-de-cuba-para-despedida-y-recibimiento-de-ano"
+   },
+   {
+    "outlet": "Tiempo21 (oficial, Las Tunas)",
+    "title": "Baloncesto de pura cepa: lo que dejó el 2026 entre Puerto Padre y Holguín",
+    "url": "https://www.tiempo21.cu/2026/12/31/baloncesto-de-pura-cepa-lo-que-dejo-el-2026-entre-puerto-padre-y-holguin/"
+   },
+   {
+    "outlet": "Granma (oficial)",
+    "title": "Pelusín Koroliov, un gran símbolo",
+    "url": "https://www.granma.cu/cultura/2026-12-31/pelusin-koroliov-un-gran-simbolo-31-12-2026-10-12-59"
+   }
+  ],
+  "humor_note": "El Juzgado de la Ventanita y el chiste del día son originales, escritos para este programa en homenaje al estilo de La Tremenda Corte y de Guillermo Álvarez Guedes; no reproducen grabaciones ni guiones. Música de fondo: «Cuban Ensemble» de szegvari (Freesound, CC0) — https://freesound.org/people/szegvari/sounds/619557/; «Cuban mambo» de oymaldonado (Freesound, CC BY 4.0) — https://freesound.org/people/oymaldonado/sounds/544019/.",
+  "segments": [
+   {
+    "t": "00:00",
+    "name": "Bienvenida"
+   },
+   {
+    "t": "00:30",
+    "name": "Titulares: Señales de diálogo, incertidumbre y el primer día en el Oriente"
+   },
+   {
+    "t": "05:16",
+    "name": "El chisme de la cocina"
+   },
+   {
+    "t": "09:31",
+    "name": "El Juzgado de la Ventanita (homenaje a La Tremenda Corte)"
+   },
+   {
+    "t": "11:10",
+    "name": "El chiste del día (al estilo de Álvarez Guedes)"
+   },
+   {
+    "t": "12:49",
+    "name": "Despedida"
+   }
+  ],
+  "music": [
+   {
+    "credit": "«Cuban Ensemble» de szegvari (Freesound, CC0)",
+    "url": "https://freesound.org/people/szegvari/sounds/619557/",
+    "license": "CC0 1.0"
+   },
+   {
+    "credit": "«Cuban mambo» de oymaldonado (Freesound, CC BY 4.0)",
+    "url": "https://freesound.org/people/oymaldonado/sounds/544019/",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "key": "2027-01-01",
+  "file": "ventanita-2027-01-01.mp3",
+  "length": 16201004,
+  "duration": "00:13:30",
+  "guid": "ventanita-2027-01-01",
+  "pubDate": "Fri, 01 Jan 2027 08:45:00 -0700"
+ },
+ {
   "date": "2026-12-31",
   "kind": "diario",
   "title": "Jueves 31 de diciembre: nueva alerta de Estados Unidos, gestiones diplomáticas y tensión en Holguín al cerrar el año",
@@ -3575,10 +3751,11 @@
   ],
   "key": "2026-12-17",
   "file": "ventanita-2026-12-17.mp3",
-  "length": 16001804,
+  "length": 4800860,
   "duration": "00:13:20",
   "guid": "ventanita-2026-12-17",
-  "pubDate": "Thu, 17 Dec 2026 08:45:00 -0700"
+  "pubDate": "Thu, 17 Dec 2026 08:45:00 -0700",
+  "compact": true
  },
  {
   "date": "2026-12-16",
@@ -3740,7 +3917,8 @@
   "duration": "00:13:37",
   "guid": "ventanita-2026-12-16",
   "pubDate": "Wed, 16 Dec 2026 08:45:00 -0700",
-  "compact": true
+  "compact": true,
+  "archive_url": "https://angelhq-pods.github.io/pods-archive-1/ventanita-fae0f29fc198bf5019c2/episodes/ventanita-2026-12-16.mp3"
  },
  {
   "date": "2026-12-15",
